@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:01:16.317Z",
+ "updated": "2026-12-06T07:01:24.644Z",
  "up": [
   {
    "league": "ireland",
@@ -10,6 +10,30 @@
    "change": 255
   },
   {
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "halmstad",
+   "name": "Halmstad",
+   "elo": 1403,
+   "change": 79
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "hamburg",
+   "name": "Hamburger SV",
+   "elo": 1720,
+   "change": 75
+  },
+  {
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "hammarby",
+   "name": "Hammarby",
+   "elo": 1802,
+   "change": 54
+  },
+  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "inter-turku",
@@ -18,11 +42,11 @@
    "change": 48
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "rb-leipzig",
-   "name": "RB Leipzig",
-   "elo": 1927,
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "buyuksehyr",
+   "name": "İstanbul Başakşehir",
+   "elo": 1665,
    "change": 43
   },
   {
@@ -34,55 +58,63 @@
    "change": 43
   },
   {
-   "league": "sweden",
-   "leagueName": "Allsvenskan",
-   "slug": "hammarby",
-   "name": "Hammarby",
-   "elo": 1787,
-   "change": 39
-  },
-  {
-   "league": "seriea",
-   "leagueName": "Serie A",
-   "slug": "roma",
-   "name": "AS Roma",
-   "elo": 1978,
-   "change": 38
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "augsburg",
+   "name": "FC Augsburg",
+   "elo": 1747,
+   "change": 40
   },
   {
    "league": "denmark",
    "leagueName": "Danish Superliga",
-   "slug": "midtjylland",
-   "name": "Midtjylland",
-   "elo": 1718,
+   "slug": "aarhus",
+   "name": "Aarhus",
+   "elo": 1660,
    "change": 35
   },
   {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "samsunspor",
-   "name": "Samsunspor",
-   "elo": 1543,
-   "change": 33
-  },
-  {
-   "league": "primeira",
-   "leagueName": "Primeira Liga",
-   "slug": "porto",
-   "name": "Porto",
-   "elo": 1961,
-   "change": 32
-  },
-  {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "buyuksehyr",
-   "name": "İstanbul Başakşehir",
-   "elo": 1628,
-   "change": 32
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "orgryte",
+   "name": "Orgryte",
+   "elo": 1310,
+   "change": 31
   }
  ],
  "down": [
+  {
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "mjallby",
+   "name": "Mjallby",
+   "elo": 1318,
+   "change": -88
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "bayern-munich",
+   "name": "Bayern Munich",
+   "elo": 2096,
+   "change": -83
+  },
+  {
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "brann",
+   "name": "Brann",
+   "elo": 1521,
+   "change": -53
+  },
+  {
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "goteborg",
+   "name": "Goteborg",
+   "elo": 1442,
+   "change": -49
+  },
   {
    "league": "finland",
    "leagueName": "Veikkausliiga",
@@ -92,28 +124,28 @@
    "change": -45
   },
   {
-   "league": "sweden",
-   "leagueName": "Allsvenskan",
-   "slug": "goteborg",
-   "name": "Goteborg",
-   "elo": 1449,
-   "change": -42
-  },
-  {
-   "league": "denmark",
-   "leagueName": "Danish Superliga",
-   "slug": "fc-copenhagen",
-   "name": "FC Copenhagen",
-   "elo": 1744,
-   "change": -38
-  },
-  {
    "league": "switzerland",
    "leagueName": "Swiss Super League",
-   "slug": "vaduz",
-   "name": "Vaduz",
-   "elo": 1445,
-   "change": -33
+   "slug": "lugano",
+   "name": "Lugano",
+   "elo": 1634,
+   "change": -37
+  },
+  {
+   "league": "proleague",
+   "leagueName": "Pro League",
+   "slug": "club-brugge",
+   "name": "Club Brugge",
+   "elo": 1897,
+   "change": -35
+  },
+  {
+   "league": "ligue1",
+   "leagueName": "Ligue 1",
+   "slug": "rennes",
+   "name": "Rennes",
+   "elo": 1779,
+   "change": -35
   },
   {
    "league": "finland",
@@ -126,42 +158,10 @@
   {
    "league": "bundesliga",
    "leagueName": "Bundesliga",
-   "slug": "union-berlin",
-   "name": "Union Berlin",
-   "elo": 1614,
+   "slug": "hoffenheim",
+   "name": "Hoffenheim",
+   "elo": 1807,
    "change": -32
-  },
-  {
-   "league": "norway",
-   "leagueName": "Eliteserien",
-   "slug": "brann",
-   "name": "Brann",
-   "elo": 1553,
-   "change": -31
-  },
-  {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "bayern-munich",
-   "name": "Bayern Munich",
-   "elo": 2168,
-   "change": -31
-  },
-  {
-   "league": "superleague",
-   "leagueName": "Super League",
-   "slug": "olympiakos",
-   "name": "Olympiacos",
-   "elo": 1764,
-   "change": -30
-  },
-  {
-   "league": "primeira",
-   "leagueName": "Primeira Liga",
-   "slug": "benfica",
-   "name": "Benfica",
-   "elo": 1988,
-   "change": -28
   }
  ]
 }

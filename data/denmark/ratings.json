@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T07:01:15.665Z",
+ "updated": "2026-12-06T07:01:24.062Z",
  "league": "denmark",
  "name": "Danish Superliga",
- "through": "2026-11-23",
+ "through": "2026-11-30",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -50,19 +50,10 @@
    "name": "FC Copenhagen",
    "slug": "fc-copenhagen",
    "div": "top",
-   "elo": 1744,
-   "change30": -43,
-   "played": 25,
+   "elo": 1740,
+   "change30": -50,
+   "played": 26,
    "form": [
-    {
-     "r": "D",
-     "opp": "Aarhus",
-     "oppSlug": "aarhus",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-18"
-    },
     {
      "r": "D",
      "opp": "Odense",
@@ -98,10 +89,18 @@
      "ga": 5,
      "ha": "a",
      "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "Midtjylland",
+     "oppSlug": "midtjylland",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1742,
     1761,
     1754,
     1742,
@@ -120,26 +119,27 @@
     1793,
     1782,
     1765,
+    1740,
     1740
    ],
    "rank": 1,
    "next": {
-    "opp": "Midtjylland",
-    "oppSlug": "midtjylland",
-    "ha": "h",
-    "kickoff": "2026-11-29T15:00:00.000Z",
-    "win": 0.457,
-    "draw": 0.275
+    "opp": "Horsens",
+    "oppSlug": "horsens",
+    "ha": "a",
+    "kickoff": "2026-12-06T17:00:00.000Z",
+    "win": 0.624,
+    "draw": 0.226
    },
    "table": {
     "pos": 2,
-    "p": 15,
+    "p": 16,
     "w": 10,
-    "d": 2,
+    "d": 3,
     "l": 3,
     "gf": 29,
     "ga": 17,
-    "pts": 32
+    "pts": 33
    }
   },
   {
@@ -147,19 +147,10 @@
    "name": "Nordsjaelland",
    "slug": "nordsjaelland",
    "div": "top",
-   "elo": 1728,
-   "change30": 34,
-   "played": 25,
+   "elo": 1727,
+   "change30": 29,
+   "played": 26,
    "form": [
-    {
-     "r": "D",
-     "opp": "Lyngby",
-     "oppSlug": "lyngby",
-     "gf": 3,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-10-18"
-    },
     {
      "r": "D",
      "opp": "Silkeborg",
@@ -195,10 +186,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Odense",
+     "oppSlug": "odense",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-30"
     }
    ],
    "spark": [
-    1666,
     1666,
     1672,
     1677,
@@ -217,25 +216,26 @@
     1684,
     1699,
     1716,
-    1725
+    1725,
+    1727
    ],
    "rank": 2,
    "next": {
-    "opp": "Odense",
-    "oppSlug": "odense",
-    "ha": "a",
-    "kickoff": "2026-11-30T18:00:00.000Z",
-    "win": 0.502,
-    "draw": 0.266
+    "opp": "Lyngby",
+    "oppSlug": "lyngby",
+    "ha": "h",
+    "kickoff": "2026-12-06T13:00:00.000Z",
+    "win": 0.743,
+    "draw": 0.171
    },
    "table": {
     "pos": 4,
-    "p": 15,
+    "p": 16,
     "w": 7,
     "d": 5,
-    "l": 3,
-    "gf": 31,
-    "ga": 18,
+    "l": 4,
+    "gf": 32,
+    "ga": 20,
     "pts": 26
    }
   },
@@ -244,19 +244,10 @@
    "name": "Midtjylland",
    "slug": "midtjylland",
    "div": "top",
-   "elo": 1718,
-   "change30": 10,
-   "played": 25,
+   "elo": 1722,
+   "change30": 14,
+   "played": 26,
    "form": [
-    {
-     "r": "W",
-     "opp": "Viborg",
-     "oppSlug": "viborg",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-19"
-    },
     {
      "r": "W",
      "opp": "Lyngby",
@@ -292,10 +283,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-23"
+    },
+    {
+     "r": "D",
+     "opp": "FC Copenhagen",
+     "oppSlug": "fc-copenhagen",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1732,
     1727,
     1733,
     1731,
@@ -314,26 +313,27 @@
     1688,
     1683,
     1703,
-    1718
+    1718,
+    1722
    ],
    "rank": 3,
    "next": {
-    "opp": "FC Copenhagen",
-    "oppSlug": "fc-copenhagen",
-    "ha": "a",
-    "kickoff": "2026-11-29T15:00:00.000Z",
-    "win": 0.267,
-    "draw": 0.275
+    "opp": "Silkeborg",
+    "oppSlug": "silkeborg",
+    "ha": "h",
+    "kickoff": "2026-12-06T13:00:00.000Z",
+    "win": 0.743,
+    "draw": 0.17
    },
    "table": {
     "pos": 1,
-    "p": 15,
+    "p": 16,
     "w": 10,
-    "d": 5,
+    "d": 6,
     "l": 0,
     "gf": 31,
     "ga": 17,
-    "pts": 35
+    "pts": 36
    }
   },
   {
@@ -341,19 +341,10 @@
    "name": "Brondby",
    "slug": "brondby",
    "div": "top",
-   "elo": 1682,
-   "change30": -8,
-   "played": 15,
+   "elo": 1685,
+   "change30": -5,
+   "played": 16,
    "form": [
-    {
-     "r": "L",
-     "opp": "Odense",
-     "oppSlug": "odense",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-18"
-    },
     {
      "r": "W",
      "opp": "Randers FC",
@@ -389,10 +380,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-11-23"
+    },
+    {
+     "r": "D",
+     "opp": "Sonderjyske",
+     "oppSlug": "sonderjyske",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-27"
     }
    ],
    "spark": [
-    1647,
     1649,
     1645,
     1645,
@@ -411,115 +410,27 @@
     1690,
     1700,
     1699,
-    1679
+    1679,
+    1685
    ],
    "rank": 4,
-   "table": {
-    "pos": 5,
-    "p": 15,
-    "w": 7,
-    "d": 1,
-    "l": 7,
-    "gf": 23,
-    "ga": 23,
-    "pts": 22
-   }
-  },
-  {
-   "club": "Viborg",
-   "name": "Viborg",
-   "slug": "viborg",
-   "div": "top",
-   "elo": 1652,
-   "change30": 0,
-   "played": 15,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Midtjylland",
-     "oppSlug": "midtjylland",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-19"
-    },
-    {
-     "r": "L",
-     "opp": "Aarhus",
-     "oppSlug": "aarhus",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-25"
-    },
-    {
-     "r": "W",
-     "opp": "Horsens",
-     "oppSlug": "horsens",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Odense",
-     "oppSlug": "odense",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-07"
-    },
-    {
-     "r": "D",
-     "opp": "Randers FC",
-     "oppSlug": "randers-fc",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-22"
-    }
-   ],
-   "spark": [
-    1644,
-    1637,
-    1629,
-    1636,
-    1672,
-    1667,
-    1642,
-    1653,
-    1666,
-    1682,
-    1682,
-    1657,
-    1640,
-    1642,
-    1656,
-    1652,
-    1645,
-    1635,
-    1640,
-    1648
-   ],
-   "rank": 5,
    "next": {
-    "opp": "Lyngby",
-    "oppSlug": "lyngby",
-    "ha": "a",
-    "kickoff": "2026-11-29T13:00:00.000Z",
-    "win": 0.481,
-    "draw": 0.271
+    "opp": "Odense",
+    "oppSlug": "odense",
+    "ha": "h",
+    "kickoff": "2026-12-06T15:00:00.000Z",
+    "win": 0.516,
+    "draw": 0.262
    },
    "table": {
-    "pos": 3,
-    "p": 15,
-    "w": 8,
-    "d": 3,
-    "l": 4,
-    "gf": 22,
-    "ga": 13,
-    "pts": 27
+    "pos": 5,
+    "p": 16,
+    "w": 7,
+    "d": 2,
+    "l": 7,
+    "gf": 24,
+    "ga": 24,
+    "pts": 23
    }
   },
   {
@@ -527,19 +438,10 @@
    "name": "Aarhus",
    "slug": "aarhus",
    "div": "top",
-   "elo": 1648,
-   "change30": -2,
-   "played": 25,
+   "elo": 1660,
+   "change30": 13,
+   "played": 26,
    "form": [
-    {
-     "r": "D",
-     "opp": "FC Copenhagen",
-     "oppSlug": "fc-copenhagen",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-18"
-    },
     {
      "r": "W",
      "opp": "Viborg",
@@ -575,10 +477,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-20"
+    },
+    {
+     "r": "W",
+     "opp": "Silkeborg",
+     "oppSlug": "silkeborg",
+     "gf": 3,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1646,
     1631,
     1628,
     1621,
@@ -597,26 +507,116 @@
     1638,
     1617,
     1625,
-    1649
+    1649,
+    1660
+   ],
+   "rank": 5,
+   "table": {
+    "pos": 7,
+    "p": 16,
+    "w": 5,
+    "d": 6,
+    "l": 5,
+    "gf": 24,
+    "ga": 22,
+    "pts": 21
+   }
+  },
+  {
+   "club": "Viborg",
+   "name": "Viborg",
+   "slug": "viborg",
+   "div": "top",
+   "elo": 1654,
+   "change30": 9,
+   "played": 16,
+   "form": [
+    {
+     "r": "L",
+     "opp": "Aarhus",
+     "oppSlug": "aarhus",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-10-25"
+    },
+    {
+     "r": "W",
+     "opp": "Horsens",
+     "oppSlug": "horsens",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "W",
+     "opp": "Odense",
+     "oppSlug": "odense",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-07"
+    },
+    {
+     "r": "D",
+     "opp": "Randers FC",
+     "oppSlug": "randers-fc",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Lyngby",
+     "oppSlug": "lyngby",
+     "gf": 4,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1637,
+    1629,
+    1636,
+    1672,
+    1667,
+    1642,
+    1653,
+    1666,
+    1682,
+    1682,
+    1657,
+    1640,
+    1642,
+    1656,
+    1652,
+    1645,
+    1635,
+    1640,
+    1648,
+    1654
    ],
    "rank": 6,
    "next": {
-    "opp": "Silkeborg",
-    "oppSlug": "silkeborg",
-    "ha": "a",
-    "kickoff": "2026-11-29T17:00:00.000Z",
-    "win": 0.513,
-    "draw": 0.263
+    "opp": "Sonderjyske",
+    "oppSlug": "sonderjyske",
+    "ha": "h",
+    "kickoff": "2026-12-07T18:00:00.000Z",
+    "win": 0.654,
+    "draw": 0.214
    },
    "table": {
-    "pos": 8,
-    "p": 15,
-    "w": 4,
-    "d": 6,
-    "l": 5,
-    "gf": 21,
-    "ga": 22,
-    "pts": 18
+    "pos": 3,
+    "p": 16,
+    "w": 9,
+    "d": 3,
+    "l": 4,
+    "gf": 26,
+    "ga": 15,
+    "pts": 30
    }
   },
   {
@@ -624,19 +624,10 @@
    "name": "Odense",
    "slug": "odense",
    "div": "top",
-   "elo": 1584,
-   "change30": -13,
-   "played": 15,
+   "elo": 1585,
+   "change30": 1,
+   "played": 16,
    "form": [
-    {
-     "r": "W",
-     "opp": "Brondby",
-     "oppSlug": "brondby",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-18"
-    },
     {
      "r": "D",
      "opp": "FC Copenhagen",
@@ -672,10 +663,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Nordsjaelland",
+     "oppSlug": "nordsjaelland",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-30"
     }
    ],
    "spark": [
-    1574,
     1571,
     1591,
     1585,
@@ -694,26 +693,27 @@
     1584,
     1580,
     1565,
-    1580
+    1580,
+    1585
    ],
    "rank": 7,
    "next": {
-    "opp": "Nordsjaelland",
-    "oppSlug": "nordsjaelland",
-    "ha": "h",
-    "kickoff": "2026-11-30T18:00:00.000Z",
-    "win": 0.232,
-    "draw": 0.266
+    "opp": "Brondby",
+    "oppSlug": "brondby",
+    "ha": "a",
+    "kickoff": "2026-12-06T15:00:00.000Z",
+    "win": 0.222,
+    "draw": 0.262
    },
    "table": {
     "pos": 6,
-    "p": 15,
-    "w": 5,
+    "p": 16,
+    "w": 6,
     "d": 5,
     "l": 5,
-    "gf": 18,
-    "ga": 20,
-    "pts": 20
+    "gf": 20,
+    "ga": 21,
+    "pts": 23
    }
   },
   {
@@ -721,19 +721,10 @@
    "name": "Lyngby",
    "slug": "lyngby",
    "div": "top",
-   "elo": 1486,
-   "change30": -34,
-   "played": 15,
+   "elo": 1484,
+   "change30": -28,
+   "played": 16,
    "form": [
-    {
-     "r": "D",
-     "opp": "Nordsjaelland",
-     "oppSlug": "nordsjaelland",
-     "gf": 3,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-18"
-    },
     {
      "r": "L",
      "opp": "Midtjylland",
@@ -769,10 +760,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-11-20"
+    },
+    {
+     "r": "L",
+     "opp": "Viborg",
+     "oppSlug": "viborg",
+     "gf": 2,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1447,
     1452,
     1428,
     1440,
@@ -791,123 +790,27 @@
     1513,
     1512,
     1490,
-    1482
+    1482,
+    1484
    ],
    "rank": 8,
    "next": {
-    "opp": "Viborg",
-    "oppSlug": "viborg",
-    "ha": "h",
-    "kickoff": "2026-11-29T13:00:00.000Z",
-    "win": 0.248,
-    "draw": 0.271
+    "opp": "Nordsjaelland",
+    "oppSlug": "nordsjaelland",
+    "ha": "a",
+    "kickoff": "2026-12-06T13:00:00.000Z",
+    "win": 0.087,
+    "draw": 0.171
    },
    "table": {
     "pos": 11,
-    "p": 15,
+    "p": 16,
     "w": 2,
     "d": 5,
-    "l": 8,
-    "gf": 20,
-    "ga": 31,
+    "l": 9,
+    "gf": 22,
+    "ga": 35,
     "pts": 11
-   }
-  },
-  {
-   "club": "Silkeborg",
-   "name": "Silkeborg",
-   "slug": "silkeborg",
-   "div": "top",
-   "elo": 1484,
-   "change30": 8,
-   "played": 15,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Sonderjyske",
-     "oppSlug": "sonderjyske",
-     "gf": 0,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-10-18"
-    },
-    {
-     "r": "D",
-     "opp": "Nordsjaelland",
-     "oppSlug": "nordsjaelland",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
-    {
-     "r": "L",
-     "opp": "Odense",
-     "oppSlug": "odense",
-     "gf": 1,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Lyngby",
-     "oppSlug": "lyngby",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-06"
-    },
-    {
-     "r": "L",
-     "opp": "Horsens",
-     "oppSlug": "horsens",
-     "gf": 1,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-22"
-    }
-   ],
-   "spark": [
-    1478,
-    1465,
-    1445,
-    1463,
-    1449,
-    1445,
-    1439,
-    1460,
-    1455,
-    1469,
-    1454,
-    1450,
-    1467,
-    1494,
-    1499,
-    1476,
-    1467,
-    1470,
-    1481,
-    1481
-   ],
-   "rank": 9,
-   "next": {
-    "opp": "Aarhus",
-    "oppSlug": "aarhus",
-    "ha": "h",
-    "kickoff": "2026-11-29T17:00:00.000Z",
-    "win": 0.224,
-    "draw": 0.263
-   },
-   "table": {
-    "pos": 9,
-    "p": 15,
-    "w": 3,
-    "d": 6,
-    "l": 6,
-    "gf": 19,
-    "ga": 27,
-    "pts": 15
    }
   },
   {
@@ -915,19 +818,10 @@
    "name": "Randers FC",
    "slug": "randers-fc",
    "div": "top",
-   "elo": 1479,
-   "change30": -26,
-   "played": 15,
+   "elo": 1482,
+   "change30": -23,
+   "played": 16,
    "form": [
-    {
-     "r": "D",
-     "opp": "Horsens",
-     "oppSlug": "horsens",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-16"
-    },
     {
      "r": "L",
      "opp": "Brondby",
@@ -963,10 +857,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Horsens",
+     "oppSlug": "horsens",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1516,
     1529,
     1556,
     1562,
@@ -985,26 +887,116 @@
     1505,
     1505,
     1484,
-    1475
+    1475,
+    1482
+   ],
+   "rank": 9,
+   "table": {
+    "pos": 10,
+    "p": 16,
+    "w": 4,
+    "d": 3,
+    "l": 9,
+    "gf": 15,
+    "ga": 27,
+    "pts": 15
+   }
+  },
+  {
+   "club": "Silkeborg",
+   "name": "Silkeborg",
+   "slug": "silkeborg",
+   "div": "top",
+   "elo": 1472,
+   "change30": 5,
+   "played": 16,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Nordsjaelland",
+     "oppSlug": "nordsjaelland",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-10-25"
+    },
+    {
+     "r": "L",
+     "opp": "Odense",
+     "oppSlug": "odense",
+     "gf": 1,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "W",
+     "opp": "Lyngby",
+     "oppSlug": "lyngby",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-06"
+    },
+    {
+     "r": "L",
+     "opp": "Horsens",
+     "oppSlug": "horsens",
+     "gf": 1,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Aarhus",
+     "oppSlug": "aarhus",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1465,
+    1445,
+    1463,
+    1449,
+    1445,
+    1439,
+    1460,
+    1455,
+    1469,
+    1454,
+    1450,
+    1467,
+    1494,
+    1499,
+    1476,
+    1467,
+    1470,
+    1481,
+    1481,
+    1472
    ],
    "rank": 10,
    "next": {
-    "opp": "Horsens",
-    "oppSlug": "horsens",
-    "ha": "h",
-    "kickoff": "2026-11-29T13:00:00.000Z",
-    "win": 0.442,
-    "draw": 0.278
+    "opp": "Midtjylland",
+    "oppSlug": "midtjylland",
+    "ha": "a",
+    "kickoff": "2026-12-06T13:00:00.000Z",
+    "win": 0.086,
+    "draw": 0.17
    },
    "table": {
-    "pos": 10,
-    "p": 15,
+    "pos": 9,
+    "p": 16,
     "w": 3,
-    "d": 3,
-    "l": 9,
-    "gf": 14,
-    "ga": 27,
-    "pts": 12
+    "d": 6,
+    "l": 7,
+    "gf": 19,
+    "ga": 30,
+    "pts": 15
    }
   },
   {
@@ -1012,19 +1004,10 @@
    "name": "Horsens",
    "slug": "horsens",
    "div": "top",
-   "elo": 1467,
-   "change30": 20,
-   "played": 15,
+   "elo": 1463,
+   "change30": 18,
+   "played": 16,
    "form": [
-    {
-     "r": "D",
-     "opp": "Randers FC",
-     "oppSlug": "randers-fc",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-16"
-    },
     {
      "r": "W",
      "opp": "Sonderjyske",
@@ -1060,10 +1043,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Randers FC",
+     "oppSlug": "randers-fc",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1373,
     1364,
     1362,
     1360,
@@ -1082,25 +1073,26 @@
     1445,
     1454,
     1463,
+    1463,
     1463
    ],
    "rank": 11,
    "next": {
-    "opp": "Randers FC",
-    "oppSlug": "randers-fc",
-    "ha": "a",
-    "kickoff": "2026-11-29T13:00:00.000Z",
-    "win": 0.28,
-    "draw": 0.278
+    "opp": "FC Copenhagen",
+    "oppSlug": "fc-copenhagen",
+    "ha": "h",
+    "kickoff": "2026-12-06T17:00:00.000Z",
+    "win": 0.15,
+    "draw": 0.226
    },
    "table": {
-    "pos": 7,
-    "p": 15,
+    "pos": 8,
+    "p": 16,
     "w": 5,
     "d": 4,
-    "l": 6,
+    "l": 7,
     "gf": 26,
-    "ga": 24,
+    "ga": 25,
     "pts": 19
    }
   },
@@ -1109,19 +1101,10 @@
    "name": "Sonderjyske",
    "slug": "sonderjyske",
    "div": "top",
-   "elo": 1458,
-   "change30": -25,
-   "played": 15,
+   "elo": 1455,
+   "change30": -19,
+   "played": 16,
    "form": [
-    {
-     "r": "W",
-     "opp": "Silkeborg",
-     "oppSlug": "silkeborg",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-18"
-    },
     {
      "r": "L",
      "opp": "Horsens",
@@ -1157,10 +1140,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "Brondby",
+     "oppSlug": "brondby",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-27"
     }
    ],
    "spark": [
-    1521,
     1519,
     1500,
     1493,
@@ -1179,18 +1170,27 @@
     1474,
     1472,
     1470,
-    1454
+    1454,
+    1455
    ],
    "rank": 12,
+   "next": {
+    "opp": "Viborg",
+    "oppSlug": "viborg",
+    "ha": "a",
+    "kickoff": "2026-12-07T18:00:00.000Z",
+    "win": 0.133,
+    "draw": 0.214
+   },
    "table": {
     "pos": 12,
-    "p": 15,
+    "p": 16,
     "w": 2,
-    "d": 3,
+    "d": 4,
     "l": 10,
-    "gf": 20,
-    "ga": 35,
-    "pts": 9
+    "gf": 21,
+    "ga": 36,
+    "pts": 10
    }
   }
  ]

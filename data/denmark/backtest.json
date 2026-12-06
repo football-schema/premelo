@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-06",
  "league": "Danish Superliga",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 3042,
+  "matches": 3048,
   "model": {
-   "logloss": 1.0174,
+   "logloss": 1.0175,
    "rps": 0.2089,
    "brier": 0.6096
   },
   "elo": {
-   "logloss": 1.0174,
+   "logloss": 1.0175,
    "rps": 0.2089,
    "brier": 0.6096
   },
   "market": {
-   "logloss": 1.0092,
+   "logloss": 1.0093,
    "rps": 0.2063,
-   "brier": 0.6039
+   "brier": 0.604
   }
  },
  "params": {
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 90,
-   "withOdds": 90,
+   "matches": 96,
+   "withOdds": 96,
    "model": {
-    "logloss": 0.9679,
-    "rps": 0.1916,
-    "brier": 0.5822
+    "logloss": 0.9739,
+    "rps": 0.1926,
+    "brier": 0.5863
    },
    "market": {
-    "logloss": 0.9757,
-    "rps": 0.1918,
-    "brier": 0.5837
+    "logloss": 0.9813,
+    "rps": 0.1929,
+    "brier": 0.5877
    },
    "baseline": {
-    "logloss": 1.0653,
-    "rps": 0.2238,
-    "brier": 0.6432
+    "logloss": 1.0687,
+    "rps": 0.224,
+    "brier": 0.6456
    }
   }
  ],
@@ -381,14 +381,14 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 189,
+   "matches": 190,
    "predicted": 0.163,
-   "actual": 0.169
+   "actual": 0.168
   },
   {
    "bucket": "20-30%",
-   "matches": 500,
-   "predicted": 0.257,
+   "matches": 503,
+   "predicted": 0.256,
    "actual": 0.262
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "bucket": "40-50%",
-   "matches": 708,
+   "matches": 710,
    "predicted": 0.449,
    "actual": 0.442
   },

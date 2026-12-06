@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-06",
  "league": "Allsvenskan",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 3616,
+  "matches": 3624,
   "model": {
-   "logloss": 0.9952,
-   "rps": 0.2043,
-   "brier": 0.5941
+   "logloss": 0.9958,
+   "rps": 0.2045,
+   "brier": 0.5945
   },
   "elo": {
-   "logloss": 0.9956,
-   "rps": 0.2044,
-   "brier": 0.5944
+   "logloss": 0.9961,
+   "rps": 0.2045,
+   "brier": 0.5947
   },
   "market": {
-   "logloss": 0.9845,
-   "rps": 0.201,
-   "brier": 0.5867
+   "logloss": 0.9849,
+   "rps": 0.2011,
+   "brier": 0.587
   }
  },
  "params": {
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026",
-   "matches": 232,
-   "withOdds": 232,
+   "matches": 240,
+   "withOdds": 240,
    "model": {
-    "logloss": 1.0046,
-    "rps": 0.2086,
-    "brier": 0.5981
+    "logloss": 1.012,
+    "rps": 0.2109,
+    "brier": 0.6031
    },
    "market": {
-    "logloss": 1.0025,
-    "rps": 0.2085,
-    "brier": 0.5968
+    "logloss": 1.0075,
+    "rps": 0.21,
+    "brier": 0.6001
    },
    "baseline": {
-    "logloss": 1.0775,
-    "rps": 0.235,
-    "brier": 0.6531
+    "logloss": 1.0767,
+    "rps": 0.2346,
+    "brier": 0.6524
    }
   }
  ],
@@ -381,21 +381,21 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 253,
+   "matches": 254,
    "predicted": 0.164,
-   "actual": 0.194
+   "actual": 0.197
   },
   {
    "bucket": "20-30%",
-   "matches": 557,
+   "matches": 558,
    "predicted": 0.251,
-   "actual": 0.275
+   "actual": 0.274
   },
   {
    "bucket": "30-40%",
-   "matches": 756,
+   "matches": 758,
    "predicted": 0.35,
-   "actual": 0.306
+   "actual": 0.307
   },
   {
    "bucket": "40-50%",
@@ -405,15 +405,15 @@
   },
   {
    "bucket": "50-60%",
-   "matches": 625,
+   "matches": 628,
    "predicted": 0.547,
-   "actual": 0.555
+   "actual": 0.554
   },
   {
    "bucket": "60-70%",
-   "matches": 452,
+   "matches": 453,
    "predicted": 0.647,
-   "actual": 0.635
+   "actual": 0.634
   },
   {
    "bucket": "70-80%",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:01:16.380Z",
+ "updated": "2026-12-06T07:01:24.698Z",
  "leagues": [
   {
    "id": "pl",
@@ -8,19 +8,19 @@
    "country": "England",
    "second": "Championship",
    "extra": false,
-   "through": "2026-11-27",
+   "through": "2026-12-05",
    "top": [
     [
      "Arsenal",
-     2160
+     2151
     ],
     [
      "Manchester City",
-     2124
+     2134
     ],
     [
      "Liverpool",
-     2081
+     2094
     ]
    ]
   },
@@ -31,7 +31,7 @@
    "country": "Spain",
    "second": "Segunda División",
    "extra": false,
-   "through": "2026-11-23",
+   "through": "2026-12-02",
    "top": [
     [
      "Barcelona",
@@ -39,11 +39,11 @@
     ],
     [
      "Real Madrid",
-     2125
+     2127
     ],
     [
      "Atlético Madrid",
-     1983
+     1991
     ]
    ]
   },
@@ -54,19 +54,19 @@
    "country": "Germany",
    "second": "2. Bundesliga",
    "extra": false,
-   "through": "2026-11-22",
+   "through": "2026-11-29",
    "top": [
     [
      "Bayern Munich",
-     2168
+     2096
     ],
     [
      "Bayer Leverkusen",
-     1976
+     1968
     ],
     [
      "Borussia Dortmund",
-     1937
+     1945
     ]
    ]
   },
@@ -77,19 +77,19 @@
    "country": "Italy",
    "second": "Serie B",
    "extra": false,
-   "through": "2026-11-25",
+   "through": "2026-11-30",
    "top": [
     [
      "Inter",
-     2052
+     2064
     ],
     [
      "Como",
-     1981
+     1995
     ],
     [
      "AS Roma",
-     1978
+     1972
     ]
    ]
   },
@@ -100,19 +100,19 @@
    "country": "France",
    "second": "Ligue 2",
    "extra": false,
-   "through": "2026-11-23",
+   "through": "2026-11-29",
    "top": [
     [
      "Paris Saint-Germain",
-     2096
+     2089
     ],
     [
      "Monaco",
-     1880
+     1871
     ],
     [
      "Paris FC",
-     1827
+     1830
     ]
    ]
   },
@@ -122,19 +122,19 @@
    "short": "Primeira Liga",
    "country": "Portugal",
    "extra": false,
-   "through": "2026-11-08",
+   "through": "2026-11-30",
    "top": [
     [
      "Benfica",
-     1988
+     2003
     ],
     [
      "Porto",
-     1961
+     1969
     ],
     [
      "Sporting CP",
-     1911
+     1903
     ]
    ]
   },
@@ -144,19 +144,19 @@
    "short": "Eredivisie",
    "country": "Netherlands",
    "extra": false,
-   "through": "2026-11-22",
+   "through": "2026-11-29",
    "top": [
     [
      "PSV",
-     1854
+     1859
     ],
     [
      "Twente",
-     1831
+     1828
     ],
     [
-     "Ajax",
-     1818
+     "Feyenoord",
+     1810
     ]
    ]
   },
@@ -166,19 +166,19 @@
    "short": "Pro League",
    "country": "Belgium",
    "extra": false,
-   "through": "2026-11-22",
+   "through": "2026-11-29",
    "top": [
     [
      "Club Brugge",
-     1916
+     1897
     ],
     [
      "Union Saint-Gilloise",
-     1876
+     1884
     ],
     [
      "Anderlecht",
-     1762
+     1783
     ]
    ]
   },
@@ -188,19 +188,19 @@
    "short": "Süper Lig",
    "country": "Turkey",
    "extra": false,
-   "through": "2026-11-23",
+   "through": "2026-11-30",
    "top": [
     [
      "Beşiktaş",
-     1849
+     1862
     ],
     [
      "Galatasaray",
-     1836
+     1823
     ],
     [
      "Fenerbahçe",
-     1813
+     1817
     ]
    ]
   },
@@ -211,19 +211,19 @@
    "country": "Scotland",
    "second": "Championship",
    "extra": false,
-   "through": "2026-11-24",
+   "through": "2026-12-02",
    "top": [
     [
      "Rangers",
-     1712
+     1724
     ],
     [
      "Celtic",
-     1695
+     1687
     ],
     [
      "Hearts",
-     1508
+     1528
     ]
    ]
   },
@@ -233,19 +233,19 @@
    "short": "Super League",
    "country": "Greece",
    "extra": false,
-   "through": "2026-11-23",
+   "through": "2026-11-29",
    "top": [
     [
      "Panathinaikos",
-     1787
-    ],
-    [
-     "Olympiacos",
-     1764
+     1788
     ],
     [
      "AEK Athens",
-     1757
+     1771
+    ],
+    [
+     "Olympiacos",
+     1768
     ]
    ]
   },
@@ -255,19 +255,19 @@
    "short": "Austria",
    "country": "Austria",
    "extra": true,
-   "through": "2026-11-22",
+   "through": "2026-11-29",
    "top": [
     [
      "SK Rapid",
-     1721
+     1725
     ],
     [
      "LASK",
-     1717
+     1714
     ],
     [
      "Salzburg",
-     1700
+     1702
     ]
    ]
   },
@@ -277,19 +277,19 @@
    "short": "Switzerland",
    "country": "Switzerland",
    "extra": true,
-   "through": "2026-11-22",
+   "through": "2026-11-29",
    "top": [
     [
      "Young Boys",
-     1703
+     1704
     ],
     [
      "Sion",
-     1668
+     1667
     ],
     [
      "Lugano",
-     1653
+     1634
     ]
    ]
   },
@@ -299,19 +299,19 @@
    "short": "Denmark",
    "country": "Denmark",
    "extra": true,
-   "through": "2026-11-23",
+   "through": "2026-11-30",
    "top": [
     [
      "FC Copenhagen",
-     1744
+     1740
     ],
     [
      "Nordsjaelland",
-     1728
+     1727
     ],
     [
      "Midtjylland",
-     1718
+     1722
     ]
    ]
   },
@@ -321,19 +321,19 @@
    "short": "Norway",
    "country": "Norway",
    "extra": true,
-   "through": "2026-11-22",
+   "through": "2026-11-30",
    "top": [
     [
      "Bodo/Glimt",
-     1874
+     1881
     ],
     [
      "Viking",
-     1711
+     1737
     ],
     [
      "Rosenborg",
-     1704
+     1715
     ]
    ]
   },
@@ -343,19 +343,19 @@
    "short": "Sweden",
    "country": "Sweden",
    "extra": true,
-   "through": "2026-11-23",
+   "through": "2026-11-29",
    "top": [
     [
      "Hammarby",
-     1787
-    ],
-    [
-     "Hacken",
-     1628
+     1802
     ],
     [
      "Djurgarden",
-     1611
+     1619
+    ],
+    [
+     "Hacken",
+     1619
     ]
    ]
   },
@@ -365,19 +365,19 @@
    "short": "Poland",
    "country": "Poland",
    "extra": true,
-   "through": "2026-11-23",
+   "through": "2026-11-30",
    "top": [
     [
      "Gornik Zabrze",
-     1697
+     1704
     ],
     [
      "Lech Poznan",
-     1696
+     1688
     ],
     [
      "Legia",
-     1634
+     1654
     ]
    ]
   },
@@ -387,19 +387,19 @@
    "short": "Romania",
    "country": "Romania",
    "extra": true,
-   "through": "2026-11-23",
+   "through": "2026-11-30",
    "top": [
     [
      "Univ. Craiova",
-     1726
+     1723
     ],
     [
      "Dinamo Bucuresti",
-     1623
+     1626
     ],
     [
-     "FC Rapid Bucuresti",
-     1582
+     "FCSB",
+     1593
     ]
    ]
   },

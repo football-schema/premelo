@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-06",
  "league": "Eliteserien",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 3598,
+  "matches": 3606,
   "model": {
-   "logloss": 0.9901,
-   "rps": 0.2047,
-   "brier": 0.5902
+   "logloss": 0.9893,
+   "rps": 0.2045,
+   "brier": 0.5897
   },
   "elo": {
-   "logloss": 0.9908,
-   "rps": 0.2048,
-   "brier": 0.5907
+   "logloss": 0.9901,
+   "rps": 0.2046,
+   "brier": 0.5901
   },
   "market": {
-   "logloss": 0.9829,
-   "rps": 0.2024,
-   "brier": 0.5852
+   "logloss": 0.9822,
+   "rps": 0.2023,
+   "brier": 0.5847
   }
  },
  "params": {
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026",
-   "matches": 216,
-   "withOdds": 216,
+   "matches": 224,
+   "withOdds": 224,
    "model": {
-    "logloss": 0.9542,
-    "rps": 0.2029,
-    "brier": 0.5632
+    "logloss": 0.9427,
+    "rps": 0.1998,
+    "brier": 0.5551
    },
    "market": {
-    "logloss": 0.9474,
-    "rps": 0.2009,
-    "brier": 0.5583
+    "logloss": 0.9378,
+    "rps": 0.1985,
+    "brier": 0.5516
    },
    "baseline": {
-    "logloss": 1.0423,
-    "rps": 0.2323,
-    "brier": 0.6282
+    "logloss": 1.0349,
+    "rps": 0.2303,
+    "brier": 0.6229
    }
   }
  ],
@@ -393,33 +393,33 @@
   },
   {
    "bucket": "30-40%",
-   "matches": 739,
+   "matches": 740,
    "predicted": 0.354,
-   "actual": 0.364
+   "actual": 0.365
   },
   {
    "bucket": "40-50%",
-   "matches": 848,
+   "matches": 850,
    "predicted": 0.45,
    "actual": 0.466
   },
   {
    "bucket": "50-60%",
-   "matches": 739,
+   "matches": 740,
    "predicted": 0.547,
-   "actual": 0.564
+   "actual": 0.565
   },
   {
    "bucket": "60-70%",
-   "matches": 443,
+   "matches": 445,
    "predicted": 0.643,
-   "actual": 0.637
+   "actual": 0.638
   },
   {
    "bucket": "70-80%",
-   "matches": 218,
+   "matches": 219,
    "predicted": 0.744,
-   "actual": 0.729
+   "actual": 0.731
   },
   {
    "bucket": "80-90%",
@@ -429,7 +429,7 @@
   },
   {
    "bucket": "90-100%",
-   "matches": 7,
+   "matches": 8,
    "predicted": 0.923,
    "actual": 1
   }

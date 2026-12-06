@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T07:01:15.778Z",
+ "updated": "2026-12-06T07:01:24.138Z",
  "league": "sweden",
  "name": "Allsvenskan",
- "through": "2026-11-23",
+ "through": "2026-11-29",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -47,7 +47,7 @@
   "top": {
    "top": 4,
    "down": 2,
-   "left": 8,
+   "left": 0,
    "clubs": 16
   }
  },
@@ -57,19 +57,10 @@
    "name": "Hammarby",
    "slug": "hammarby",
    "div": "top",
-   "elo": 1787,
-   "change30": 56,
-   "played": 22,
+   "elo": 1802,
+   "change30": 64,
+   "played": 23,
    "form": [
-    {
-     "r": "W",
-     "opp": "Mjallby",
-     "oppSlug": "mjallby",
-     "gf": 2,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-25"
-    },
     {
      "r": "W",
      "opp": "Sirius",
@@ -105,10 +96,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-23"
+    },
+    {
+     "r": "L",
+     "opp": "Vasteras SK",
+     "oppSlug": "vasteras-sk",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1701,
     1696,
     1708,
     1692,
@@ -127,158 +126,30 @@
     1738,
     1734,
     1748,
-    1788
+    1788,
+    1802
    ],
    "rank": 1,
-   "next": {
-    "opp": "Vasteras SK",
-    "oppSlug": "vasteras-sk",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.726,
-    "draw": 0.177
-   },
    "table": {
-    "pos": 1,
-    "p": 29,
+    "pos": 2,
+    "p": 30,
     "w": 19,
     "d": 4,
-    "l": 6,
+    "l": 7,
     "gf": 63,
-    "ga": 24,
+    "ga": 25,
     "pts": 61
    },
    "proj": {
-    "pts": 63.3,
-    "first": 0.833,
-    "top": 1,
-    "down": 0,
-    "pos": [
-     0.833,
-     0.167,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Hacken",
-   "name": "Hacken",
-   "slug": "hacken",
-   "div": "top",
-   "elo": 1628,
-   "change30": 32,
-   "played": 19,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Degerfors",
-     "oppSlug": "degerfors",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
-    {
-     "r": "D",
-     "opp": "Brommapojkarna",
-     "oppSlug": "brommapojkarna",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-28"
-    },
-    {
-     "r": "W",
-     "opp": "Goteborg",
-     "oppSlug": "goteborg",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "L",
-     "opp": "AIK",
-     "oppSlug": "aik",
-     "gf": 2,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "W",
-     "opp": "Elfsborg",
-     "oppSlug": "elfsborg",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-22"
-    }
-   ],
-   "spark": [
-    1584,
-    1579,
-    1572,
-    1571,
-    1556,
-    1560,
-    1551,
-    1550,
-    1539,
-    1560,
-    1548,
-    1569,
-    1548,
-    1568,
-    1584,
-    1596,
-    1602,
-    1611,
-    1640,
-    1629
-   ],
-   "rank": 2,
-   "next": {
-    "opp": "Djurgarden",
-    "oppSlug": "djurgarden",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.347,
-    "draw": 0.277
-   },
-   "table": {
-    "pos": 4,
-    "p": 29,
-    "w": 14,
-    "d": 10,
-    "l": 5,
-    "gf": 52,
-    "ga": 34,
-    "pts": 52
-   },
-   "proj": {
-    "pts": 53.3,
+    "pts": 61,
     "first": 0,
     "top": 1,
     "down": 0,
     "pos": [
      0,
+     1,
      0,
-     0.335,
-     0.665,
+     0,
      0,
      0,
      0,
@@ -299,19 +170,10 @@
    "name": "Djurgarden",
    "slug": "djurgarden",
    "div": "top",
-   "elo": 1611,
-   "change30": -55,
-   "played": 20,
+   "elo": 1619,
+   "change30": -44,
+   "played": 21,
    "form": [
-    {
-     "r": "D",
-     "opp": "Orgryte",
-     "oppSlug": "orgryte",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "D",
      "opp": "Goteborg",
@@ -347,10 +209,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Hacken",
+     "oppSlug": "hacken",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1619,
     1635,
     1634,
     1630,
@@ -369,37 +239,143 @@
     1663,
     1652,
     1633,
-    1612
+    1612,
+    1619
    ],
-   "rank": 3,
-   "next": {
-    "opp": "Hacken",
-    "oppSlug": "hacken",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.377,
-    "draw": 0.277
-   },
+   "rank": 2,
    "table": {
     "pos": 3,
-    "p": 29,
-    "w": 16,
+    "p": 30,
+    "w": 17,
     "d": 4,
     "l": 9,
-    "gf": 56,
+    "gf": 57,
     "ga": 28,
-    "pts": 52
+    "pts": 55
    },
    "proj": {
-    "pts": 53.4,
+    "pts": 55,
     "first": 0,
     "top": 1,
     "down": 0,
     "pos": [
      0,
      0,
-     0.665,
-     0.335,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Hacken",
+   "name": "Hacken",
+   "slug": "hacken",
+   "div": "top",
+   "elo": 1619,
+   "change30": 17,
+   "played": 20,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Brommapojkarna",
+     "oppSlug": "brommapojkarna",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-10-28"
+    },
+    {
+     "r": "W",
+     "opp": "Goteborg",
+     "oppSlug": "goteborg",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "L",
+     "opp": "AIK",
+     "oppSlug": "aik",
+     "gf": 2,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "W",
+     "opp": "Elfsborg",
+     "oppSlug": "elfsborg",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Djurgarden",
+     "oppSlug": "djurgarden",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1579,
+    1572,
+    1571,
+    1556,
+    1560,
+    1551,
+    1550,
+    1539,
+    1560,
+    1548,
+    1569,
+    1548,
+    1568,
+    1584,
+    1596,
+    1602,
+    1611,
+    1640,
+    1629,
+    1619
+   ],
+   "rank": 3,
+   "table": {
+    "pos": 4,
+    "p": 30,
+    "w": 14,
+    "d": 10,
+    "l": 6,
+    "gf": 52,
+    "ga": 35,
+    "pts": 52
+   },
+   "proj": {
+    "pts": 52,
+    "first": 0,
+    "top": 1,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     1,
      0,
      0,
      0,
@@ -420,19 +396,10 @@
    "name": "Sirius",
    "slug": "sirius",
    "div": "top",
-   "elo": 1597,
-   "change30": 38,
-   "played": 19,
+   "elo": 1604,
+   "change30": 49,
+   "played": 20,
    "form": [
-    {
-     "r": "L",
-     "opp": "AIK",
-     "oppSlug": "aik",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "Hammarby",
@@ -468,10 +435,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Goteborg",
+     "oppSlug": "goteborg",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1651,
     1646,
     1647,
     1640,
@@ -490,161 +465,33 @@
     1555,
     1556,
     1577,
-    1598
+    1598,
+    1604
    ],
    "rank": 4,
-   "next": {
-    "opp": "Goteborg",
-    "oppSlug": "goteborg",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.494,
-    "draw": 0.26
-   },
    "table": {
-    "pos": 2,
-    "p": 29,
-    "w": 19,
+    "pos": 1,
+    "p": 30,
+    "w": 20,
     "d": 4,
     "l": 6,
-    "gf": 59,
+    "gf": 60,
     "ga": 35,
-    "pts": 61
+    "pts": 64
    },
    "proj": {
-    "pts": 62.7,
-    "first": 0.167,
+    "pts": 64,
+    "first": 1,
     "top": 1,
     "down": 0,
     "pos": [
-     0.167,
-     0.833,
+     1,
      0,
      0,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Elfsborg",
-   "name": "Elfsborg",
-   "slug": "elfsborg",
-   "div": "top",
-   "elo": 1528,
-   "change30": 7,
-   "played": 18,
-   "form": [
-    {
-     "r": "D",
-     "opp": "Malmo FF",
-     "oppSlug": "malmo-ff",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-23"
-    },
-    {
-     "r": "D",
-     "opp": "AIK",
-     "oppSlug": "aik",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-27"
-    },
-    {
-     "r": "W",
-     "opp": "Orgryte",
-     "oppSlug": "orgryte",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "L",
-     "opp": "Hammarby",
-     "oppSlug": "hammarby",
-     "gf": 1,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-11-06"
-    },
-    {
-     "r": "L",
-     "opp": "Hacken",
-     "oppSlug": "hacken",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-22"
-    }
-   ],
-   "spark": [
-    1499,
-    1497,
-    1488,
-    1462,
-    1468,
-    1474,
-    1503,
-    1511,
-    1509,
-    1502,
-    1522,
-    1506,
-    1508,
-    1498,
-    1514,
-    1521,
-    1527,
-    1527,
-    1518,
-    1529
-   ],
-   "rank": 5,
-   "next": {
-    "opp": "GAIS",
-    "oppSlug": "gais",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.5,
-    "draw": 0.265
-   },
-   "table": {
-    "pos": 5,
-    "p": 29,
-    "w": 12,
-    "d": 10,
-    "l": 7,
-    "gf": 43,
-    "ga": 33,
-    "pts": 46
-   },
-   "proj": {
-    "pts": 47.8,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0.749,
-     0.228,
-     0.024,
      0,
      0,
      0,
@@ -662,19 +509,10 @@
    "name": "Malmo FF",
    "slug": "malmo-ff",
    "div": "top",
-   "elo": 1521,
-   "change30": 6,
-   "played": 19,
+   "elo": 1538,
+   "change30": 27,
+   "played": 20,
    "form": [
-    {
-     "r": "D",
-     "opp": "Elfsborg",
-     "oppSlug": "elfsborg",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-23"
-    },
     {
      "r": "W",
      "opp": "Halmstad",
@@ -710,10 +548,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-11-21"
+    },
+    {
+     "r": "D",
+     "opp": "Brommapojkarna",
+     "oppSlug": "brommapojkarna",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1504,
     1506,
     1524,
     1521,
@@ -732,29 +578,22 @@
     1511,
     1515,
     1529,
-    1522
+    1522,
+    1538
    ],
-   "rank": 6,
-   "next": {
-    "opp": "Brommapojkarna",
-    "oppSlug": "brommapojkarna",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.589,
-    "draw": 0.236
-   },
+   "rank": 5,
    "table": {
     "pos": 8,
-    "p": 29,
+    "p": 30,
     "w": 12,
-    "d": 6,
+    "d": 7,
     "l": 11,
-    "gf": 43,
-    "ga": 37,
-    "pts": 42
+    "gf": 44,
+    "ga": 38,
+    "pts": 43
    },
    "proj": {
-    "pts": 44,
+    "pts": 43,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -764,10 +603,123 @@
      0,
      0,
      0,
-     0.329,
-     0.241,
-     0.287,
-     0.143,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Elfsborg",
+   "name": "Elfsborg",
+   "slug": "elfsborg",
+   "div": "top",
+   "elo": 1517,
+   "change30": -10,
+   "played": 19,
+   "form": [
+    {
+     "r": "D",
+     "opp": "AIK",
+     "oppSlug": "aik",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-10-27"
+    },
+    {
+     "r": "W",
+     "opp": "Orgryte",
+     "oppSlug": "orgryte",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "L",
+     "opp": "Hammarby",
+     "oppSlug": "hammarby",
+     "gf": 1,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-11-06"
+    },
+    {
+     "r": "L",
+     "opp": "Hacken",
+     "oppSlug": "hacken",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "GAIS",
+     "oppSlug": "gais",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1497,
+    1488,
+    1462,
+    1468,
+    1474,
+    1503,
+    1511,
+    1509,
+    1502,
+    1522,
+    1506,
+    1508,
+    1498,
+    1514,
+    1521,
+    1527,
+    1527,
+    1518,
+    1529,
+    1517
+   ],
+   "rank": 6,
+   "table": {
+    "pos": 6,
+    "p": 30,
+    "w": 12,
+    "d": 11,
+    "l": 7,
+    "gf": 44,
+    "ga": 34,
+    "pts": 47
+   },
+   "proj": {
+    "pts": 47,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -783,19 +735,10 @@
    "name": "GAIS",
    "slug": "gais",
    "div": "top",
-   "elo": 1457,
-   "change30": -72,
-   "played": 20,
+   "elo": 1467,
+   "change30": -28,
+   "played": 21,
    "form": [
-    {
-     "r": "D",
-     "opp": "Goteborg",
-     "oppSlug": "goteborg",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
     {
      "r": "W",
      "opp": "Kalmar",
@@ -831,10 +774,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-21"
+    },
+    {
+     "r": "D",
+     "opp": "Elfsborg",
+     "oppSlug": "elfsborg",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1514,
     1540,
     1560,
     1567,
@@ -853,29 +804,22 @@
     1495,
     1494,
     1481,
-    1458
+    1458,
+    1467
    ],
    "rank": 7,
-   "next": {
-    "opp": "Elfsborg",
-    "oppSlug": "elfsborg",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.235,
-    "draw": 0.265
-   },
    "table": {
     "pos": 7,
-    "p": 29,
+    "p": 30,
     "w": 12,
-    "d": 7,
+    "d": 8,
     "l": 10,
-    "gf": 39,
-    "ga": 29,
-    "pts": 43
+    "gf": 40,
+    "ga": 30,
+    "pts": 44
    },
    "proj": {
-    "pts": 43.9,
+    "pts": 44,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -884,132 +828,11 @@
      0,
      0,
      0,
-     0.201,
-     0.024,
-     0.226,
-     0.434,
-     0.115,
      0,
      0,
+     1,
      0,
      0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Vasteras SK",
-   "name": "Vasteras SK",
-   "slug": "vasteras-sk",
-   "div": "top",
-   "elo": 1453,
-   "change30": 54,
-   "played": 19,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Halmstad",
-     "oppSlug": "halmstad",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-23"
-    },
-    {
-     "r": "W",
-     "opp": "Degerfors",
-     "oppSlug": "degerfors",
-     "gf": 3,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-28"
-    },
-    {
-     "r": "W",
-     "opp": "Brommapojkarna",
-     "oppSlug": "brommapojkarna",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "D",
-     "opp": "Orgryte",
-     "oppSlug": "orgryte",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-07"
-    },
-    {
-     "r": "L",
-     "opp": "GAIS",
-     "oppSlug": "gais",
-     "gf": 1,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-21"
-    }
-   ],
-   "spark": [
-    1411,
-    1413,
-    1423,
-    1418,
-    1422,
-    1427,
-    1401,
-    1386,
-    1386,
-    1363,
-    1382,
-    1364,
-    1367,
-    1367,
-    1382,
-    1399,
-    1411,
-    1420,
-    1431,
-    1454
-   ],
-   "rank": 8,
-   "next": {
-    "opp": "Hammarby",
-    "oppSlug": "hammarby",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.097,
-    "draw": 0.177
-   },
-   "table": {
-    "pos": 6,
-    "p": 29,
-    "w": 13,
-    "d": 6,
-    "l": 10,
-    "gf": 41,
-    "ga": 41,
-    "pts": 45
-   },
-   "proj": {
-    "pts": 45.5,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0.05,
-     0.375,
-     0.396,
-     0.16,
-     0.02,
      0,
      0,
      0,
@@ -1025,19 +848,10 @@
    "name": "Goteborg",
    "slug": "goteborg",
    "div": "top",
-   "elo": 1449,
-   "change30": -34,
-   "played": 23,
+   "elo": 1442,
+   "change30": -67,
+   "played": 24,
    "form": [
-    {
-     "r": "D",
-     "opp": "GAIS",
-     "oppSlug": "gais",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-25"
-    },
     {
      "r": "D",
      "opp": "Djurgarden",
@@ -1073,10 +887,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-11-23"
+    },
+    {
+     "r": "L",
+     "opp": "Sirius",
+     "oppSlug": "sirius",
+     "gf": 0,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1468,
     1465,
     1470,
     1476,
@@ -1095,29 +917,22 @@
     1509,
     1500,
     1491,
-    1451
+    1451,
+    1442
    ],
-   "rank": 9,
-   "next": {
-    "opp": "Sirius",
-    "oppSlug": "sirius",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.246,
-    "draw": 0.26
-   },
+   "rank": 8,
    "table": {
     "pos": 10,
-    "p": 29,
+    "p": 30,
     "w": 10,
     "d": 9,
-    "l": 10,
+    "l": 11,
     "gf": 37,
-    "ga": 49,
+    "ga": 50,
     "pts": 39
    },
    "proj": {
-    "pts": 40,
+    "pts": 39,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -1146,19 +961,10 @@
    "name": "Kalmar",
    "slug": "kalmar",
    "div": "top",
-   "elo": 1446,
-   "change30": -29,
-   "played": 19,
+   "elo": 1441,
+   "change30": -43,
+   "played": 20,
    "form": [
-    {
-     "r": "L",
-     "opp": "Brommapojkarna",
-     "oppSlug": "brommapojkarna",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "GAIS",
@@ -1194,10 +1000,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-11-23"
+    },
+    {
+     "r": "W",
+     "opp": "AIK",
+     "oppSlug": "aik",
+     "gf": 5,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1484,
     1493,
     1487,
     1490,
@@ -1216,275 +1030,28 @@
     1484,
     1475,
     1460,
-    1448
+    1448,
+    1441
    ],
-   "rank": 10,
-   "next": {
-    "opp": "AIK",
-    "oppSlug": "aik",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.484,
-    "draw": 0.265
-   },
+   "rank": 9,
    "table": {
     "pos": 13,
-    "p": 29,
-    "w": 7,
+    "p": 30,
+    "w": 8,
     "d": 5,
     "l": 17,
-    "gf": 26,
-    "ga": 45,
-    "pts": 26
-   },
-   "proj": {
-    "pts": 27.7,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.006,
-     0.994,
-     0.001,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Mjallby",
-   "name": "Mjallby",
-   "slug": "mjallby",
-   "div": "top",
-   "elo": 1399,
-   "change30": -16,
-   "played": 29,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Hammarby",
-     "oppSlug": "hammarby",
-     "gf": 0,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
-    {
-     "r": "W",
-     "opp": "Orgryte",
-     "oppSlug": "orgryte",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-29"
-    },
-    {
-     "r": "D",
-     "opp": "Kalmar",
-     "oppSlug": "kalmar",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-02"
-    },
-    {
-     "r": "D",
-     "opp": "Brommapojkarna",
-     "oppSlug": "brommapojkarna",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "D",
-     "opp": "Malmo FF",
-     "oppSlug": "malmo-ff",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-21"
-    }
-   ],
-   "spark": [
-    1471,
-    1464,
-    1458,
-    1440,
-    1423,
-    1423,
-    1402,
-    1416,
-    1415,
-    1419,
-    1429,
-    1415,
-    1415,
-    1411,
-    1409,
-    1419,
-    1432,
-    1399,
-    1406,
-    1399
-   ],
-   "rank": 11,
-   "next": {
-    "opp": "Halmstad",
-    "oppSlug": "halmstad",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.397,
-    "draw": 0.288
-   },
-   "table": {
-    "pos": 12,
-    "p": 29,
-    "w": 6,
-    "d": 11,
-    "l": 12,
     "gf": 31,
-    "ga": 44,
+    "ga": 45,
     "pts": 29
    },
    "proj": {
-    "pts": 30.5,
+    "pts": 29,
     "first": 0,
     "top": 0,
     "down": 0,
     "pos": [
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.994,
-     0.006,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Brommapojkarna",
-   "name": "Brommapojkarna",
-   "slug": "brommapojkarna",
-   "div": "top",
-   "elo": 1372,
-   "change30": -6,
-   "played": 19,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Kalmar",
-     "oppSlug": "kalmar",
-     "gf": 3,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
-    {
-     "r": "D",
-     "opp": "Hacken",
-     "oppSlug": "hacken",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-28"
-    },
-    {
-     "r": "L",
-     "opp": "Vasteras SK",
-     "oppSlug": "vasteras-sk",
-     "gf": 0,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "D",
-     "opp": "Mjallby",
-     "oppSlug": "mjallby",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "L",
-     "opp": "Halmstad",
-     "oppSlug": "halmstad",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-11-22"
-    }
-   ],
-   "spark": [
-    1406,
-    1419,
-    1418,
-    1412,
-    1399,
-    1392,
-    1408,
-    1410,
-    1408,
-    1407,
-    1387,
-    1396,
-    1399,
-    1400,
-    1399,
-    1378,
-    1373,
-    1364,
-    1399,
-    1373
-   ],
-   "rank": 12,
-   "next": {
-    "opp": "Malmo FF",
-    "oppSlug": "malmo-ff",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.175,
-    "draw": 0.236
-   },
-   "table": {
-    "pos": 11,
-    "p": 29,
-    "w": 9,
-    "d": 8,
-    "l": 12,
-    "gf": 39,
-    "ga": 47,
-    "pts": 35
-   },
-   "proj": {
-    "pts": 35.7,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
      0,
      0,
      0,
@@ -1498,231 +1065,100 @@
      1,
      0,
      0,
-     0,
-     0,
      0
     ]
    }
   },
   {
-   "club": "Degerfors",
-   "name": "Degerfors",
-   "slug": "degerfors",
+   "club": "Vasteras SK",
+   "name": "Vasteras SK",
+   "slug": "vasteras-sk",
    "div": "top",
-   "elo": 1370,
-   "change30": 23,
-   "played": 19,
+   "elo": 1437,
+   "change30": 26,
+   "played": 20,
    "form": [
     {
-     "r": "L",
-     "opp": "Hacken",
-     "oppSlug": "hacken",
-     "gf": 0,
-     "ga": 4,
+     "r": "W",
+     "opp": "Degerfors",
+     "oppSlug": "degerfors",
+     "gf": 3,
+     "ga": 0,
      "ha": "a",
-     "date": "2026-10-24"
-    },
-    {
-     "r": "L",
-     "opp": "Vasteras SK",
-     "oppSlug": "vasteras-sk",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
      "date": "2026-10-28"
     },
     {
-     "r": "L",
-     "opp": "Djurgarden",
-     "oppSlug": "djurgarden",
+     "r": "W",
+     "opp": "Brommapojkarna",
+     "oppSlug": "brommapojkarna",
      "gf": 1,
-     "ga": 2,
-     "ha": "a",
+     "ga": 0,
+     "ha": "h",
      "date": "2026-11-01"
     },
     {
-     "r": "L",
-     "opp": "GAIS",
-     "oppSlug": "gais",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
+     "r": "D",
+     "opp": "Orgryte",
+     "oppSlug": "orgryte",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
      "date": "2026-11-07"
     },
     {
-     "r": "D",
-     "opp": "AIK",
-     "oppSlug": "aik",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-21"
-    }
-   ],
-   "spark": [
-    1410,
-    1408,
-    1398,
-    1389,
-    1391,
-    1377,
-    1351,
-    1348,
-    1347,
-    1351,
-    1345,
-    1360,
-    1362,
-    1358,
-    1359,
-    1347,
-    1334,
-    1345,
-    1364,
-    1371
-   ],
-   "rank": 13,
-   "next": {
-    "opp": "Orgryte",
-    "oppSlug": "orgryte",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.493,
-    "draw": 0.263
-   },
-   "table": {
-    "pos": 16,
-    "p": 29,
-    "w": 5,
-    "d": 6,
-    "l": 18,
-    "gf": 23,
-    "ga": 48,
-    "pts": 21
-   },
-   "proj": {
-    "pts": 22.8,
-    "first": 0,
-    "top": 0,
-    "down": 0.656,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.344,
-     0.158,
-     0.497
-    ]
-   }
-  },
-  {
-   "club": "AIK",
-   "name": "AIK",
-   "slug": "aik",
-   "div": "top",
-   "elo": 1365,
-   "change30": -39,
-   "played": 19,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Sirius",
-     "oppSlug": "sirius",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
-    {
-     "r": "D",
-     "opp": "Elfsborg",
-     "oppSlug": "elfsborg",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-27"
-    },
-    {
      "r": "L",
      "opp": "GAIS",
      "oppSlug": "gais",
      "gf": 1,
-     "ga": 2,
+     "ga": 3,
      "ha": "a",
-     "date": "2026-11-02"
+     "date": "2026-11-21"
     },
     {
      "r": "W",
-     "opp": "Hacken",
-     "oppSlug": "hacken",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "D",
-     "opp": "Degerfors",
-     "oppSlug": "degerfors",
-     "gf": 0,
+     "opp": "Hammarby",
+     "oppSlug": "hammarby",
+     "gf": 1,
      "ga": 0,
      "ha": "h",
-     "date": "2026-11-21"
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1502,
-    1476,
-    1496,
-    1476,
-    1488,
-    1455,
-    1420,
     1413,
-    1391,
-    1400,
+    1423,
     1418,
-    1403,
-    1413,
-    1412,
-    1409,
-    1404,
-    1397,
-    1398,
-    1374,
-    1366
+    1422,
+    1427,
+    1401,
+    1386,
+    1386,
+    1363,
+    1382,
+    1364,
+    1367,
+    1367,
+    1382,
+    1399,
+    1411,
+    1420,
+    1431,
+    1454,
+    1437
    ],
-   "rank": 14,
-   "next": {
-    "opp": "Kalmar",
-    "oppSlug": "kalmar",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.25,
-    "draw": 0.265
-   },
+   "rank": 10,
    "table": {
-    "pos": 9,
-    "p": 29,
-    "w": 11,
-    "d": 9,
-    "l": 9,
-    "gf": 46,
-    "ga": 49,
-    "pts": 42
+    "pos": 5,
+    "p": 30,
+    "w": 14,
+    "d": 6,
+    "l": 10,
+    "gf": 42,
+    "ga": 41,
+    "pts": 48
    },
    "proj": {
-    "pts": 43,
+    "pts": 48,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -1731,11 +1167,11 @@
      0,
      0,
      0,
+     1,
      0,
-     0.045,
-     0.113,
-     0.12,
-     0.722,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -1751,19 +1187,10 @@
    "name": "Halmstad",
    "slug": "halmstad",
    "div": "top",
-   "elo": 1323,
-   "change30": 53,
-   "played": 19,
+   "elo": 1403,
+   "change30": 128,
+   "played": 20,
    "form": [
-    {
-     "r": "W",
-     "opp": "Vasteras SK",
-     "oppSlug": "vasteras-sk",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-23"
-    },
     {
      "r": "L",
      "opp": "Malmo FF",
@@ -1799,10 +1226,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Mjallby",
+     "oppSlug": "mjallby",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1320,
     1319,
     1303,
     1304,
@@ -1821,32 +1256,25 @@
     1275,
     1274,
     1298,
-    1324
+    1324,
+    1403
    ],
-   "rank": 15,
-   "next": {
-    "opp": "Mjallby",
-    "oppSlug": "mjallby",
-    "ha": "h",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.315,
-    "draw": 0.288
-   },
+   "rank": 11,
    "table": {
     "pos": 15,
-    "p": 29,
-    "w": 6,
+    "p": 30,
+    "w": 7,
     "d": 5,
     "l": 18,
-    "gf": 23,
-    "ga": 52,
-    "pts": 23
+    "gf": 25,
+    "ga": 53,
+    "pts": 26
    },
    "proj": {
-    "pts": 24.2,
+    "pts": 26,
     "first": 0,
     "top": 0,
-    "down": 0.755,
+    "down": 1,
     "pos": [
      0,
      0,
@@ -1861,9 +1289,461 @@
      0,
      0,
      0,
-     0.245,
-     0.562,
-     0.193
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "club": "AIK",
+   "name": "AIK",
+   "slug": "aik",
+   "div": "top",
+   "elo": 1370,
+   "change30": -27,
+   "played": 20,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Elfsborg",
+     "oppSlug": "elfsborg",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-10-27"
+    },
+    {
+     "r": "L",
+     "opp": "GAIS",
+     "oppSlug": "gais",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-02"
+    },
+    {
+     "r": "W",
+     "opp": "Hacken",
+     "oppSlug": "hacken",
+     "gf": 3,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "D",
+     "opp": "Degerfors",
+     "oppSlug": "degerfors",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "L",
+     "opp": "Kalmar",
+     "oppSlug": "kalmar",
+     "gf": 0,
+     "ga": 5,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1476,
+    1496,
+    1476,
+    1488,
+    1455,
+    1420,
+    1413,
+    1391,
+    1400,
+    1418,
+    1403,
+    1413,
+    1412,
+    1409,
+    1404,
+    1397,
+    1398,
+    1374,
+    1366,
+    1370
+   ],
+   "rank": 12,
+   "table": {
+    "pos": 9,
+    "p": 30,
+    "w": 11,
+    "d": 9,
+    "l": 10,
+    "gf": 46,
+    "ga": 54,
+    "pts": 42
+   },
+   "proj": {
+    "pts": 42,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Brommapojkarna",
+   "name": "Brommapojkarna",
+   "slug": "brommapojkarna",
+   "div": "top",
+   "elo": 1354,
+   "change30": -19,
+   "played": 20,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Hacken",
+     "oppSlug": "hacken",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-10-28"
+    },
+    {
+     "r": "L",
+     "opp": "Vasteras SK",
+     "oppSlug": "vasteras-sk",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "D",
+     "opp": "Mjallby",
+     "oppSlug": "mjallby",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "L",
+     "opp": "Halmstad",
+     "oppSlug": "halmstad",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "Malmo FF",
+     "oppSlug": "malmo-ff",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1419,
+    1418,
+    1412,
+    1399,
+    1392,
+    1408,
+    1410,
+    1408,
+    1407,
+    1387,
+    1396,
+    1399,
+    1400,
+    1399,
+    1378,
+    1373,
+    1364,
+    1399,
+    1373,
+    1354
+   ],
+   "rank": 13,
+   "table": {
+    "pos": 11,
+    "p": 30,
+    "w": 9,
+    "d": 9,
+    "l": 12,
+    "gf": 40,
+    "ga": 48,
+    "pts": 36
+   },
+   "proj": {
+    "pts": 36,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Degerfors",
+   "name": "Degerfors",
+   "slug": "degerfors",
+   "div": "top",
+   "elo": 1350,
+   "change30": 16,
+   "played": 20,
+   "form": [
+    {
+     "r": "L",
+     "opp": "Vasteras SK",
+     "oppSlug": "vasteras-sk",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-10-28"
+    },
+    {
+     "r": "L",
+     "opp": "Djurgarden",
+     "oppSlug": "djurgarden",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "L",
+     "opp": "GAIS",
+     "oppSlug": "gais",
+     "gf": 1,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-07"
+    },
+    {
+     "r": "D",
+     "opp": "AIK",
+     "oppSlug": "aik",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "L",
+     "opp": "Orgryte",
+     "oppSlug": "orgryte",
+     "gf": 0,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1408,
+    1398,
+    1389,
+    1391,
+    1377,
+    1351,
+    1348,
+    1347,
+    1351,
+    1345,
+    1360,
+    1362,
+    1358,
+    1359,
+    1347,
+    1334,
+    1345,
+    1364,
+    1371,
+    1350
+   ],
+   "rank": 14,
+   "table": {
+    "pos": 16,
+    "p": 30,
+    "w": 5,
+    "d": 6,
+    "l": 19,
+    "gf": 23,
+    "ga": 50,
+    "pts": 21
+   },
+   "proj": {
+    "pts": 21,
+    "first": 0,
+    "top": 0,
+    "down": 1,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "club": "Mjallby",
+   "name": "Mjallby",
+   "slug": "mjallby",
+   "div": "top",
+   "elo": 1318,
+   "change30": -91,
+   "played": 30,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Orgryte",
+     "oppSlug": "orgryte",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-10-29"
+    },
+    {
+     "r": "D",
+     "opp": "Kalmar",
+     "oppSlug": "kalmar",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-02"
+    },
+    {
+     "r": "D",
+     "opp": "Brommapojkarna",
+     "oppSlug": "brommapojkarna",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "D",
+     "opp": "Malmo FF",
+     "oppSlug": "malmo-ff",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "L",
+     "opp": "Halmstad",
+     "oppSlug": "halmstad",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1464,
+    1458,
+    1440,
+    1423,
+    1423,
+    1402,
+    1416,
+    1415,
+    1419,
+    1429,
+    1415,
+    1415,
+    1411,
+    1409,
+    1419,
+    1432,
+    1399,
+    1406,
+    1399,
+    1318
+   ],
+   "rank": 15,
+   "table": {
+    "pos": 12,
+    "p": 30,
+    "w": 6,
+    "d": 11,
+    "l": 13,
+    "gf": 32,
+    "ga": 46,
+    "pts": 29
+   },
+   "proj": {
+    "pts": 29,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
     ]
    }
   },
@@ -1872,19 +1752,10 @@
    "name": "Orgryte",
    "slug": "orgryte",
    "div": "top",
-   "elo": 1291,
-   "change30": 8,
-   "played": 19,
+   "elo": 1310,
+   "change30": 25,
+   "played": 20,
    "form": [
-    {
-     "r": "D",
-     "opp": "Djurgarden",
-     "oppSlug": "djurgarden",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "Mjallby",
@@ -1920,10 +1791,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-11-23"
+    },
+    {
+     "r": "W",
+     "opp": "Degerfors",
+     "oppSlug": "degerfors",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-29"
     }
    ],
    "spark": [
-    1280,
     1271,
     1279,
     1279,
@@ -1942,32 +1821,25 @@
     1285,
     1285,
     1279,
-    1292
+    1292,
+    1310
    ],
    "rank": 16,
-   "next": {
-    "opp": "Degerfors",
-    "oppSlug": "degerfors",
-    "ha": "a",
-    "kickoff": "2026-11-29T14:00:00.000Z",
-    "win": 0.244,
-    "draw": 0.263
-   },
    "table": {
     "pos": 14,
-    "p": 29,
-    "w": 5,
+    "p": 30,
+    "w": 6,
     "d": 8,
     "l": 16,
-    "gf": 36,
+    "gf": 38,
     "ga": 62,
-    "pts": 23
+    "pts": 26
    },
    "proj": {
-    "pts": 24,
+    "pts": 26,
     "first": 0,
     "top": 0,
-    "down": 0.589,
+    "down": 0,
     "pos": [
      0,
      0,
@@ -1981,10 +1853,10 @@
      0,
      0,
      0,
-     0.001,
-     0.41,
-     0.279,
-     0.31
+     0,
+     1,
+     0,
+     0
     ]
    }
   }
