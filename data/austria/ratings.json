@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:24.055Z",
+ "updated": "2026-12-07T07:01:23.686Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
  "through": "2026-11-29",
@@ -390,14 +390,6 @@
     1585
    ],
    "rank": 4,
-   "next": {
-    "opp": "Austria Vienna",
-    "oppSlug": "austria-vienna",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.507,
-    "draw": 0.264
-   },
    "table": {
     "pos": 6,
     "p": 14,
@@ -487,14 +479,6 @@
     1506
    ],
    "rank": 5,
-   "next": {
-    "opp": "Sturm Graz",
-    "oppSlug": "sturm-graz",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.229,
-    "draw": 0.264
-   },
    "table": {
     "pos": 9,
     "p": 14,
@@ -673,14 +657,6 @@
     1463
    ],
    "rank": 7,
-   "next": {
-    "opp": "Tirol",
-    "oppSlug": "tirol",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.445,
-    "draw": 0.276
-   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -859,14 +835,6 @@
     1449
    ],
    "rank": 9,
-   "next": {
-    "opp": "Ried",
-    "oppSlug": "ried",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.278,
-    "draw": 0.276
-   },
    "table": {
     "pos": 7,
     "p": 14,
@@ -1045,14 +1013,6 @@
     1373
    ],
    "rank": 11,
-   "next": {
-    "opp": "Wolfsberger AC",
-    "oppSlug": "wolfsberger-ac",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.312,
-    "draw": 0.281
-   },
    "table": {
     "pos": 10,
     "p": 14,
@@ -1142,14 +1102,6 @@
     1367
    ],
    "rank": 12,
-   "next": {
-    "opp": "A. Lustenau",
-    "oppSlug": "a-lustenau",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.406,
-    "draw": 0.281
-   },
    "table": {
     "pos": 12,
     "p": 14,

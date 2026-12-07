@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:24.029Z",
+ "updated": "2026-12-07T07:01:23.662Z",
  "league": "superlig",
  "name": "Süper Lig",
  "through": "2026-11-30",
@@ -130,14 +130,6 @@
     1862
    ],
    "rank": 1,
-   "next": {
-    "opp": "Samsunspor",
-    "oppSlug": "samsunspor",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.775,
-    "draw": 0.15
-   },
    "table": {
     "pos": 3,
     "p": 13,
@@ -483,14 +475,6 @@
     1788
    ],
    "rank": 4,
-   "next": {
-    "opp": "Corum",
-    "oppSlug": "corum",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.688,
-    "draw": 0.194
-   },
    "table": {
     "pos": 2,
     "p": 13,
@@ -1060,14 +1044,6 @@
     1575
    ],
    "rank": 9,
-   "next": {
-    "opp": "Trabzonspor",
-    "oppSlug": "trabzonspor",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.118,
-    "draw": 0.194
-   },
    "table": {
     "pos": 11,
     "p": 13,
@@ -1306,14 +1282,6 @@
     1553
    ],
    "rank": 11,
-   "next": {
-    "opp": "Erzurumspor",
-    "oppSlug": "erzurumspor",
-    "ha": "a",
-    "kickoff": "2026-12-06T10:30:00.000Z",
-    "win": 0.312,
-    "draw": 0.295
-   },
    "table": {
     "pos": 8,
     "p": 13,
@@ -1544,14 +1512,6 @@
     1550
    ],
    "rank": 13,
-   "next": {
-    "opp": "Beşiktaş",
-    "oppSlug": "besiktas",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.074,
-    "draw": 0.15
-   },
    "table": {
     "pos": 16,
     "p": 13,
@@ -1667,14 +1627,6 @@
     1523
    ],
    "rank": 14,
-   "next": {
-    "opp": "Kocaelispor",
-    "oppSlug": "kocaelispor",
-    "ha": "h",
-    "kickoff": "2026-12-06T10:30:00.000Z",
-    "win": 0.394,
-    "draw": 0.295
-   },
    "table": {
     "pos": 13,
     "p": 13,
@@ -2020,14 +1972,6 @@
     1457
    ],
    "rank": 17,
-   "next": {
-    "opp": "Eyüpspor",
-    "oppSlug": "eyupspor",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.64,
-    "draw": 0.22
-   },
    "table": {
     "pos": 12,
     "p": 13,
@@ -2143,14 +2087,6 @@
     1289
    ],
    "rank": 18,
-   "next": {
-    "opp": "Gençlerbirliği",
-    "oppSlug": "genclerbirligi",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.141,
-    "draw": 0.22
-   },
    "table": {
     "pos": 18,
     "p": 13,

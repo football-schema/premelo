@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:24.573Z",
+ "updated": "2026-12-07T07:01:24.189Z",
  "league": "poland",
  "name": "Ekstraklasa",
  "through": "2026-11-30",
@@ -129,14 +129,6 @@
     1704
    ],
    "rank": 1,
-   "next": {
-    "opp": "Pogon Szczecin",
-    "oppSlug": "pogon-szczecin",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:45:00.000Z",
-    "win": 0.452,
-    "draw": 0.276
-   },
    "table": {
     "pos": 2,
     "p": 16,
@@ -597,14 +589,6 @@
     1596
    ],
    "rank": 5,
-   "next": {
-    "opp": "Radomiak Radom",
-    "oppSlug": "radomiak-radom",
-    "ha": "a",
-    "kickoff": "2026-12-06T11:15:00.000Z",
-    "win": 0.415,
-    "draw": 0.273
-   },
    "table": {
     "pos": 14,
     "p": 16,
@@ -720,14 +704,6 @@
     1583
    ],
    "rank": 6,
-   "next": {
-    "opp": "Piast Gliwice",
-    "oppSlug": "piast-gliwice",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:30:00.000Z",
-    "win": 0.355,
-    "draw": 0.283
-   },
    "table": {
     "pos": 9,
     "p": 15,
@@ -1418,14 +1394,6 @@
     1538
    ],
    "rank": 12,
-   "next": {
-    "opp": "Gornik Zabrze",
-    "oppSlug": "gornik-zabrze",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:45:00.000Z",
-    "win": 0.272,
-    "draw": 0.276
-   },
    "table": {
     "pos": 5,
     "p": 15,
@@ -1775,14 +1743,6 @@
     1494
    ],
    "rank": 15,
-   "next": {
-    "opp": "Jagiellonia",
-    "oppSlug": "jagiellonia",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:30:00.000Z",
-    "win": 0.362,
-    "draw": 0.283
-   },
    "table": {
     "pos": 4,
     "p": 16,
@@ -2013,14 +1973,6 @@
     1485
    ],
    "rank": 17,
-   "next": {
-    "opp": "Rakow",
-    "oppSlug": "rakow",
-    "ha": "h",
-    "kickoff": "2026-12-06T11:15:00.000Z",
-    "win": 0.312,
-    "draw": 0.273
-   },
    "table": {
     "pos": 16,
     "p": 16,

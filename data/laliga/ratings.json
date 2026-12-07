@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:18.266Z",
+ "updated": "2026-12-07T07:01:18.620Z",
  "league": "laliga",
  "name": "La Liga",
  "through": "2026-12-02",
@@ -253,14 +253,6 @@
     2127
    ],
    "rank": 2,
-   "next": {
-    "opp": "Athletic Club",
-    "oppSlug": "ath-bilbao",
-    "ha": "a",
-    "kickoff": "2026-12-06T15:15:00.000Z",
-    "win": 0.566,
-    "draw": 0.245
-   },
    "table": {
     "pos": 2,
     "p": 15,
@@ -378,14 +370,6 @@
     1991
    ],
    "rank": 3,
-   "next": {
-    "opp": "Real Betis",
-    "oppSlug": "betis",
-    "ha": "h",
-    "kickoff": "2026-12-06T20:00:00.000Z",
-    "win": 0.6,
-    "draw": 0.23
-   },
    "table": {
     "pos": 3,
     "p": 15,
@@ -503,14 +487,6 @@
     1875
    ],
    "rank": 4,
-   "next": {
-    "opp": "Atlético Madrid",
-    "oppSlug": "ath-madrid",
-    "ha": "a",
-    "kickoff": "2026-12-06T20:00:00.000Z",
-    "win": 0.17,
-    "draw": 0.23
-   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -628,14 +604,6 @@
     1873
    ],
    "rank": 5,
-   "next": {
-    "opp": "Real Madrid",
-    "oppSlug": "real-madrid",
-    "ha": "h",
-    "kickoff": "2026-12-06T15:15:00.000Z",
-    "win": 0.189,
-    "draw": 0.245
-   },
    "table": {
     "pos": 8,
     "p": 13,
@@ -1937,14 +1905,6 @@
     1709
    ],
    "rank": 13,
-   "next": {
-    "opp": "Getafe",
-    "oppSlug": "getafe",
-    "ha": "a",
-    "kickoff": "2026-12-06T17:30:00.000Z",
-    "win": 0.296,
-    "draw": 0.3
-   },
    "table": {
     "pos": 16,
     "p": 14,
@@ -2181,14 +2141,6 @@
     1700
    ],
    "rank": 14,
-   "next": {
-    "opp": "Elche",
-    "oppSlug": "elche",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.5,
-    "draw": 0.267
-   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -2659,14 +2611,6 @@
     1668
    ],
    "rank": 17,
-   "next": {
-    "opp": "Osasuna",
-    "oppSlug": "osasuna",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:00:00.000Z",
-    "win": 0.233,
-    "draw": 0.267
-   },
    "table": {
     "pos": 19,
     "p": 14,
@@ -2901,14 +2845,6 @@
     1663
    ],
    "rank": 19,
-   "next": {
-    "opp": "Valencia",
-    "oppSlug": "valencia",
-    "ha": "h",
-    "kickoff": "2026-12-06T17:30:00.000Z",
-    "win": 0.405,
-    "draw": 0.3
-   },
    "table": {
     "pos": 17,
     "p": 14,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:24.124Z",
+ "updated": "2026-12-07T07:01:23.750Z",
  "league": "norway",
  "name": "Eliteserien",
  "through": "2026-11-30",
@@ -582,14 +582,6 @@
     1559
    ],
    "rank": 5,
-   "next": {
-    "opp": "Start",
-    "oppSlug": "start",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.635,
-    "draw": 0.208
-   },
    "table": {
     "pos": 6,
     "p": 28,
@@ -703,14 +695,6 @@
     1524
    ],
    "rank": 6,
-   "next": {
-    "opp": "Kristiansund",
-    "oppSlug": "kristiansund",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.407,
-    "draw": 0.264
-   },
    "table": {
     "pos": 3,
     "p": 28,
@@ -824,14 +808,6 @@
     1521
    ],
    "rank": 7,
-   "next": {
-    "opp": "Sarpsborg 08",
-    "oppSlug": "sarpsborg-08",
-    "ha": "a",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.319,
-    "draw": 0.255
-   },
    "table": {
     "pos": 7,
     "p": 28,
@@ -945,14 +921,6 @@
     1520
    ],
    "rank": 8,
-   "next": {
-    "opp": "Brann",
-    "oppSlug": "brann",
-    "ha": "h",
-    "kickoff": "2026-12-06T13:30:00.000Z",
-    "win": 0.426,
-    "draw": 0.255
-   },
    "table": {
     "pos": 10,
     "p": 28,
@@ -1179,14 +1147,6 @@
     1485
    ],
    "rank": 10,
-   "next": {
-    "opp": "HamKam",
-    "oppSlug": "hamkam",
-    "ha": "a",
-    "kickoff": "2026-12-06T18:15:00.000Z",
-    "win": 0.365,
-    "draw": 0.264
-   },
    "table": {
     "pos": 13,
     "p": 28,
@@ -1300,14 +1260,6 @@
     1481
    ],
    "rank": 11,
-   "next": {
-    "opp": "KFUM Oslo",
-    "oppSlug": "kfum-oslo",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.353,
-    "draw": 0.268
-   },
    "table": {
     "pos": 8,
     "p": 28,
@@ -1534,14 +1486,6 @@
     1435
    ],
    "rank": 13,
-   "next": {
-    "opp": "Fredrikstad",
-    "oppSlug": "fredrikstad",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.379,
-    "draw": 0.268
-   },
    "table": {
     "pos": 12,
     "p": 28,
@@ -1655,14 +1599,6 @@
     1421
    ],
    "rank": 14,
-   "next": {
-    "opp": "Sandefjord",
-    "oppSlug": "sandefjord",
-    "ha": "h",
-    "kickoff": "2026-12-06T18:15:00.000Z",
-    "win": 0.371,
-    "draw": 0.264
-   },
    "table": {
     "pos": 11,
     "p": 28,
@@ -1776,14 +1712,6 @@
     1417
    ],
    "rank": 15,
-   "next": {
-    "opp": "Tromso",
-    "oppSlug": "tromso",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.157,
-    "draw": 0.208
-   },
    "table": {
     "pos": 16,
     "p": 28,
@@ -1897,14 +1825,6 @@
     1412
    ],
    "rank": 16,
-   "next": {
-    "opp": "Lillestrom",
-    "oppSlug": "lillestrom",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:00:00.000Z",
-    "win": 0.329,
-    "draw": 0.264
-   },
    "table": {
     "pos": 14,
     "p": 28,

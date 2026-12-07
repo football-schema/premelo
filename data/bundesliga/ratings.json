@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:01:19.508Z",
+ "updated": "2026-12-07T07:01:19.697Z",
  "league": "bundesliga",
  "name": "Bundesliga",
  "through": "2026-11-29",
@@ -366,14 +366,6 @@
     1945
    ],
    "rank": 3,
-   "next": {
-    "opp": "Schalke 04",
-    "oppSlug": "schalke-04",
-    "ha": "a",
-    "kickoff": "2026-12-06T14:30:00.000Z",
-    "win": 0.576,
-    "draw": 0.244
-   },
    "table": {
     "pos": 1,
     "p": 11,
@@ -604,14 +596,6 @@
     1864
    ],
    "rank": 5,
-   "next": {
-    "opp": "Elversberg",
-    "oppSlug": "elversberg",
-    "ha": "a",
-    "kickoff": "2026-12-06T16:30:00.000Z",
-    "win": 0.503,
-    "draw": 0.251
-   },
    "table": {
     "pos": 9,
     "p": 11,
@@ -1762,14 +1746,6 @@
     1706
    ],
    "rank": 14,
-   "next": {
-    "opp": "Borussia Dortmund",
-    "oppSlug": "dortmund",
-    "ha": "h",
-    "kickoff": "2026-12-06T14:30:00.000Z",
-    "win": 0.18,
-    "draw": 0.244
-   },
    "table": {
     "pos": 16,
     "p": 11,
@@ -2000,14 +1976,6 @@
     1687
    ],
    "rank": 15,
-   "next": {
-    "opp": "VfB Stuttgart",
-    "oppSlug": "stuttgart",
-    "ha": "h",
-    "kickoff": "2026-12-06T16:30:00.000Z",
-    "win": 0.246,
-    "draw": 0.251
-   },
    "table": {
     "pos": 13,
     "p": 11,
