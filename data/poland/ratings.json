@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:01:24.189Z",
+ "updated": "2026-12-08T07:01:22.115Z",
  "league": "poland",
  "name": "Ekstraklasa",
  "through": "2026-11-30",
@@ -1620,14 +1620,6 @@
     1496
    ],
    "rank": 14,
-   "next": {
-    "opp": "Slask Wroclaw",
-    "oppSlug": "slask-wroclaw",
-    "ha": "h",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "win": 0.52,
-    "draw": 0.26
-   },
    "table": {
     "pos": 15,
     "p": 15,
@@ -2088,14 +2080,6 @@
     1431
    ],
    "rank": 18,
-   "next": {
-    "opp": "Wisla Plock",
-    "oppSlug": "wisla-plock",
-    "ha": "a",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "win": 0.22,
-    "draw": 0.26
-   },
    "table": {
     "pos": 17,
     "p": 16,

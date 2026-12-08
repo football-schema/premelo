@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-07T07:01:23.682Z",
+ "updated": "2026-12-08T07:01:21.604Z",
  "league": "superleague",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-07T17:00:00.000Z",
-   "home": "Panetolikos",
-   "away": "Atromitos",
-   "homeSlug": "panetolikos",
-   "awaySlug": "atromitos",
-   "homeName": "Panetolikos",
-   "awayName": "Atromitos",
-   "elo": [
-    1299,
-    1441
-   ],
-   "dr": -82,
-   "H": 0.262,
-   "D": 0.299,
-   "A": 0.439,
-   "xg": [
-    1,
-    1.4
-   ],
-   "O25": 0.398,
-   "btts": 0.465,
-   "scores": [
-    [
-     "1-1",
-     0.143
-    ],
-    [
-     "0-1",
-     0.128
-    ],
-    [
-     "0-0",
-     0.108
-    ],
-    [
-     "1-0",
-     0.092
-    ],
-    [
-     "0-2",
-     0.086
-    ],
-    [
-     "1-2",
-     0.084
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }

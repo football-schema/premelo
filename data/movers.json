@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:01:24.256Z",
+ "updated": "2026-12-08T07:01:22.184Z",
  "up": [
   {
    "league": "ireland",
@@ -18,14 +18,6 @@
    "change": 79
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "hamburg",
-   "name": "Hamburger SV",
-   "elo": 1720,
-   "change": 75
-  },
-  {
    "league": "sweden",
    "leagueName": "Allsvenskan",
    "slug": "hammarby",
@@ -42,14 +34,6 @@
    "change": 48
   },
   {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "buyuksehyr",
-   "name": "İstanbul Başakşehir",
-   "elo": 1665,
-   "change": 43
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "hjk",
@@ -60,10 +44,18 @@
   {
    "league": "bundesliga",
    "leagueName": "Bundesliga",
-   "slug": "augsburg",
-   "name": "FC Augsburg",
-   "elo": 1747,
-   "change": 40
+   "slug": "paderborn",
+   "name": "Paderborn",
+   "elo": 1707,
+   "change": 35
+  },
+  {
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "fenerbahce",
+   "name": "Fenerbahçe",
+   "elo": 1852,
+   "change": 35
   },
   {
    "league": "denmark",
@@ -80,6 +72,14 @@
    "name": "Orgryte",
    "elo": 1310,
    "change": 31
+  },
+  {
+   "league": "ireland",
+   "leagueName": "League of Ireland",
+   "slug": "drogheda",
+   "name": "Drogheda",
+   "elo": 1271,
+   "change": 31
   }
  ],
  "down": [
@@ -90,14 +90,6 @@
    "name": "Mjallby",
    "elo": 1318,
    "change": -88
-  },
-  {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "bayern-munich",
-   "name": "Bayern Munich",
-   "elo": 2096,
-   "change": -83
   },
   {
    "league": "norway",
@@ -140,12 +132,20 @@
    "change": -35
   },
   {
-   "league": "ligue1",
-   "leagueName": "Ligue 1",
-   "slug": "rennes",
-   "name": "Rennes",
-   "elo": 1779,
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "bayern-munich",
+   "name": "Bayern Munich",
+   "elo": 2061,
    "change": -35
+  },
+  {
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "buyuksehyr",
+   "name": "İstanbul Başakşehir",
+   "elo": 1631,
+   "change": -34
   },
   {
    "league": "finland",
@@ -156,12 +156,12 @@
    "change": -32
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "hoffenheim",
-   "name": "Hoffenheim",
-   "elo": 1807,
-   "change": -32
+   "league": "proleague",
+   "leagueName": "Pro League",
+   "slug": "lommel-sk",
+   "name": "Lommel SK",
+   "elo": 1492,
+   "change": -30
   }
  ]
 }

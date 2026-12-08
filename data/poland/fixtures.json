@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-07T07:01:24.189Z",
+ "updated": "2026-12-08T07:01:22.115Z",
  "league": "poland",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-07T18:00:00.000Z",
-   "home": "Wisla Plock",
-   "away": "Slask Wroclaw",
-   "homeSlug": "wisla-plock",
-   "awaySlug": "slask-wroclaw",
-   "homeName": "Wisla Plock",
-   "awayName": "Slask Wroclaw",
-   "elo": [
-    1496,
-    1431
-   ],
-   "dr": 140,
-   "H": 0.52,
-   "D": 0.26,
-   "A": 0.22,
-   "xg": [
-    1.7,
-    1
-   ],
-   "O25": 0.508,
-   "btts": 0.535,
-   "scores": [
-    [
-     "1-1",
-     0.128
-    ],
-    [
-     "1-0",
-     0.105
-    ],
-    [
-     "2-1",
-     0.095
-    ],
-    [
-     "2-0",
-     0.091
-    ],
-    [
-     "0-0",
-     0.071
-    ],
-    [
-     "0-1",
-     0.063
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }

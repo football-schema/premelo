@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "league": "La Liga",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 5461,
+  "matches": 5471,
   "model": {
-   "logloss": 0.9605,
+   "logloss": 0.9604,
    "rps": 0.1925,
    "brier": 0.57
   },
   "elo": {
-   "logloss": 0.9618,
+   "logloss": 0.9617,
    "rps": 0.1928,
    "brier": 0.571
   },
@@ -22,11 +22,11 @@
   }
  },
  "all": {
-  "matches": 10019,
+  "matches": 10029,
   "model": {
    "logloss": 0.9747,
-   "rps": 0.1974,
-   "brier": 0.58
+   "rps": 0.1975,
+   "brier": 0.5799
   },
   "elo": {
    "logloss": 0.9753,
@@ -36,7 +36,7 @@
   "market": {
    "logloss": 0.97,
    "rps": 0.196,
-   "brier": 0.5767
+   "brier": 0.5766
   }
  },
  "params": {
@@ -611,22 +611,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 141,
-   "withOdds": 141,
+   "matches": 151,
+   "withOdds": 151,
    "model": {
-    "logloss": 0.9428,
-    "rps": 0.1884,
-    "brier": 0.5538
+    "logloss": 0.9425,
+    "rps": 0.1892,
+    "brier": 0.554
    },
    "market": {
-    "logloss": 0.9216,
-    "rps": 0.1853,
-    "brier": 0.5419
+    "logloss": 0.9235,
+    "rps": 0.1863,
+    "brier": 0.5434
    },
    "baseline": {
-    "logloss": 1.0889,
-    "rps": 0.2371,
-    "brier": 0.6609
+    "logloss": 1.0855,
+    "rps": 0.2367,
+    "brier": 0.6585
    }
   }
  ],
@@ -639,7 +639,7 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 502,
+   "matches": 503,
    "predicted": 0.154,
    "actual": 0.147
   },
@@ -657,19 +657,19 @@
   },
   {
    "bucket": "40-50%",
-   "matches": 2673,
+   "matches": 2675,
    "predicted": 0.451,
    "actual": 0.463
   },
   {
    "bucket": "50-60%",
-   "matches": 1854,
+   "matches": 1858,
    "predicted": 0.544,
    "actual": 0.549
   },
   {
    "bucket": "60-70%",
-   "matches": 1025,
+   "matches": 1027,
    "predicted": 0.644,
    "actual": 0.67
   },
@@ -681,8 +681,8 @@
   },
   {
    "bucket": "80-90%",
-   "matches": 309,
-   "predicted": 0.848,
+   "matches": 310,
+   "predicted": 0.849,
    "actual": 0.845
   },
   {

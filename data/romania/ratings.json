@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:01:24.195Z",
+ "updated": "2026-12-08T07:01:22.122Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-11-30",
@@ -212,14 +212,6 @@
     1626
    ],
    "rank": 2,
-   "next": {
-    "opp": "Otelul",
-    "oppSlug": "otelul",
-    "ha": "h",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "win": 0.67,
-    "draw": 0.219
-   },
    "table": {
     "pos": 3,
     "p": 17,
@@ -576,14 +568,6 @@
     1476
    ],
    "rank": 6,
-   "next": {
-    "opp": "Sepsi Sf. Gheorghe",
-    "oppSlug": "sepsi-sf-gheorghe",
-    "ha": "a",
-    "kickoff": "2026-12-07T15:00:00.000Z",
-    "win": 0.395,
-    "draw": 0.308
-   },
    "table": {
     "pos": 6,
     "p": 17,
@@ -851,14 +835,6 @@
     1420
    ],
    "rank": 9,
-   "next": {
-    "opp": "Dinamo Bucuresti",
-    "oppSlug": "dinamo-bucuresti",
-    "ha": "a",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "win": 0.111,
-    "draw": 0.219
-   },
    "table": {
     "pos": 14,
     "p": 17,
@@ -1304,14 +1280,6 @@
     1369
    ],
    "rank": 14,
-   "next": {
-    "opp": "Corvinul",
-    "oppSlug": "corvinul",
-    "ha": "h",
-    "kickoff": "2026-12-07T15:00:00.000Z",
-    "win": 0.296,
-    "draw": 0.308
-   },
    "table": {
     "pos": 10,
     "p": 17,

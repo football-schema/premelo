@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-07T07:01:22.590Z",
+ "updated": "2026-12-08T07:01:20.582Z",
  "league": "primeira",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-07T20:15:00.000Z",
-   "home": "Alverca",
-   "away": "Moreirense",
-   "homeSlug": "alverca",
-   "awaySlug": "moreirense",
-   "homeName": "Alverca",
-   "awayName": "Moreirense",
-   "elo": [
-    1607,
-    1492
-   ],
-   "dr": 161,
-   "H": 0.525,
-   "D": 0.272,
-   "A": 0.203,
-   "xg": [
-    1.6,
-    0.9
-   ],
-   "O25": 0.442,
-   "btts": 0.474,
-   "scores": [
-    [
-     "1-1",
-     0.131
-    ],
-    [
-     "1-0",
-     0.128
-    ],
-    [
-     "2-0",
-     0.102
-    ],
-    [
-     "0-0",
-     0.092
-    ],
-    [
-     "2-1",
-     0.091
-    ],
-    [
-     "0-1",
-     0.072
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }

@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-07T07:01:23.694Z",
+ "updated": "2026-12-08T07:01:21.614Z",
  "league": "denmark",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-07T18:00:00.000Z",
-   "home": "Viborg",
-   "away": "Sonderjyske",
-   "homeSlug": "viborg",
-   "awaySlug": "sonderjyske",
-   "homeName": "Viborg",
-   "awayName": "Sonderjyske",
-   "elo": [
-    1654,
-    1455
-   ],
-   "dr": 240,
-   "H": 0.654,
-   "D": 0.214,
-   "A": 0.133,
-   "xg": [
-    2.2,
-    0.9
-   ],
-   "O25": 0.58,
-   "btts": 0.529,
-   "scores": [
-    [
-     "1-1",
-     0.107
-    ],
-    [
-     "2-0",
-     0.107
-    ],
-    [
-     "1-0",
-     0.096
-    ],
-    [
-     "2-1",
-     0.095
-    ],
-    [
-     "3-0",
-     0.079
-    ],
-    [
-     "3-1",
-     0.07
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }
