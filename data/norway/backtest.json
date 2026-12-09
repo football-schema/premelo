@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "league": "Eliteserien",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 3606,
+  "matches": 3614,
   "model": {
-   "logloss": 0.9893,
-   "rps": 0.2045,
-   "brier": 0.5897
+   "logloss": 0.9891,
+   "rps": 0.2044,
+   "brier": 0.5895
   },
   "elo": {
-   "logloss": 0.9901,
-   "rps": 0.2046,
-   "brier": 0.5901
+   "logloss": 0.9898,
+   "rps": 0.2045,
+   "brier": 0.59
   },
   "market": {
-   "logloss": 0.9822,
-   "rps": 0.2023,
-   "brier": 0.5847
+   "logloss": 0.9819,
+   "rps": 0.2022,
+   "brier": 0.5845
   }
  },
  "params": {
@@ -353,37 +353,37 @@
   },
   {
    "season": "2026",
-   "matches": 224,
-   "withOdds": 224,
+   "matches": 232,
+   "withOdds": 232,
    "model": {
-    "logloss": 0.9427,
-    "rps": 0.1998,
-    "brier": 0.5551
+    "logloss": 0.9409,
+    "rps": 0.1987,
+    "brier": 0.554
    },
    "market": {
-    "logloss": 0.9378,
-    "rps": 0.1985,
-    "brier": 0.5516
+    "logloss": 0.9351,
+    "rps": 0.1971,
+    "brier": 0.5497
    },
    "baseline": {
-    "logloss": 1.0349,
-    "rps": 0.2303,
-    "brier": 0.6229
+    "logloss": 1.0352,
+    "rps": 0.23,
+    "brier": 0.623
    }
   }
  ],
  "calibration": [
   {
    "bucket": "0-10%",
-   "matches": 14,
+   "matches": 15,
    "predicted": 0.081,
    "actual": 0
   },
   {
    "bucket": "10-20%",
-   "matches": 140,
+   "matches": 141,
    "predicted": 0.162,
-   "actual": 0.179
+   "actual": 0.177
   },
   {
    "bucket": "20-30%",
@@ -393,15 +393,15 @@
   },
   {
    "bucket": "30-40%",
-   "matches": 740,
+   "matches": 743,
    "predicted": 0.354,
    "actual": 0.365
   },
   {
    "bucket": "40-50%",
-   "matches": 850,
+   "matches": 852,
    "predicted": 0.45,
-   "actual": 0.466
+   "actual": 0.467
   },
   {
    "bucket": "50-60%",
@@ -411,9 +411,9 @@
   },
   {
    "bucket": "60-70%",
-   "matches": 445,
+   "matches": 446,
    "predicted": 0.643,
-   "actual": 0.638
+   "actual": 0.639
   },
   {
    "bucket": "70-80%",

@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "league": "Ekstraklasa",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 4224,
+  "matches": 4233,
   "model": {
    "logloss": 1.046,
    "rps": 0.2167,
    "brier": 0.6293
   },
   "elo": {
-   "logloss": 1.0467,
+   "logloss": 1.0466,
    "rps": 0.2169,
-   "brier": 0.6297
+   "brier": 0.6296
   },
   "market": {
    "logloss": 1.039,
@@ -352,22 +352,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 142,
-   "withOdds": 142,
+   "matches": 151,
+   "withOdds": 151,
    "model": {
-    "logloss": 1.016,
-    "rps": 0.2192,
+    "logloss": 1.0161,
+    "rps": 0.219,
     "brier": 0.6081
    },
    "market": {
-    "logloss": 1.0068,
-    "rps": 0.2173,
-    "brier": 0.6027
+    "logloss": 1.0087,
+    "rps": 0.2177,
+    "brier": 0.6038
    },
    "baseline": {
-    "logloss": 1.0478,
-    "rps": 0.2306,
-    "brier": 0.6314
+    "logloss": 1.0518,
+    "rps": 0.2319,
+    "brier": 0.6342
    }
   }
  ],
@@ -386,27 +386,27 @@
   },
   {
    "bucket": "20-30%",
-   "matches": 465,
+   "matches": 467,
    "predicted": 0.259,
-   "actual": 0.282
+   "actual": 0.283
   },
   {
    "bucket": "30-40%",
-   "matches": 1079,
+   "matches": 1084,
    "predicted": 0.355,
-   "actual": 0.377
+   "actual": 0.375
   },
   {
    "bucket": "40-50%",
-   "matches": 1321,
+   "matches": 1322,
    "predicted": 0.448,
-   "actual": 0.447
+   "actual": 0.448
   },
   {
    "bucket": "50-60%",
-   "matches": 837,
+   "matches": 838,
    "predicted": 0.544,
-   "actual": 0.524
+   "actual": 0.525
   },
   {
    "bucket": "60-70%",

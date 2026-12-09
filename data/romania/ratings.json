@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T07:01:22.122Z",
+ "updated": "2026-12-09T07:01:14.066Z",
  "league": "romania",
  "name": "Liga I",
- "through": "2026-11-30",
+ "through": "2026-12-07",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -50,19 +50,10 @@
    "name": "Univ. Craiova",
    "slug": "univ-craiova",
    "div": "top",
-   "elo": 1723,
-   "change30": 20,
-   "played": 29,
+   "elo": 1708,
+   "change30": -14,
+   "played": 30,
    "form": [
-    {
-     "r": "W",
-     "opp": "Sepsi Sf. Gheorghe",
-     "oppSlug": "sepsi-sf-gheorghe",
-     "gf": 5,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-26"
-    },
     {
      "r": "W",
      "opp": "FC Botosani",
@@ -98,10 +89,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-30"
+    },
+    {
+     "r": "W",
+     "opp": "Petrolul",
+     "oppSlug": "petrolul",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-06"
     }
    ],
    "spark": [
-    1603,
     1607,
     1601,
     1602,
@@ -120,18 +119,19 @@
     1723,
     1731,
     1726,
-    1723
+    1723,
+    1708
    ],
    "rank": 1,
    "table": {
     "pos": 1,
-    "p": 17,
-    "w": 12,
+    "p": 18,
+    "w": 13,
     "d": 3,
     "l": 2,
-    "gf": 43,
+    "gf": 44,
     "ga": 13,
-    "pts": 39
+    "pts": 42
    }
   },
   {
@@ -139,19 +139,10 @@
    "name": "Dinamo Bucuresti",
    "slug": "dinamo-bucuresti",
    "div": "top",
-   "elo": 1626,
-   "change30": -25,
-   "played": 17,
+   "elo": 1618,
+   "change30": -18,
+   "played": 18,
    "form": [
-    {
-     "r": "D",
-     "opp": "CFR Cluj",
-     "oppSlug": "cfr-cluj",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-25"
-    },
     {
      "r": "W",
      "opp": "UTA Arad",
@@ -187,10 +178,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-11-30"
+    },
+    {
+     "r": "W",
+     "opp": "Otelul",
+     "oppSlug": "otelul",
+     "gf": 3,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-07"
     }
    ],
    "spark": [
-    1576,
     1606,
     1563,
     1565,
@@ -209,18 +208,19 @@
     1650,
     1636,
     1624,
-    1626
+    1626,
+    1618
    ],
    "rank": 2,
    "table": {
     "pos": 3,
-    "p": 17,
-    "w": 10,
+    "p": 18,
+    "w": 11,
     "d": 3,
     "l": 4,
-    "gf": 33,
+    "gf": 36,
     "ga": 15,
-    "pts": 33
+    "pts": 36
    }
   },
   {
@@ -228,19 +228,10 @@
    "name": "FCSB",
    "slug": "fcsb",
    "div": "top",
-   "elo": 1593,
-   "change30": -19,
-   "played": 19,
+   "elo": 1610,
+   "change30": 28,
+   "played": 20,
    "form": [
-    {
-     "r": "W",
-     "opp": "FC Rapid Bucuresti",
-     "oppSlug": "fc-rapid-bucuresti",
-     "gf": 4,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "U. Cluj",
@@ -276,10 +267,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-11-28"
+    },
+    {
+     "r": "W",
+     "opp": "Farul Constanta",
+     "oppSlug": "farul-constanta",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-04"
     }
    ],
    "spark": [
-    1590,
     1608,
     1589,
     1577,
@@ -298,18 +297,19 @@
     1606,
     1582,
     1581,
-    1593
+    1593,
+    1610
    ],
    "rank": 3,
    "table": {
     "pos": 7,
-    "p": 17,
-    "w": 7,
+    "p": 18,
+    "w": 8,
     "d": 4,
     "l": 6,
-    "gf": 22,
+    "gf": 24,
     "ga": 21,
-    "pts": 25
+    "pts": 28
    }
   },
   {
@@ -317,19 +317,10 @@
    "name": "FC Rapid Bucuresti",
    "slug": "fc-rapid-bucuresti",
    "div": "top",
-   "elo": 1582,
-   "change30": 7,
-   "played": 17,
+   "elo": 1566,
+   "change30": -8,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "FCSB",
-     "oppSlug": "fcsb",
-     "gf": 1,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
     {
      "r": "W",
      "opp": "Csikszereda M. Ciuc",
@@ -365,10 +356,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "CFR Cluj",
+     "oppSlug": "cfr-cluj",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-05"
     }
    ],
    "spark": [
-    1540,
     1540,
     1585,
     1564,
@@ -387,18 +386,19 @@
     1575,
     1574,
     1583,
-    1582
+    1582,
+    1566
    ],
    "rank": 4,
    "table": {
     "pos": 2,
-    "p": 17,
-    "w": 11,
+    "p": 18,
+    "w": 12,
     "d": 4,
     "l": 2,
-    "gf": 32,
+    "gf": 33,
     "ga": 15,
-    "pts": 37
+    "pts": 40
    }
   },
   {
@@ -406,19 +406,10 @@
    "name": "U. Cluj",
    "slug": "u-cluj",
    "div": "top",
-   "elo": 1516,
-   "change30": -15,
-   "played": 21,
+   "elo": 1520,
+   "change30": -12,
+   "played": 22,
    "form": [
-    {
-     "r": "W",
-     "opp": "Corvinul",
-     "oppSlug": "corvinul",
-     "gf": 3,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-23"
-    },
     {
      "r": "W",
      "opp": "FCSB",
@@ -454,10 +445,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-27"
+    },
+    {
+     "r": "W",
+     "opp": "FC Botosani",
+     "oppSlug": "fc-botosani",
+     "gf": 4,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-06"
     }
    ],
    "spark": [
-    1580,
     1571,
     1564,
     1474,
@@ -476,18 +475,19 @@
     1538,
     1532,
     1541,
-    1516
+    1516,
+    1520
    ],
    "rank": 5,
    "table": {
-    "pos": 5,
-    "p": 17,
-    "w": 9,
+    "pos": 4,
+    "p": 18,
+    "w": 10,
     "d": 2,
     "l": 6,
-    "gf": 29,
-    "ga": 23,
-    "pts": 29
+    "gf": 33,
+    "ga": 24,
+    "pts": 32
    }
   },
   {
@@ -495,19 +495,10 @@
    "name": "Corvinul",
    "slug": "corvinul",
    "div": "top",
-   "elo": 1476,
-   "change30": 56,
-   "played": 17,
+   "elo": 1492,
+   "change30": 47,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "U. Cluj",
-     "oppSlug": "u-cluj",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-23"
-    },
     {
      "r": "W",
      "opp": "FC Arges",
@@ -543,10 +534,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-11-28"
+    },
+    {
+     "r": "W",
+     "opp": "Sepsi Sf. Gheorghe",
+     "oppSlug": "sepsi-sf-gheorghe",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-07"
     }
    ],
    "spark": [
-    1401,
     1392,
     1379,
     1425,
@@ -565,18 +564,197 @@
     1420,
     1445,
     1457,
-    1476
+    1476,
+    1492
    ],
    "rank": 6,
    "table": {
-    "pos": 6,
-    "p": 17,
-    "w": 8,
+    "pos": 5,
+    "p": 18,
+    "w": 9,
     "d": 4,
     "l": 5,
-    "gf": 23,
+    "gf": 25,
     "ga": 17,
-    "pts": 28
+    "pts": 31
+   }
+  },
+  {
+   "club": "Otelul",
+   "name": "Otelul",
+   "slug": "otelul",
+   "div": "top",
+   "elo": 1428,
+   "change30": 60,
+   "played": 18,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Sepsi Sf. Gheorghe",
+     "oppSlug": "sepsi-sf-gheorghe",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "D",
+     "opp": "FC Botosani",
+     "oppSlug": "fc-botosani",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-09"
+    },
+    {
+     "r": "L",
+     "opp": "CFR Cluj",
+     "oppSlug": "cfr-cluj",
+     "gf": 2,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "W",
+     "opp": "UTA Arad",
+     "oppSlug": "uta-arad",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "L",
+     "opp": "Dinamo Bucuresti",
+     "oppSlug": "dinamo-bucuresti",
+     "gf": 0,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-07"
+    }
+   ],
+   "spark": [
+    1431,
+    1430,
+    1467,
+    1452,
+    1453,
+    1425,
+    1421,
+    1427,
+    1432,
+    1401,
+    1359,
+    1333,
+    1333,
+    1332,
+    1352,
+    1368,
+    1393,
+    1406,
+    1420,
+    1428
+   ],
+   "rank": 7,
+   "table": {
+    "pos": 14,
+    "p": 18,
+    "w": 3,
+    "d": 7,
+    "l": 8,
+    "gf": 20,
+    "ga": 29,
+    "pts": 16
+   }
+  },
+  {
+   "club": "Petrolul",
+   "name": "Petrolul",
+   "slug": "petrolul",
+   "div": "top",
+   "elo": 1422,
+   "change30": -2,
+   "played": 18,
+   "form": [
+    {
+     "r": "D",
+     "opp": "CFR Cluj",
+     "oppSlug": "cfr-cluj",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-10-31"
+    },
+    {
+     "r": "W",
+     "opp": "UTA Arad",
+     "oppSlug": "uta-arad",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-06"
+    },
+    {
+     "r": "W",
+     "opp": "Dinamo Bucuresti",
+     "oppSlug": "dinamo-bucuresti",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "L",
+     "opp": "FC Arges",
+     "oppSlug": "fc-arges",
+     "gf": 0,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-27"
+    },
+    {
+     "r": "L",
+     "opp": "Univ. Craiova",
+     "oppSlug": "univ-craiova",
+     "gf": 0,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-06"
+    }
+   ],
+   "spark": [
+    1475,
+    1477,
+    1472,
+    1414,
+    1367,
+    1384,
+    1393,
+    1371,
+    1381,
+    1406,
+    1379,
+    1405,
+    1388,
+    1392,
+    1410,
+    1425,
+    1424,
+    1435,
+    1406,
+    1422
+   ],
+   "rank": 8,
+   "table": {
+    "pos": 6,
+    "p": 18,
+    "w": 9,
+    "d": 3,
+    "l": 6,
+    "gf": 21,
+    "ga": 20,
+    "pts": 30
    }
   },
   {
@@ -584,19 +762,10 @@
    "name": "UTA Arad",
    "slug": "uta-arad",
    "div": "top",
-   "elo": 1438,
-   "change30": -18,
-   "played": 17,
+   "elo": 1420,
+   "change30": -41,
+   "played": 18,
    "form": [
-    {
-     "r": "W",
-     "opp": "FC Arges",
-     "oppSlug": "fc-arges",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "Dinamo Bucuresti",
@@ -632,10 +801,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "FC Voluntari",
+     "oppSlug": "fc-voluntari",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-06"
     }
    ],
    "spark": [
-    1390,
     1437,
     1416,
     1449,
@@ -654,18 +831,19 @@
     1458,
     1461,
     1454,
-    1438
+    1438,
+    1420
    ],
-   "rank": 7,
+   "rank": 9,
    "table": {
-    "pos": 12,
-    "p": 17,
-    "w": 5,
+    "pos": 10,
+    "p": 18,
+    "w": 6,
     "d": 3,
     "l": 9,
-    "gf": 18,
+    "gf": 19,
     "ga": 27,
-    "pts": 18
+    "pts": 21
    }
   },
   {
@@ -673,19 +851,10 @@
    "name": "Farul Constanta",
    "slug": "farul-constanta",
    "div": "top",
-   "elo": 1430,
-   "change30": -17,
-   "played": 17,
+   "elo": 1414,
+   "change30": -46,
+   "played": 18,
    "form": [
-    {
-     "r": "W",
-     "opp": "Otelul",
-     "oppSlug": "otelul",
-     "gf": 4,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
     {
      "r": "W",
      "opp": "FC Voluntari",
@@ -721,10 +890,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-11-28"
+    },
+    {
+     "r": "L",
+     "opp": "FCSB",
+     "oppSlug": "fcsb",
+     "gf": 0,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-04"
     }
    ],
    "spark": [
-    1418,
     1473,
     1490,
     1500,
@@ -743,107 +920,19 @@
     1458,
     1460,
     1451,
-    1430
+    1430,
+    1414
    ],
-   "rank": 8,
+   "rank": 10,
    "table": {
     "pos": 8,
-    "p": 17,
+    "p": 18,
     "w": 6,
     "d": 6,
-    "l": 5,
+    "l": 6,
     "gf": 27,
-    "ga": 27,
+    "ga": 29,
     "pts": 24
-   }
-  },
-  {
-   "club": "Otelul",
-   "name": "Otelul",
-   "slug": "otelul",
-   "div": "top",
-   "elo": 1420,
-   "change30": 68,
-   "played": 17,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Farul Constanta",
-     "oppSlug": "farul-constanta",
-     "gf": 3,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-10-25"
-    },
-    {
-     "r": "D",
-     "opp": "Sepsi Sf. Gheorghe",
-     "oppSlug": "sepsi-sf-gheorghe",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "D",
-     "opp": "FC Botosani",
-     "oppSlug": "fc-botosani",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-09"
-    },
-    {
-     "r": "L",
-     "opp": "CFR Cluj",
-     "oppSlug": "cfr-cluj",
-     "gf": 2,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
-    {
-     "r": "W",
-     "opp": "UTA Arad",
-     "oppSlug": "uta-arad",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-29"
-    }
-   ],
-   "spark": [
-    1414,
-    1431,
-    1430,
-    1467,
-    1452,
-    1453,
-    1425,
-    1421,
-    1427,
-    1432,
-    1401,
-    1359,
-    1333,
-    1333,
-    1332,
-    1352,
-    1368,
-    1393,
-    1406,
-    1420
-   ],
-   "rank": 9,
-   "table": {
-    "pos": 14,
-    "p": 17,
-    "w": 3,
-    "d": 7,
-    "l": 7,
-    "gf": 20,
-    "ga": 26,
-    "pts": 16
    }
   },
   {
@@ -851,19 +940,10 @@
    "name": "FC Arges",
    "slug": "fc-arges",
    "div": "top",
-   "elo": 1419,
-   "change30": 43,
-   "played": 17,
+   "elo": 1406,
+   "change30": 15,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "UTA Arad",
-     "oppSlug": "uta-arad",
-     "gf": 0,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "Corvinul",
@@ -899,10 +979,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-27"
+    },
+    {
+     "r": "D",
+     "opp": "Csikszereda M. Ciuc",
+     "oppSlug": "csikszereda-m-ciuc",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-05"
     }
    ],
    "spark": [
-    1415,
     1415,
     1438,
     1418,
@@ -921,107 +1009,19 @@
     1376,
     1391,
     1392,
-    1419
-   ],
-   "rank": 10,
-   "table": {
-    "pos": 11,
-    "p": 17,
-    "w": 5,
-    "d": 4,
-    "l": 8,
-    "gf": 11,
-    "ga": 17,
-    "pts": 19
-   }
-  },
-  {
-   "club": "Petrolul",
-   "name": "Petrolul",
-   "slug": "petrolul",
-   "div": "top",
-   "elo": 1406,
-   "change30": -19,
-   "played": 17,
-   "form": [
-    {
-     "r": "W",
-     "opp": "FC Botosani",
-     "oppSlug": "fc-botosani",
-     "gf": 3,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-23"
-    },
-    {
-     "r": "D",
-     "opp": "CFR Cluj",
-     "oppSlug": "cfr-cluj",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
-    {
-     "r": "W",
-     "opp": "UTA Arad",
-     "oppSlug": "uta-arad",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-06"
-    },
-    {
-     "r": "W",
-     "opp": "Dinamo Bucuresti",
-     "oppSlug": "dinamo-bucuresti",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
-    {
-     "r": "L",
-     "opp": "FC Arges",
-     "oppSlug": "fc-arges",
-     "gf": 0,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-27"
-    }
-   ],
-   "spark": [
-    1474,
-    1475,
-    1477,
-    1472,
-    1414,
-    1367,
-    1384,
-    1393,
-    1371,
-    1381,
-    1406,
-    1379,
-    1405,
-    1388,
-    1392,
-    1410,
-    1425,
-    1424,
-    1435,
+    1419,
     1406
    ],
    "rank": 11,
    "table": {
-    "pos": 4,
-    "p": 17,
-    "w": 9,
-    "d": 3,
-    "l": 5,
-    "gf": 21,
-    "ga": 19,
-    "pts": 30
+    "pos": 12,
+    "p": 18,
+    "w": 5,
+    "d": 5,
+    "l": 8,
+    "gf": 11,
+    "ga": 17,
+    "pts": 20
    }
   },
   {
@@ -1029,19 +1029,10 @@
    "name": "CFR Cluj",
    "slug": "cfr-cluj",
    "div": "top",
-   "elo": 1385,
-   "change30": -35,
-   "played": 21,
+   "elo": 1400,
+   "change30": -20,
+   "played": 22,
    "form": [
-    {
-     "r": "D",
-     "opp": "Dinamo Bucuresti",
-     "oppSlug": "dinamo-bucuresti",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
     {
      "r": "D",
      "opp": "Petrolul",
@@ -1077,10 +1068,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-28"
+    },
+    {
+     "r": "L",
+     "opp": "FC Rapid Bucuresti",
+     "oppSlug": "fc-rapid-bucuresti",
+     "gf": 0,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-05"
     }
    ],
    "spark": [
-    1514,
     1527,
     1529,
     1503,
@@ -1099,17 +1098,18 @@
     1420,
     1420,
     1407,
-    1385
+    1385,
+    1400
    ],
    "rank": 12,
    "table": {
     "pos": 9,
-    "p": 17,
+    "p": 18,
     "w": 6,
     "d": 5,
-    "l": 6,
+    "l": 7,
     "gf": 23,
-    "ga": 23,
+    "ga": 24,
     "pts": 23
    }
   },
@@ -1118,19 +1118,10 @@
    "name": "FC Botosani",
    "slug": "fc-botosani",
    "div": "top",
-   "elo": 1369,
-   "change30": -49,
-   "played": 17,
+   "elo": 1365,
+   "change30": -38,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "Petrolul",
-     "oppSlug": "petrolul",
-     "gf": 1,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-23"
-    },
     {
      "r": "L",
      "opp": "Univ. Craiova",
@@ -1166,10 +1157,18 @@
      "ga": 5,
      "ha": "a",
      "date": "2026-11-29"
+    },
+    {
+     "r": "L",
+     "opp": "U. Cluj",
+     "oppSlug": "u-cluj",
+     "gf": 1,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-12-06"
     }
    ],
    "spark": [
-    1409,
     1412,
     1378,
     1420,
@@ -1188,17 +1187,18 @@
     1403,
     1380,
     1369,
-    1369
+    1369,
+    1365
    ],
    "rank": 13,
    "table": {
     "pos": 13,
-    "p": 17,
+    "p": 18,
     "w": 3,
     "d": 7,
-    "l": 7,
-    "gf": 22,
-    "ga": 28,
+    "l": 8,
+    "gf": 23,
+    "ga": 32,
     "pts": 16
    }
   },
@@ -1207,19 +1207,10 @@
    "name": "Sepsi Sf. Gheorghe",
    "slug": "sepsi-sf-gheorghe",
    "div": "top",
-   "elo": 1369,
+   "elo": 1353,
    "change30": 1,
-   "played": 17,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "Univ. Craiova",
-     "oppSlug": "univ-craiova",
-     "gf": 0,
-     "ga": 5,
-     "ha": "h",
-     "date": "2026-10-26"
-    },
     {
      "r": "D",
      "opp": "Otelul",
@@ -1255,10 +1246,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-11-27"
+    },
+    {
+     "r": "L",
+     "opp": "Corvinul",
+     "oppSlug": "corvinul",
+     "gf": 0,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-07"
     }
    ],
    "spark": [
-    1482,
     1499,
     1519,
     1358,
@@ -1277,17 +1276,18 @@
     1352,
     1355,
     1346,
-    1369
+    1369,
+    1353
    ],
    "rank": 14,
    "table": {
-    "pos": 10,
-    "p": 17,
+    "pos": 11,
+    "p": 18,
     "w": 5,
     "d": 6,
-    "l": 6,
+    "l": 7,
     "gf": 13,
-    "ga": 23,
+    "ga": 25,
     "pts": 21
    }
   },
@@ -1296,19 +1296,10 @@
    "name": "FC Voluntari",
    "slug": "fc-voluntari",
    "div": "top",
-   "elo": 1320,
-   "change30": 18,
-   "played": 17,
+   "elo": 1338,
+   "change30": 47,
+   "played": 18,
    "form": [
-    {
-     "r": "L",
-     "opp": "Csikszereda M. Ciuc",
-     "oppSlug": "csikszereda-m-ciuc",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "Farul Constanta",
@@ -1344,10 +1335,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-11-28"
+    },
+    {
+     "r": "L",
+     "opp": "UTA Arad",
+     "oppSlug": "uta-arad",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-06"
     }
    ],
    "spark": [
-    1383,
     1380,
     1429,
     1407,
@@ -1366,17 +1365,18 @@
     1291,
     1289,
     1300,
-    1320
+    1320,
+    1338
    ],
    "rank": 15,
    "table": {
     "pos": 15,
-    "p": 17,
+    "p": 18,
     "w": 2,
     "d": 4,
-    "l": 11,
+    "l": 12,
     "gf": 18,
-    "ga": 36,
+    "ga": 37,
     "pts": 10
    }
   },
@@ -1385,19 +1385,10 @@
    "name": "Csikszereda M. Ciuc",
    "slug": "csikszereda-m-ciuc",
    "div": "top",
-   "elo": 1210,
-   "change30": -19,
-   "played": 17,
+   "elo": 1223,
+   "change30": -14,
+   "played": 18,
    "form": [
-    {
-     "r": "W",
-     "opp": "FC Voluntari",
-     "oppSlug": "fc-voluntari",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-24"
-    },
     {
      "r": "L",
      "opp": "FC Rapid Bucuresti",
@@ -1433,10 +1424,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-11-28"
+    },
+    {
+     "r": "D",
+     "opp": "FC Arges",
+     "oppSlug": "fc-arges",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-05"
     }
    ],
    "spark": [
-    1411,
     1364,
     1360,
     1295,
@@ -1455,18 +1454,19 @@
     1229,
     1237,
     1224,
-    1210
+    1210,
+    1223
    ],
    "rank": 16,
    "table": {
     "pos": 16,
-    "p": 17,
+    "p": 18,
     "w": 1,
-    "d": 3,
+    "d": 4,
     "l": 13,
     "gf": 9,
     "ga": 34,
-    "pts": 6
+    "pts": 7
    }
   }
  ]

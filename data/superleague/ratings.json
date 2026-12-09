@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:01:21.604Z",
+ "updated": "2026-12-09T07:01:13.591Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-07",
@@ -139,9 +139,9 @@
    "name": "AEK Athens",
    "slug": "aek",
    "div": "top",
-   "elo": 1771,
-   "change30": 11,
-   "played": 18,
+   "elo": 1770,
+   "change30": 10,
+   "played": 19,
    "form": [
     {
      "r": "W",
@@ -190,7 +190,6 @@
     }
    ],
    "spark": [
-    1753,
     1748,
     1741,
     1738,
@@ -209,7 +208,8 @@
     1758,
     1766,
     1763,
-    1771
+    1771,
+    1770
    ],
    "rank": 2,
    "table": {
@@ -673,8 +673,8 @@
    "name": "OFI",
    "slug": "ofi-crete",
    "div": "top",
-   "elo": 1420,
-   "change30": -50,
+   "elo": 1419,
+   "change30": -51,
    "played": 20,
    "form": [
     {
@@ -762,8 +762,8 @@
    "name": "Levadiakos",
    "slug": "levadiakos",
    "div": "top",
-   "elo": 1403,
-   "change30": 24,
+   "elo": 1402,
+   "change30": 23,
    "played": 13,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "Iraklis",
    "slug": "iraklis",
    "div": "top",
-   "elo": 1367,
-   "change30": 8,
+   "elo": 1366,
+   "change30": 7,
    "played": 13,
    "form": [
     {

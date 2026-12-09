@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "league": "Swiss Super League",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 2764,
+  "matches": 2770,
   "model": {
-   "logloss": 1.017,
-   "rps": 0.21,
+   "logloss": 1.0171,
+   "rps": 0.2098,
    "brier": 0.6095
   },
   "elo": {
    "logloss": 1.0173,
-   "rps": 0.2101,
+   "rps": 0.2099,
    "brier": 0.6097
   },
   "market": {
-   "logloss": 1.0128,
-   "rps": 0.2086,
+   "logloss": 1.013,
+   "rps": 0.2084,
    "brier": 0.6066
   }
  },
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 90,
-   "withOdds": 90,
+   "matches": 96,
+   "withOdds": 96,
    "model": {
-    "logloss": 0.9836,
-    "rps": 0.2035,
-    "brier": 0.5843
+    "logloss": 0.9869,
+    "rps": 0.1984,
+    "brier": 0.5867
    },
    "market": {
-    "logloss": 0.9992,
-    "rps": 0.2084,
-    "brier": 0.5954
+    "logloss": 1.004,
+    "rps": 0.2031,
+    "brier": 0.5979
    },
    "baseline": {
-    "logloss": 1.074,
-    "rps": 0.2356,
-    "brier": 0.6506
+    "logloss": 1.0845,
+    "rps": 0.2324,
+    "brier": 0.6575
    }
   }
  ],
@@ -381,21 +381,21 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 144,
+   "matches": 146,
    "predicted": 0.168,
-   "actual": 0.194
+   "actual": 0.192
   },
   {
    "bucket": "20-30%",
-   "matches": 417,
+   "matches": 418,
    "predicted": 0.254,
-   "actual": 0.252
+   "actual": 0.251
   },
   {
    "bucket": "30-40%",
-   "matches": 653,
+   "matches": 655,
    "predicted": 0.352,
-   "actual": 0.384
+   "actual": 0.383
   },
   {
    "bucket": "40-50%",
@@ -411,9 +411,9 @@
   },
   {
    "bucket": "60-70%",
-   "matches": 237,
+   "matches": 238,
    "predicted": 0.643,
-   "actual": 0.62
+   "actual": 0.622
   },
   {
    "bucket": "70-80%",

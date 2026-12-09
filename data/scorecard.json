@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:00:56.046Z",
+ "updated": "2026-12-09T07:00:53.461Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -271,23 +271,23 @@
    "name": "Austrian Bundesliga",
    "extra": true,
    "season": "2026-27",
-   "matches": 84,
-   "called": 48,
+   "matches": 90,
+   "called": 52,
    "model": {
-    "logloss": 0.978,
-    "rps": 0.208,
-    "brier": 0.5821
+    "logloss": 0.9706,
+    "rps": 0.2091,
+    "brier": 0.5767
    },
    "market": {
-    "logloss": 0.9001,
-    "rps": 0.1843,
-    "brier": 0.5281
+    "logloss": 0.9032,
+    "rps": 0.1886,
+    "brier": 0.5303
    },
-   "withOdds": 84,
+   "withOdds": 90,
    "modelOnOdds": {
-    "logloss": 0.978,
-    "rps": 0.208,
-    "brier": 0.5821
+    "logloss": 0.9706,
+    "rps": 0.2091,
+    "brier": 0.5767
    }
   },
   {
@@ -295,23 +295,23 @@
    "name": "Swiss Super League",
    "extra": true,
    "season": "2026-27",
-   "matches": 90,
-   "called": 45,
+   "matches": 96,
+   "called": 47,
    "model": {
-    "logloss": 1.0031,
-    "rps": 0.2096,
-    "brier": 0.5981
+    "logloss": 1.0106,
+    "rps": 0.2044,
+    "brier": 0.6019
    },
    "market": {
-    "logloss": 0.9992,
-    "rps": 0.2084,
-    "brier": 0.5954
+    "logloss": 1.004,
+    "rps": 0.2031,
+    "brier": 0.5979
    },
-   "withOdds": 90,
+   "withOdds": 96,
    "modelOnOdds": {
-    "logloss": 1.0031,
-    "rps": 0.2096,
-    "brier": 0.5981
+    "logloss": 1.0106,
+    "rps": 0.2044,
+    "brier": 0.6019
    }
   },
   {
@@ -319,23 +319,23 @@
    "name": "Danish Superliga",
    "extra": true,
    "season": "2026-27",
-   "matches": 96,
-   "called": 54,
+   "matches": 102,
+   "called": 56,
    "model": {
-    "logloss": 0.9976,
-    "rps": 0.1972,
-    "brier": 0.5975
+    "logloss": 1.0099,
+    "rps": 0.1954,
+    "brier": 0.6073
    },
    "market": {
-    "logloss": 0.9813,
-    "rps": 0.1929,
-    "brier": 0.5877
+    "logloss": 0.9909,
+    "rps": 0.1907,
+    "brier": 0.5959
    },
-   "withOdds": 96,
+   "withOdds": 102,
    "modelOnOdds": {
-    "logloss": 0.9976,
-    "rps": 0.1972,
-    "brier": 0.5975
+    "logloss": 1.0099,
+    "rps": 0.1954,
+    "brier": 0.6073
    }
   },
   {
@@ -343,23 +343,23 @@
    "name": "Eliteserien",
    "extra": true,
    "season": "2026",
-   "matches": 224,
-   "called": 126,
+   "matches": 232,
+   "called": 130,
    "model": {
-    "logloss": 0.9488,
-    "rps": 0.2025,
-    "brier": 0.5598
+    "logloss": 0.9474,
+    "rps": 0.2014,
+    "brier": 0.5587
    },
    "market": {
-    "logloss": 0.9378,
-    "rps": 0.1985,
-    "brier": 0.5516
+    "logloss": 0.9351,
+    "rps": 0.1971,
+    "brier": 0.5497
    },
-   "withOdds": 224,
+   "withOdds": 232,
    "modelOnOdds": {
-    "logloss": 0.9488,
-    "rps": 0.2025,
-    "brier": 0.5598
+    "logloss": 0.9474,
+    "rps": 0.2014,
+    "brier": 0.5587
    }
   },
   {
@@ -391,23 +391,23 @@
    "name": "Ekstraklasa",
    "extra": true,
    "season": "2026-27",
-   "matches": 142,
-   "called": 71,
+   "matches": 151,
+   "called": 75,
    "model": {
-    "logloss": 0.9999,
-    "rps": 0.2152,
-    "brier": 0.5964
+    "logloss": 1.0027,
+    "rps": 0.2158,
+    "brier": 0.5985
    },
    "market": {
-    "logloss": 1.0068,
-    "rps": 0.2173,
-    "brier": 0.6027
+    "logloss": 1.0087,
+    "rps": 0.2177,
+    "brier": 0.6038
    },
-   "withOdds": 142,
+   "withOdds": 151,
    "modelOnOdds": {
-    "logloss": 0.9999,
-    "rps": 0.2152,
-    "brier": 0.5964
+    "logloss": 1.0027,
+    "rps": 0.2158,
+    "brier": 0.5985
    }
   },
   {
@@ -415,23 +415,23 @@
    "name": "Liga I",
    "extra": true,
    "season": "2026-27",
-   "matches": 136,
-   "called": 74,
+   "matches": 144,
+   "called": 79,
    "model": {
-    "logloss": 0.994,
-    "rps": 0.2021,
-    "brier": 0.5887
+    "logloss": 0.9909,
+    "rps": 0.2029,
+    "brier": 0.5867
    },
    "market": {
-    "logloss": 0.9583,
-    "rps": 0.1915,
-    "brier": 0.566
+    "logloss": 0.9501,
+    "rps": 0.1903,
+    "brier": 0.5603
    },
-   "withOdds": 136,
+   "withOdds": 144,
    "modelOnOdds": {
-    "logloss": 0.994,
-    "rps": 0.2021,
-    "brier": 0.5887
+    "logloss": 0.9909,
+    "rps": 0.2029,
+    "brier": 0.5867
    }
   },
   {
@@ -524,6 +524,25 @@
   },
   {
    "date": "2026-12-07",
+   "league": "romania",
+   "home": "Sepsi Sf. Gheorghe",
+   "away": "Corvinul",
+   "homeName": "Sepsi Sf. Gheorghe",
+   "awayName": "Corvinul",
+   "homeSlug": "sepsi-sf-gheorghe",
+   "awaySlug": "corvinul",
+   "hg": 0,
+   "ag": 2,
+   "p": [
+    0.412,
+    0.273,
+    0.315
+   ],
+   "result": "away win",
+   "chance": 0.315
+  },
+  {
+   "date": "2026-12-07",
    "league": "seriea",
    "home": "Venezia",
    "away": "Sassuolo",
@@ -543,6 +562,25 @@
   },
   {
    "date": "2026-12-07",
+   "league": "poland",
+   "home": "Wisla Plock",
+   "away": "Slask Wroclaw",
+   "homeName": "Wisla Plock",
+   "awayName": "Slask Wroclaw",
+   "homeSlug": "wisla-plock",
+   "awaySlug": "slask-wroclaw",
+   "hg": 1,
+   "ag": 0,
+   "p": [
+    0.475,
+    0.248,
+    0.277
+   ],
+   "result": "home win",
+   "chance": 0.475
+  },
+  {
+   "date": "2026-12-07",
    "league": "primeira",
    "home": "Alverca",
    "away": "Moreirense",
@@ -559,6 +597,44 @@
    ],
    "result": "home win",
    "chance": 0.533
+  },
+  {
+   "date": "2026-12-07",
+   "league": "denmark",
+   "home": "Viborg",
+   "away": "Sonderjyske",
+   "homeName": "Viborg",
+   "awayName": "Sonderjyske",
+   "homeSlug": "viborg",
+   "awaySlug": "sonderjyske",
+   "hg": 2,
+   "ag": 0,
+   "p": [
+    0.552,
+    0.22,
+    0.229
+   ],
+   "result": "home win",
+   "chance": 0.552
+  },
+  {
+   "date": "2026-12-07",
+   "league": "romania",
+   "home": "Dinamo Bucuresti",
+   "away": "Otelul",
+   "homeName": "Dinamo Bucuresti",
+   "awayName": "Otelul",
+   "homeSlug": "dinamo-bucuresti",
+   "awaySlug": "otelul",
+   "hg": 3,
+   "ag": 0,
+   "p": [
+    0.561,
+    0.242,
+    0.197
+   ],
+   "result": "home win",
+   "chance": 0.561
   },
   {
    "date": "2026-12-07",
@@ -657,6 +733,44 @@
   },
   {
    "date": "2026-12-06",
+   "league": "denmark",
+   "home": "Nordsjaelland",
+   "away": "Lyngby",
+   "homeName": "Nordsjaelland",
+   "awayName": "Lyngby",
+   "homeSlug": "nordsjaelland",
+   "awaySlug": "lyngby",
+   "hg": 0,
+   "ag": 0,
+   "p": [
+    0.692,
+    0.171,
+    0.137
+   ],
+   "result": "draw",
+   "chance": 0.171
+  },
+  {
+   "date": "2026-12-06",
+   "league": "denmark",
+   "home": "Horsens",
+   "away": "FC Copenhagen",
+   "homeName": "Horsens",
+   "awayName": "FC Copenhagen",
+   "homeSlug": "horsens",
+   "awaySlug": "fc-copenhagen",
+   "hg": 2,
+   "ag": 2,
+   "p": [
+    0.184,
+    0.205,
+    0.612
+   ],
+   "result": "draw",
+   "chance": 0.205
+  },
+  {
+   "date": "2026-12-06",
    "league": "pl",
    "home": "Newcastle",
    "away": "Sunderland",
@@ -695,6 +809,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "denmark",
+   "home": "Brondby",
+   "away": "Odense",
+   "homeName": "Brondby",
+   "awayName": "Odense",
+   "homeSlug": "brondby",
+   "awaySlug": "odense",
+   "hg": 2,
+   "ag": 2,
+   "p": [
+    0.586,
+    0.221,
+    0.193
+   ],
+   "result": "draw",
+   "chance": 0.221
+  },
+  {
+   "date": "2026-12-06",
    "league": "laliga",
    "home": "Ath Bilbao",
    "away": "Real Madrid",
@@ -711,6 +844,44 @@
    ],
    "result": "draw",
    "chance": 0.237
+  },
+  {
+   "date": "2026-12-06",
+   "league": "switzerland",
+   "home": "Basel",
+   "away": "Servette",
+   "homeName": "Basel",
+   "awayName": "Servette",
+   "homeSlug": "basel",
+   "awaySlug": "servette",
+   "hg": 1,
+   "ag": 1,
+   "p": [
+    0.43,
+    0.237,
+    0.333
+   ],
+   "result": "draw",
+   "chance": 0.237
+  },
+  {
+   "date": "2026-12-06",
+   "league": "norway",
+   "home": "HamKam",
+   "away": "Sandefjord",
+   "homeName": "HamKam",
+   "awayName": "Sandefjord",
+   "homeSlug": "hamkam",
+   "awaySlug": "sandefjord",
+   "hg": 3,
+   "ag": 3,
+   "p": [
+    0.405,
+    0.239,
+    0.356
+   ],
+   "result": "draw",
+   "chance": 0.239
   },
   {
    "date": "2026-12-06",
@@ -733,6 +904,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "switzerland",
+   "home": "Lausanne",
+   "away": "Sion",
+   "homeName": "Lausanne",
+   "awayName": "Sion",
+   "homeSlug": "lausanne",
+   "awaySlug": "sion",
+   "hg": 2,
+   "ag": 2,
+   "p": [
+    0.313,
+    0.249,
+    0.438
+   ],
+   "result": "draw",
+   "chance": 0.249
+  },
+  {
+   "date": "2026-12-06",
    "league": "primeira",
    "home": "Estoril",
    "away": "Guimaraes",
@@ -749,6 +939,25 @@
    ],
    "result": "draw",
    "chance": 0.283
+  },
+  {
+   "date": "2026-12-06",
+   "league": "poland",
+   "home": "Pogon Szczecin",
+   "away": "Gornik Zabrze",
+   "homeName": "Pogon Szczecin",
+   "awayName": "Gornik Zabrze",
+   "homeSlug": "pogon-szczecin",
+   "awaySlug": "gornik-zabrze",
+   "hg": 0,
+   "ag": 2,
+   "p": [
+    0.463,
+    0.253,
+    0.284
+   ],
+   "result": "away win",
+   "chance": 0.284
   },
   {
    "date": "2026-12-06",
@@ -885,6 +1094,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "poland",
+   "home": "Piast Gliwice",
+   "away": "Jagiellonia",
+   "homeName": "Piast Gliwice",
+   "awayName": "Jagiellonia",
+   "homeSlug": "piast-gliwice",
+   "awaySlug": "jagiellonia",
+   "hg": 0,
+   "ag": 1,
+   "p": [
+    0.433,
+    0.257,
+    0.311
+   ],
+   "result": "away win",
+   "chance": 0.311
+  },
+  {
+   "date": "2026-12-06",
    "league": "pl",
    "home": "Everton",
    "away": "Fulham",
@@ -923,6 +1151,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "norway",
+   "home": "Sarpsborg 08",
+   "away": "Brann",
+   "homeName": "Sarpsborg 08",
+   "awayName": "Brann",
+   "homeSlug": "sarpsborg-08",
+   "awaySlug": "brann",
+   "hg": 3,
+   "ag": 2,
+   "p": [
+    0.378,
+    0.222,
+    0.4
+   ],
+   "result": "home win",
+   "chance": 0.378
+  },
+  {
+   "date": "2026-12-06",
    "league": "superleague",
    "home": "Kalamata",
    "away": "Levadiakos",
@@ -939,6 +1186,101 @@
    ],
    "result": "home win",
    "chance": 0.39
+  },
+  {
+   "date": "2026-12-06",
+   "league": "romania",
+   "home": "FC Botosani",
+   "away": "U. Cluj",
+   "homeName": "FC Botosani",
+   "awayName": "U. Cluj",
+   "homeSlug": "fc-botosani",
+   "awaySlug": "u-cluj",
+   "hg": 1,
+   "ag": 4,
+   "p": [
+    0.334,
+    0.261,
+    0.405
+   ],
+   "result": "away win",
+   "chance": 0.405
+  },
+  {
+   "date": "2026-12-06",
+   "league": "poland",
+   "home": "Radomiak Radom",
+   "away": "Rakow",
+   "homeName": "Radomiak Radom",
+   "awayName": "Rakow",
+   "homeSlug": "radomiak-radom",
+   "awaySlug": "rakow",
+   "hg": 0,
+   "ag": 5,
+   "p": [
+    0.305,
+    0.239,
+    0.456
+   ],
+   "result": "away win",
+   "chance": 0.456
+  },
+  {
+   "date": "2026-12-06",
+   "league": "norway",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "homeName": "KFUM Oslo",
+   "awayName": "Fredrikstad",
+   "homeSlug": "kfum-oslo",
+   "awaySlug": "fredrikstad",
+   "hg": 2,
+   "ag": 1,
+   "p": [
+    0.459,
+    0.252,
+    0.289
+   ],
+   "result": "home win",
+   "chance": 0.459
+  },
+  {
+   "date": "2026-12-06",
+   "league": "norway",
+   "home": "Kristiansund",
+   "away": "Lillestrom",
+   "homeName": "Kristiansund",
+   "awayName": "Lillestrom",
+   "homeSlug": "kristiansund",
+   "awaySlug": "lillestrom",
+   "hg": 4,
+   "ag": 0,
+   "p": [
+    0.461,
+    0.237,
+    0.302
+   ],
+   "result": "home win",
+   "chance": 0.461
+  },
+  {
+   "date": "2026-12-06",
+   "league": "austria",
+   "home": "Ried",
+   "away": "Tirol",
+   "homeName": "Ried",
+   "awayName": "Tirol",
+   "homeSlug": "ried",
+   "awaySlug": "tirol",
+   "hg": 4,
+   "ag": 2,
+   "p": [
+    0.463,
+    0.237,
+    0.3
+   ],
+   "result": "home win",
+   "chance": 0.463
   },
   {
    "date": "2026-12-06",
@@ -1037,6 +1379,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "austria",
+   "home": "Wolfsberger AC",
+   "away": "A. Lustenau",
+   "homeName": "Wolfsberger AC",
+   "awayName": "A. Lustenau",
+   "homeSlug": "wolfsberger-ac",
+   "awaySlug": "a-lustenau",
+   "hg": 5,
+   "ag": 1,
+   "p": [
+    0.515,
+    0.233,
+    0.252
+   ],
+   "result": "home win",
+   "chance": 0.515
+  },
+  {
+   "date": "2026-12-06",
    "league": "ligue1",
    "home": "Troyes",
    "away": "Lyon",
@@ -1053,6 +1414,63 @@
    ],
    "result": "away win",
    "chance": 0.518
+  },
+  {
+   "date": "2026-12-06",
+   "league": "romania",
+   "home": "UTA Arad",
+   "away": "FC Voluntari",
+   "homeName": "UTA Arad",
+   "awayName": "FC Voluntari",
+   "homeSlug": "uta-arad",
+   "awaySlug": "fc-voluntari",
+   "hg": 1,
+   "ag": 0,
+   "p": [
+    0.519,
+    0.246,
+    0.235
+   ],
+   "result": "home win",
+   "chance": 0.519
+  },
+  {
+   "date": "2026-12-06",
+   "league": "romania",
+   "home": "Petrolul",
+   "away": "Univ. Craiova",
+   "homeName": "Petrolul",
+   "awayName": "Univ. Craiova",
+   "homeSlug": "petrolul",
+   "awaySlug": "univ-craiova",
+   "hg": 0,
+   "ag": 1,
+   "p": [
+    0.216,
+    0.256,
+    0.527
+   ],
+   "result": "away win",
+   "chance": 0.527
+  },
+  {
+   "date": "2026-12-06",
+   "league": "austria",
+   "home": "Sturm Graz",
+   "away": "Austria Vienna",
+   "homeName": "Sturm Graz",
+   "awayName": "Austria Vienna",
+   "homeSlug": "sturm-graz",
+   "awaySlug": "austria-vienna",
+   "hg": 1,
+   "ag": 0,
+   "p": [
+    0.57,
+    0.221,
+    0.208
+   ],
+   "result": "home win",
+   "chance": 0.57
   },
   {
    "date": "2026-12-06",
@@ -1075,6 +1493,25 @@
   },
   {
    "date": "2026-12-06",
+   "league": "switzerland",
+   "home": "St. Gallen",
+   "away": "Grasshoppers",
+   "homeName": "St. Gallen",
+   "awayName": "Grasshoppers",
+   "homeSlug": "st-gallen",
+   "awaySlug": "grasshoppers",
+   "hg": 3,
+   "ag": 1,
+   "p": [
+    0.625,
+    0.198,
+    0.177
+   ],
+   "result": "home win",
+   "chance": 0.625
+  },
+  {
+   "date": "2026-12-06",
    "league": "eredivisie",
    "home": "Heerenveen",
    "away": "Cambuur",
@@ -1091,6 +1528,25 @@
    ],
    "result": "home win",
    "chance": 0.628
+  },
+  {
+   "date": "2026-12-06",
+   "league": "norway",
+   "home": "Tromso",
+   "away": "Start",
+   "homeName": "Tromso",
+   "awayName": "Start",
+   "homeSlug": "tromso",
+   "awaySlug": "start",
+   "hg": 5,
+   "ag": 0,
+   "p": [
+    0.634,
+    0.194,
+    0.172
+   ],
+   "result": "home win",
+   "chance": 0.634
   },
   {
    "date": "2026-12-06",
@@ -1148,6 +1604,25 @@
    ],
    "result": "home win",
    "chance": 0.732
+  },
+  {
+   "date": "2026-12-06",
+   "league": "denmark",
+   "home": "Midtjylland",
+   "away": "Silkeborg",
+   "homeName": "Midtjylland",
+   "awayName": "Silkeborg",
+   "homeSlug": "midtjylland",
+   "awaySlug": "silkeborg",
+   "hg": 3,
+   "ag": 1,
+   "p": [
+    0.736,
+    0.152,
+    0.112
+   ],
+   "result": "home win",
+   "chance": 0.736
   },
   {
    "date": "2026-12-06",
@@ -1341,6 +1816,44 @@
   },
   {
    "date": "2026-12-05",
+   "league": "austria",
+   "home": "Hartberg",
+   "away": "Grazer AK",
+   "homeName": "Hartberg",
+   "awayName": "Grazer AK",
+   "homeSlug": "hartberg",
+   "awaySlug": "grazer-ak",
+   "hg": 1,
+   "ag": 2,
+   "p": [
+    0.603,
+    0.211,
+    0.185
+   ],
+   "result": "away win",
+   "chance": 0.185
+  },
+  {
+   "date": "2026-12-05",
+   "league": "switzerland",
+   "home": "Thun",
+   "away": "Luzern",
+   "homeName": "Thun",
+   "awayName": "Luzern",
+   "homeSlug": "thun",
+   "awaySlug": "luzern",
+   "hg": 3,
+   "ag": 3,
+   "p": [
+    0.427,
+    0.204,
+    0.37
+   ],
+   "result": "draw",
+   "chance": 0.204
+  },
+  {
+   "date": "2026-12-05",
    "league": "scotland",
    "home": "Motherwell",
    "away": "Kilmarnock",
@@ -1379,6 +1892,44 @@
   },
   {
    "date": "2026-12-05",
+   "league": "norway",
+   "home": "Valerenga",
+   "away": "Rosenborg",
+   "homeName": "Valerenga",
+   "awayName": "Rosenborg",
+   "homeSlug": "valerenga",
+   "awaySlug": "rosenborg",
+   "hg": 3,
+   "ag": 3,
+   "p": [
+    0.275,
+    0.209,
+    0.516
+   ],
+   "result": "draw",
+   "chance": 0.209
+  },
+  {
+   "date": "2026-12-05",
+   "league": "poland",
+   "home": "Motor Lublin",
+   "away": "Lech Poznan",
+   "homeName": "Motor Lublin",
+   "awayName": "Lech Poznan",
+   "homeSlug": "motor-lublin",
+   "awaySlug": "lech-poznan",
+   "hg": 2,
+   "ag": 2,
+   "p": [
+    0.236,
+    0.216,
+    0.547
+   ],
+   "result": "draw",
+   "chance": 0.216
+  },
+  {
+   "date": "2026-12-05",
    "league": "superlig",
    "home": "Amedspor",
    "away": "Alanyaspor",
@@ -1414,6 +1965,44 @@
    ],
    "result": "draw",
    "chance": 0.226
+  },
+  {
+   "date": "2026-12-05",
+   "league": "denmark",
+   "home": "Aarhus",
+   "away": "Randers FC",
+   "homeName": "Aarhus",
+   "awayName": "Randers FC",
+   "homeSlug": "aarhus",
+   "awaySlug": "randers-fc",
+   "hg": 2,
+   "ag": 2,
+   "p": [
+    0.577,
+    0.229,
+    0.194
+   ],
+   "result": "draw",
+   "chance": 0.229
+  },
+  {
+   "date": "2026-12-05",
+   "league": "switzerland",
+   "home": "Zurich",
+   "away": "Lugano",
+   "homeName": "Zurich",
+   "awayName": "Lugano",
+   "homeSlug": "zurich",
+   "awaySlug": "lugano",
+   "hg": 1,
+   "ag": 1,
+   "p": [
+    0.289,
+    0.23,
+    0.481
+   ],
+   "result": "draw",
+   "chance": 0.23
   },
   {
    "date": "2026-12-05",
@@ -1493,6 +2082,25 @@
   },
   {
    "date": "2026-12-05",
+   "league": "romania",
+   "home": "CFR Cluj",
+   "away": "FC Rapid Bucuresti",
+   "homeName": "CFR Cluj",
+   "awayName": "FC Rapid Bucuresti",
+   "homeSlug": "cfr-cluj",
+   "awaySlug": "fc-rapid-bucuresti",
+   "hg": 0,
+   "ag": 1,
+   "p": [
+    0.5,
+    0.246,
+    0.254
+   ],
+   "result": "away win",
+   "chance": 0.254
+  },
+  {
+   "date": "2026-12-05",
    "league": "superlig",
    "home": "Buyuksehyr",
    "away": "Fenerbahce",
@@ -1509,6 +2117,25 @@
    ],
    "result": "draw",
    "chance": 0.256
+  },
+  {
+   "date": "2026-12-05",
+   "league": "poland",
+   "home": "GKS Katowice",
+   "away": "Legia",
+   "homeName": "GKS Katowice",
+   "awayName": "Legia",
+   "homeSlug": "gks-katowice",
+   "awaySlug": "legia",
+   "hg": 1,
+   "ag": 1,
+   "p": [
+    0.373,
+    0.258,
+    0.369
+   ],
+   "result": "draw",
+   "chance": 0.258
   },
   {
    "date": "2026-12-05",
@@ -1547,6 +2174,25 @@
    ],
    "result": "draw",
    "chance": 0.266
+  },
+  {
+   "date": "2026-12-05",
+   "league": "romania",
+   "home": "Csikszereda M. Ciuc",
+   "away": "FC Arges",
+   "homeName": "Csikszereda M. Ciuc",
+   "awayName": "FC Arges",
+   "homeSlug": "csikszereda-m-ciuc",
+   "awaySlug": "fc-arges",
+   "hg": 0,
+   "ag": 0,
+   "p": [
+    0.339,
+    0.294,
+    0.367
+   ],
+   "result": "draw",
+   "chance": 0.294
   },
   {
    "date": "2026-12-05",
@@ -1645,6 +2291,25 @@
   },
   {
    "date": "2026-12-05",
+   "league": "austria",
+   "home": "SK Rapid",
+   "away": "LASK",
+   "homeName": "SK Rapid",
+   "awayName": "LASK",
+   "homeSlug": "sk-rapid",
+   "awaySlug": "lask",
+   "hg": 0,
+   "ag": 1,
+   "p": [
+    0.425,
+    0.238,
+    0.338
+   ],
+   "result": "away win",
+   "chance": 0.338
+  },
+  {
+   "date": "2026-12-05",
    "league": "scotland",
    "home": "Aberdeen",
    "away": "Dundee United",
@@ -1718,6 +2383,25 @@
    ],
    "result": "away win",
    "chance": 0.453
+  },
+  {
+   "date": "2026-12-05",
+   "league": "poland",
+   "home": "Cracovia",
+   "away": "Widzew Lodz",
+   "homeName": "Cracovia",
+   "awayName": "Widzew Lodz",
+   "homeSlug": "cracovia",
+   "awaySlug": "widzew-lodz",
+   "hg": 3,
+   "ag": 1,
+   "p": [
+    0.465,
+    0.26,
+    0.275
+   ],
+   "result": "home win",
+   "chance": 0.465
   },
   {
    "date": "2026-12-05",
@@ -1892,6 +2576,25 @@
   },
   {
    "date": "2026-12-05",
+   "league": "switzerland",
+   "home": "Vaduz",
+   "away": "Young Boys",
+   "homeName": "Vaduz",
+   "awayName": "Young Boys",
+   "homeSlug": "vaduz",
+   "awaySlug": "young-boys",
+   "hg": 0,
+   "ag": 1,
+   "p": [
+    0.162,
+    0.156,
+    0.682
+   ],
+   "result": "away win",
+   "chance": 0.682
+  },
+  {
+   "date": "2026-12-05",
    "league": "ligue1",
    "home": "Monaco",
    "away": "Angers",
@@ -1908,6 +2611,25 @@
    ],
    "result": "home win",
    "chance": 0.721
+  },
+  {
+   "date": "2026-12-05",
+   "league": "norway",
+   "home": "Aalesund",
+   "away": "Bodo/Glimt",
+   "homeName": "Aalesund",
+   "awayName": "Bodo/Glimt",
+   "homeSlug": "aalesund",
+   "awaySlug": "bodo-glimt",
+   "hg": 1,
+   "ag": 4,
+   "p": [
+    0.132,
+    0.145,
+    0.723
+   ],
+   "result": "away win",
+   "chance": 0.723
   },
   {
    "date": "2026-12-05",
@@ -2041,6 +2763,101 @@
    ],
    "result": "draw",
    "chance": 0.258
+  },
+  {
+   "date": "2026-12-04",
+   "league": "poland",
+   "home": "Wieczysta Krakow",
+   "away": "Korona Kielce",
+   "homeName": "Wieczysta Krakow",
+   "awayName": "Korona Kielce",
+   "homeSlug": "wieczysta-krakow",
+   "awaySlug": "korona-kielce",
+   "hg": 2,
+   "ag": 3,
+   "p": [
+    0.416,
+    0.257,
+    0.327
+   ],
+   "result": "away win",
+   "chance": 0.327
+  },
+  {
+   "date": "2026-12-04",
+   "league": "romania",
+   "home": "Farul Constanta",
+   "away": "FCSB",
+   "homeName": "Farul Constanta",
+   "awayName": "FCSB",
+   "homeSlug": "farul-constanta",
+   "awaySlug": "fcsb",
+   "hg": 0,
+   "ag": 2,
+   "p": [
+    0.372,
+    0.252,
+    0.376
+   ],
+   "result": "away win",
+   "chance": 0.376
+  },
+  {
+   "date": "2026-12-04",
+   "league": "norway",
+   "home": "Molde",
+   "away": "Viking",
+   "homeName": "Molde",
+   "awayName": "Viking",
+   "homeSlug": "molde",
+   "awaySlug": "viking",
+   "hg": 3,
+   "ag": 5,
+   "p": [
+    0.42,
+    0.195,
+    0.385
+   ],
+   "result": "away win",
+   "chance": 0.385
+  },
+  {
+   "date": "2026-12-04",
+   "league": "poland",
+   "home": "Zaglebie",
+   "away": "Wisla",
+   "homeName": "Zaglebie",
+   "awayName": "Wisla",
+   "homeSlug": "zaglebie",
+   "awaySlug": "wisla",
+   "hg": 1,
+   "ag": 0,
+   "p": [
+    0.499,
+    0.247,
+    0.253
+   ],
+   "result": "home win",
+   "chance": 0.499
+  },
+  {
+   "date": "2026-12-04",
+   "league": "austria",
+   "home": "Altach",
+   "away": "Salzburg",
+   "homeName": "Altach",
+   "awayName": "Salzburg",
+   "homeSlug": "altach",
+   "awaySlug": "salzburg",
+   "hg": 1,
+   "ag": 6,
+   "p": [
+    0.142,
+    0.21,
+    0.648
+   ],
+   "result": "away win",
+   "chance": 0.648
   },
   {
    "date": "2026-12-04",
@@ -2824,42 +3641,42 @@
    "chance": 0.17
   },
   {
-   "date": "2026-12-05",
-   "league": "scotland",
-   "home": "Motherwell",
-   "away": "Kilmarnock",
-   "homeName": "Motherwell",
-   "awayName": "Kilmarnock",
-   "homeSlug": "motherwell",
-   "awaySlug": "kilmarnock",
+   "date": "2026-12-06",
+   "league": "denmark",
+   "home": "Nordsjaelland",
+   "away": "Lyngby",
+   "homeName": "Nordsjaelland",
+   "awayName": "Lyngby",
+   "homeSlug": "nordsjaelland",
+   "awaySlug": "lyngby",
    "hg": 0,
-   "ag": 1,
+   "ag": 0,
    "p": [
-    0.566,
-    0.23,
-    0.205
+    0.692,
+    0.171,
+    0.137
    ],
-   "result": "away win",
-   "chance": 0.205
+   "result": "draw",
+   "chance": 0.171
   },
   {
-   "date": "2026-12-06",
-   "league": "pl",
-   "home": "Newcastle",
-   "away": "Sunderland",
-   "homeName": "Newcastle United",
-   "awayName": "Sunderland",
-   "homeSlug": "newcastle",
-   "awaySlug": "sunderland",
-   "hg": 0,
-   "ag": 1,
+   "date": "2026-12-05",
+   "league": "austria",
+   "home": "Hartberg",
+   "away": "Grazer AK",
+   "homeName": "Hartberg",
+   "awayName": "Grazer AK",
+   "homeSlug": "hartberg",
+   "awaySlug": "grazer-ak",
+   "hg": 1,
+   "ag": 2,
    "p": [
-    0.5,
-    0.292,
-    0.208
+    0.603,
+    0.211,
+    0.185
    ],
    "result": "away win",
-   "chance": 0.208
+   "chance": 0.185
   }
  ],
  "week": {

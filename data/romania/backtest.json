@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "league": "Liga I",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 4318,
+  "matches": 4326,
   "model": {
-   "logloss": 1.0058,
-   "rps": 0.2018,
-   "brier": 0.6016
+   "logloss": 1.0054,
+   "rps": 0.2017,
+   "brier": 0.6012
   },
   "elo": {
-   "logloss": 1.0059,
-   "rps": 0.2018,
-   "brier": 0.6016
+   "logloss": 1.0054,
+   "rps": 0.2017,
+   "brier": 0.6013
   },
   "market": {
-   "logloss": 0.9971,
-   "rps": 0.1994,
-   "brier": 0.596
+   "logloss": 0.9968,
+   "rps": 0.1993,
+   "brier": 0.5958
   }
  },
  "params": {
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 136,
-   "withOdds": 136,
+   "matches": 144,
+   "withOdds": 144,
    "model": {
-    "logloss": 0.9603,
-    "rps": 0.192,
-    "brier": 0.5664
+    "logloss": 0.9484,
+    "rps": 0.1894,
+    "brier": 0.5582
    },
    "market": {
-    "logloss": 0.9583,
-    "rps": 0.1915,
-    "brier": 0.566
+    "logloss": 0.9501,
+    "rps": 0.1903,
+    "brier": 0.5603
    },
    "baseline": {
-    "logloss": 1.0505,
-    "rps": 0.2223,
-    "brier": 0.633
+    "logloss": 1.0553,
+    "rps": 0.2256,
+    "brier": 0.6364
    }
   }
  ],
@@ -381,15 +381,15 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 318,
+   "matches": 319,
    "predicted": 0.16,
-   "actual": 0.164
+   "actual": 0.163
   },
   {
    "bucket": "20-30%",
-   "matches": 696,
+   "matches": 701,
    "predicted": 0.254,
-   "actual": 0.259
+   "actual": 0.257
   },
   {
    "bucket": "30-40%",
@@ -405,15 +405,15 @@
   },
   {
    "bucket": "50-60%",
-   "matches": 664,
+   "matches": 665,
    "predicted": 0.546,
    "actual": 0.568
   },
   {
    "bucket": "60-70%",
-   "matches": 444,
+   "matches": 445,
    "predicted": 0.644,
-   "actual": 0.642
+   "actual": 0.643
   },
   {
    "bucket": "70-80%",

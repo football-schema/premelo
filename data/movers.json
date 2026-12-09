@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:01:22.184Z",
+ "updated": "2026-12-09T07:01:14.122Z",
  "up": [
   {
    "league": "ireland",
@@ -26,6 +26,14 @@
    "change": 54
   },
   {
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "viking",
+   "name": "Viking",
+   "elo": 1786,
+   "change": 49
+  },
+  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "inter-turku",
@@ -42,12 +50,12 @@
    "change": 43
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "paderborn",
-   "name": "Paderborn",
-   "elo": 1707,
-   "change": 35
+   "league": "poland",
+   "leagueName": "Ekstraklasa",
+   "slug": "pogon-szczecin",
+   "name": "Pogon Szczecin",
+   "elo": 1574,
+   "change": 36
   },
   {
    "league": "superlig",
@@ -55,14 +63,6 @@
    "slug": "fenerbahce",
    "name": "Fenerbahçe",
    "elo": 1852,
-   "change": 35
-  },
-  {
-   "league": "denmark",
-   "leagueName": "Danish Superliga",
-   "slug": "aarhus",
-   "name": "Aarhus",
-   "elo": 1660,
    "change": 35
   },
   {
@@ -92,12 +92,12 @@
    "change": -88
   },
   {
-   "league": "norway",
-   "leagueName": "Eliteserien",
-   "slug": "brann",
-   "name": "Brann",
-   "elo": 1521,
-   "change": -53
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "bayern-munich",
+   "name": "Bayern Munich",
+   "elo": 2030,
+   "change": -66
   },
   {
    "league": "sweden",
@@ -116,28 +116,36 @@
    "change": -45
   },
   {
-   "league": "switzerland",
-   "leagueName": "Swiss Super League",
-   "slug": "lugano",
-   "name": "Lugano",
-   "elo": 1634,
-   "change": -37
-  },
-  {
    "league": "proleague",
    "leagueName": "Pro League",
    "slug": "club-brugge",
    "name": "Club Brugge",
-   "elo": 1897,
-   "change": -35
+   "elo": 1890,
+   "change": -42
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "bayern-munich",
-   "name": "Bayern Munich",
-   "elo": 2061,
-   "change": -35
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "molde",
+   "name": "Molde",
+   "elo": 1591,
+   "change": -39
+  },
+  {
+   "league": "poland",
+   "leagueName": "Ekstraklasa",
+   "slug": "gornik-zabrze",
+   "name": "Gornik Zabrze",
+   "elo": 1668,
+   "change": -36
+  },
+  {
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "lillestrom",
+   "name": "Lillestrom",
+   "elo": 1498,
+   "change": -34
   },
   {
    "league": "superlig",
@@ -154,14 +162,6 @@
    "name": "VPS",
    "elo": 1253,
    "change": -32
-  },
-  {
-   "league": "proleague",
-   "leagueName": "Pro League",
-   "slug": "lommel-sk",
-   "name": "Lommel SK",
-   "elo": 1492,
-   "change": -30
   }
  ]
 }

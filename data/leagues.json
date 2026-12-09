@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:01:22.241Z",
+ "updated": "2026-12-09T07:01:14.178Z",
  "leagues": [
   {
    "id": "pl",
@@ -12,15 +12,15 @@
    "top": [
     [
      "Arsenal",
-     2150
+     2148
     ],
     [
      "Manchester City",
-     2136
+     2129
     ],
     [
      "Liverpool",
-     2095
+     2093
     ]
    ]
   },
@@ -35,15 +35,15 @@
    "top": [
     [
      "Barcelona",
-     2150
+     2158
     ],
     [
      "Real Madrid",
-     2134
+     2136
     ],
     [
      "Atlético Madrid",
-     1988
+     1990
     ]
    ]
   },
@@ -58,15 +58,15 @@
    "top": [
     [
      "Bayern Munich",
-     2061
+     2030
     ],
     [
      "Bayer Leverkusen",
-     1952
+     1947
     ],
     [
      "Borussia Dortmund",
-     1946
+     1941
     ]
    ]
   },
@@ -81,15 +81,15 @@
    "top": [
     [
      "Inter",
-     2066
+     2067
     ],
     [
      "Como",
-     1982
+     1983
     ],
     [
      "AS Roma",
-     1968
+     1966
     ]
    ]
   },
@@ -104,11 +104,11 @@
    "top": [
     [
      "Paris Saint-Germain",
-     2091
+     2090
     ],
     [
      "Monaco",
-     1885
+     1884
     ],
     [
      "Paris FC",
@@ -126,7 +126,7 @@
    "top": [
     [
      "Benfica",
-     2008
+     2009
     ],
     [
      "Porto",
@@ -134,7 +134,7 @@
     ],
     [
      "Sporting CP",
-     1904
+     1909
     ]
    ]
   },
@@ -148,15 +148,15 @@
    "top": [
     [
      "PSV",
-     1862
+     1861
     ],
     [
      "Ajax",
-     1818
+     1816
     ],
     [
      "Twente",
-     1814
+     1812
     ]
    ]
   },
@@ -170,15 +170,15 @@
    "top": [
     [
      "Club Brugge",
-     1897
+     1890
     ],
     [
      "Union Saint-Gilloise",
-     1884
+     1883
     ],
     [
      "Anderlecht",
-     1783
+     1782
     ]
    ]
   },
@@ -192,7 +192,7 @@
    "top": [
     [
      "Beşiktaş",
-     1874
+     1875
     ],
     [
      "Fenerbahçe",
@@ -200,7 +200,7 @@
     ],
     [
      "Galatasaray",
-     1826
+     1827
     ]
    ]
   },
@@ -241,7 +241,7 @@
     ],
     [
      "AEK Athens",
-     1771
+     1770
     ],
     [
      "Olympiacos",
@@ -255,15 +255,15 @@
    "short": "Austria",
    "country": "Austria",
    "extra": true,
-   "through": "2026-11-29",
+   "through": "2026-12-06",
    "top": [
     [
      "SK Rapid",
-     1725
+     1731
     ],
     [
      "LASK",
-     1714
+     1709
     ],
     [
      "Salzburg",
@@ -277,19 +277,19 @@
    "short": "Switzerland",
    "country": "Switzerland",
    "extra": true,
-   "through": "2026-11-29",
+   "through": "2026-12-06",
    "top": [
     [
      "Young Boys",
-     1704
+     1708
     ],
     [
      "Sion",
-     1667
+     1650
     ],
     [
      "Lugano",
-     1634
+     1628
     ]
    ]
   },
@@ -299,19 +299,19 @@
    "short": "Denmark",
    "country": "Denmark",
    "extra": true,
-   "through": "2026-11-30",
+   "through": "2026-12-07",
    "top": [
     [
      "FC Copenhagen",
-     1740
-    ],
-    [
-     "Nordsjaelland",
-     1727
+     1739
     ],
     [
      "Midtjylland",
-     1722
+     1728
+    ],
+    [
+     "Nordsjaelland",
+     1724
     ]
    ]
   },
@@ -321,19 +321,19 @@
    "short": "Norway",
    "country": "Norway",
    "extra": true,
-   "through": "2026-11-30",
+   "through": "2026-12-06",
    "top": [
     [
      "Bodo/Glimt",
-     1881
+     1898
     ],
     [
      "Viking",
-     1737
+     1786
     ],
     [
      "Rosenborg",
-     1715
+     1711
     ]
    ]
   },
@@ -365,19 +365,19 @@
    "short": "Poland",
    "country": "Poland",
    "extra": true,
-   "through": "2026-11-30",
+   "through": "2026-12-07",
    "top": [
     [
-     "Gornik Zabrze",
-     1704
+     "Lech Poznan",
+     1674
     ],
     [
-     "Lech Poznan",
-     1688
+     "Gornik Zabrze",
+     1668
     ],
     [
      "Legia",
-     1654
+     1663
     ]
    ]
   },
@@ -387,19 +387,19 @@
    "short": "Romania",
    "country": "Romania",
    "extra": true,
-   "through": "2026-11-30",
+   "through": "2026-12-07",
    "top": [
     [
      "Univ. Craiova",
-     1723
+     1708
     ],
     [
      "Dinamo Bucuresti",
-     1626
+     1618
     ],
     [
      "FCSB",
-     1593
+     1610
     ]
    ]
   },

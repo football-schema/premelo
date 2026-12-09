@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08",
- "matches": 20360,
+ "updated": "2026-12-09",
+ "matches": 20369,
  "from": "1993-08-18",
  "model": {
-  "logloss": 0.9505,
-  "rps": 0.1936,
-  "brier": 0.5625
+  "logloss": 0.9507,
+  "rps": 0.1937,
+  "brier": 0.5626
  },
  "baseline": {
   "logloss": 1.0486,
