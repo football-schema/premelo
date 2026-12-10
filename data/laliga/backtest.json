@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "league": "La Liga",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 5471,
+  "matches": 5472,
   "model": {
    "logloss": 0.9604,
    "rps": 0.1925,
@@ -22,7 +22,7 @@
   }
  },
  "all": {
-  "matches": 10029,
+  "matches": 10030,
   "model": {
    "logloss": 0.9747,
    "rps": 0.1975,
@@ -611,22 +611,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 151,
-   "withOdds": 151,
+   "matches": 152,
+   "withOdds": 152,
    "model": {
     "logloss": 0.9425,
-    "rps": 0.1892,
-    "brier": 0.554
+    "rps": 0.1896,
+    "brier": 0.5541
    },
    "market": {
-    "logloss": 0.9235,
-    "rps": 0.1863,
-    "brier": 0.5434
+    "logloss": 0.9236,
+    "rps": 0.1867,
+    "brier": 0.5435
    },
    "baseline": {
-    "logloss": 1.0855,
-    "rps": 0.2367,
-    "brier": 0.6585
+    "logloss": 1.0868,
+    "rps": 0.2376,
+    "brier": 0.6595
    }
   }
  ],
@@ -645,7 +645,7 @@
   },
   {
    "bucket": "20-30%",
-   "matches": 998,
+   "matches": 1000,
    "predicted": 0.256,
    "actual": 0.267
   },
@@ -657,7 +657,7 @@
   },
   {
    "bucket": "40-50%",
-   "matches": 2675,
+   "matches": 2674,
    "predicted": 0.451,
    "actual": 0.463
   },

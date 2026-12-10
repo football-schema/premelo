@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:00:53.461Z",
+ "updated": "2026-12-10T07:00:54.280Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -31,23 +31,23 @@
    "name": "La Liga",
    "extra": false,
    "season": "2026-27",
-   "matches": 151,
-   "called": 83,
+   "matches": 152,
+   "called": 84,
    "model": {
-    "logloss": 0.9441,
-    "rps": 0.1896,
-    "brier": 0.5552
+    "logloss": 0.9442,
+    "rps": 0.19,
+    "brier": 0.5554
    },
    "market": {
-    "logloss": 0.9235,
-    "rps": 0.1863,
-    "brier": 0.5434
+    "logloss": 0.9236,
+    "rps": 0.1867,
+    "brier": 0.5435
    },
-   "withOdds": 151,
+   "withOdds": 152,
    "modelOnOdds": {
-    "logloss": 0.9441,
-    "rps": 0.1896,
-    "brier": 0.5552
+    "logloss": 0.9442,
+    "rps": 0.19,
+    "brier": 0.5554
    }
   },
   {
@@ -686,12 +686,12 @@
    "hg": 6,
    "ag": 1,
    "p": [
-    0.643,
+    0.642,
     0.211,
-    0.146
+    0.147
    ],
    "result": "home win",
-   "chance": 0.643
+   "chance": 0.642
   },
   {
    "date": "2026-12-06",
@@ -838,9 +838,9 @@
    "hg": 1,
    "ag": 1,
    "p": [
-    0.185,
+    0.187,
     0.237,
-    0.578
+    0.576
    ],
    "result": "draw",
    "chance": 0.237
@@ -2265,10 +2265,10 @@
    "p": [
     0.413,
     0.264,
-    0.323
+    0.324
    ],
    "result": "away win",
-   "chance": 0.323
+   "chance": 0.324
   },
   {
    "date": "2026-12-05",
@@ -2455,7 +2455,7 @@
    "p": [
     0.532,
     0.246,
-    0.221
+    0.222
    ],
    "result": "home win",
    "chance": 0.532
@@ -2491,12 +2491,12 @@
    "hg": 2,
    "ag": 1,
    "p": [
-    0.56,
+    0.556,
     0.243,
-    0.197
+    0.201
    ],
    "result": "home win",
-   "chance": 0.56
+   "chance": 0.556
   },
   {
    "date": "2026-12-05",
@@ -2757,9 +2757,9 @@
    "hg": 2,
    "ag": 2,
    "p": [
-    0.526,
+    0.525,
     0.258,
-    0.216
+    0.217
    ],
    "result": "draw",
    "chance": 0.258
@@ -3317,6 +3317,25 @@
   },
   {
    "date": "2026-11-30",
+   "league": "laliga",
+   "home": "Espanol",
+   "away": "Getafe",
+   "homeName": "Espanyol",
+   "awayName": "Getafe",
+   "homeSlug": "espanol",
+   "awaySlug": "getafe",
+   "hg": 0,
+   "ag": 0,
+   "p": [
+    0.507,
+    0.268,
+    0.225
+   ],
+   "result": "draw",
+   "chance": 0.268
+  },
+  {
+   "date": "2026-11-30",
    "league": "superlig",
    "home": "Besiktas",
    "away": "Galatasaray",
@@ -3333,25 +3352,6 @@
    ],
    "result": "draw",
    "chance": 0.268
-  },
-  {
-   "date": "2026-11-30",
-   "league": "laliga",
-   "home": "Espanol",
-   "away": "Getafe",
-   "homeName": "Espanyol",
-   "awayName": "Getafe",
-   "homeSlug": "espanol",
-   "awaySlug": "getafe",
-   "hg": 0,
-   "ag": 0,
-   "p": [
-    0.506,
-    0.269,
-    0.225
-   ],
-   "result": "draw",
-   "chance": 0.269
   },
   {
    "date": "2026-11-30",

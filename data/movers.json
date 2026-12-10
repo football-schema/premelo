@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01:14.122Z",
+ "updated": "2026-12-10T07:01:13.542Z",
  "up": [
   {
    "league": "ireland",
@@ -26,14 +26,6 @@
    "change": 54
   },
   {
-   "league": "norway",
-   "leagueName": "Eliteserien",
-   "slug": "viking",
-   "name": "Viking",
-   "elo": 1786,
-   "change": 49
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "inter-turku",
@@ -42,12 +34,28 @@
    "change": 48
   },
   {
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "viking",
+   "name": "Viking",
+   "elo": 1781,
+   "change": 44
+  },
+  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "hjk",
    "name": "HJK",
    "elo": 1552,
    "change": 43
+  },
+  {
+   "league": "ligue1",
+   "leagueName": "Ligue 1",
+   "slug": "lens",
+   "name": "Lens",
+   "elo": 1832,
+   "change": 37
   },
   {
    "league": "poland",
@@ -62,23 +70,15 @@
    "leagueName": "Süper Lig",
    "slug": "fenerbahce",
    "name": "Fenerbahçe",
-   "elo": 1852,
-   "change": 35
+   "elo": 1850,
+   "change": 33
   },
   {
-   "league": "sweden",
-   "leagueName": "Allsvenskan",
-   "slug": "orgryte",
-   "name": "Orgryte",
-   "elo": 1310,
-   "change": 31
-  },
-  {
-   "league": "ireland",
-   "leagueName": "League of Ireland",
-   "slug": "drogheda",
-   "name": "Drogheda",
-   "elo": 1271,
+   "league": "laliga",
+   "leagueName": "La Liga",
+   "slug": "real-madrid",
+   "name": "Real Madrid",
+   "elo": 2158,
    "change": 31
   }
  ],
@@ -96,8 +96,8 @@
    "leagueName": "Bundesliga",
    "slug": "bayern-munich",
    "name": "Bayern Munich",
-   "elo": 2030,
-   "change": -66
+   "elo": 2029,
+   "change": -67
   },
   {
    "league": "sweden",
@@ -116,6 +116,14 @@
    "change": -45
   },
   {
+   "league": "norway",
+   "leagueName": "Eliteserien",
+   "slug": "molde",
+   "name": "Molde",
+   "elo": 1586,
+   "change": -44
+  },
+  {
    "league": "proleague",
    "leagueName": "Pro League",
    "slug": "club-brugge",
@@ -124,12 +132,20 @@
    "change": -42
   },
   {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "stuttgart",
+   "name": "VfB Stuttgart",
+   "elo": 1822,
+   "change": -42
+  },
+  {
    "league": "norway",
    "leagueName": "Eliteserien",
-   "slug": "molde",
-   "name": "Molde",
-   "elo": 1591,
-   "change": -39
+   "slug": "lillestrom",
+   "name": "Lillestrom",
+   "elo": 1494,
+   "change": -38
   },
   {
    "league": "poland",
@@ -140,28 +156,12 @@
    "change": -36
   },
   {
-   "league": "norway",
-   "leagueName": "Eliteserien",
-   "slug": "lillestrom",
-   "name": "Lillestrom",
-   "elo": 1498,
-   "change": -34
-  },
-  {
    "league": "superlig",
    "leagueName": "Süper Lig",
    "slug": "buyuksehyr",
    "name": "İstanbul Başakşehir",
    "elo": 1631,
    "change": -34
-  },
-  {
-   "league": "finland",
-   "leagueName": "Veikkausliiga",
-   "slug": "vps",
-   "name": "VPS",
-   "elo": 1253,
-   "change": -32
   }
  ]
 }

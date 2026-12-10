@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01:14.178Z",
+ "updated": "2026-12-10T07:01:13.599Z",
  "leagues": [
   {
    "id": "pl",
@@ -8,19 +8,19 @@
    "country": "England",
    "second": "Championship",
    "extra": false,
-   "through": "2026-12-06",
+   "through": "2026-12-09",
    "top": [
     [
      "Arsenal",
-     2148
+     2124
     ],
     [
      "Manchester City",
-     2129
+     2121
     ],
     [
      "Liverpool",
-     2093
+     2073
     ]
    ]
   },
@@ -31,19 +31,19 @@
    "country": "Spain",
    "second": "Segunda División",
    "extra": false,
-   "through": "2026-12-07",
+   "through": "2026-12-09",
    "top": [
     [
      "Barcelona",
-     2158
+     2162
     ],
     [
      "Real Madrid",
-     2136
+     2158
     ],
     [
      "Atlético Madrid",
-     1990
+     1993
     ]
    ]
   },
@@ -58,15 +58,15 @@
    "top": [
     [
      "Bayern Munich",
-     2030
-    ],
-    [
-     "Bayer Leverkusen",
-     1947
+     2029
     ],
     [
      "Borussia Dortmund",
-     1941
+     1949
+    ],
+    [
+     "Bayer Leverkusen",
+     1946
     ]
    ]
   },
@@ -77,19 +77,19 @@
    "country": "Italy",
    "second": "Serie B",
    "extra": false,
-   "through": "2026-12-07",
+   "through": "2026-12-09",
    "top": [
     [
      "Inter",
-     2067
+     2056
     ],
     [
      "Como",
-     1983
+     1980
     ],
     [
      "AS Roma",
-     1966
+     1964
     ]
    ]
   },
@@ -104,15 +104,15 @@
    "top": [
     [
      "Paris Saint-Germain",
-     2090
+     2097
     ],
     [
      "Monaco",
-     1884
+     1892
     ],
     [
      "Paris FC",
-     1828
+     1835
     ]
    ]
   },
@@ -126,15 +126,15 @@
    "top": [
     [
      "Benfica",
-     2009
+     2012
     ],
     [
      "Porto",
-     1955
+     1971
     ],
     [
      "Sporting CP",
-     1909
+     1912
     ]
    ]
   },
@@ -148,7 +148,7 @@
    "top": [
     [
      "PSV",
-     1861
+     1862
     ],
     [
      "Ajax",
@@ -192,11 +192,11 @@
    "top": [
     [
      "Beşiktaş",
-     1875
+     1874
     ],
     [
      "Fenerbahçe",
-     1852
+     1850
     ],
     [
      "Galatasaray",
@@ -263,7 +263,7 @@
     ],
     [
      "LASK",
-     1709
+     1710
     ],
     [
      "Salzburg",
@@ -325,15 +325,15 @@
    "top": [
     [
      "Bodo/Glimt",
-     1898
+     1874
     ],
     [
      "Viking",
-     1786
+     1781
     ],
     [
      "Rosenborg",
-     1711
+     1706
     ]
    ]
   },

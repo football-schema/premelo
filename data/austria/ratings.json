@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01:13.594Z",
+ "updated": "2026-12-10T07:01:13.017Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
  "through": "2026-12-06",
@@ -139,9 +139,9 @@
    "name": "LASK",
    "slug": "lask",
    "div": "top",
-   "elo": 1709,
-   "change30": -9,
-   "played": 22,
+   "elo": 1710,
+   "change30": -8,
+   "played": 23,
    "form": [
     {
      "r": "W",
@@ -190,7 +190,6 @@
     }
    ],
    "spark": [
-    1681,
     1668,
     1690,
     1700,
@@ -209,7 +208,8 @@
     1720,
     1717,
     1714,
-    1709
+    1709,
+    1710
    ],
    "rank": 2,
    "table": {
@@ -317,8 +317,8 @@
    "name": "Sturm Graz",
    "slug": "sturm-graz",
    "div": "top",
-   "elo": 1596,
-   "change30": -3,
+   "elo": 1597,
+   "change30": -2,
    "played": 24,
    "form": [
     {
@@ -584,8 +584,8 @@
    "name": "Ried",
    "slug": "ried",
    "div": "top",
-   "elo": 1466,
-   "change30": -13,
+   "elo": 1467,
+   "change30": -12,
    "played": 15,
    "form": [
     {
