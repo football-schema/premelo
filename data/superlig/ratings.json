@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:01:12.408Z",
+ "updated": "2026-12-11T16:45:03.159Z",
  "league": "superlig",
  "name": "Süper Lig",
  "through": "2026-12-07",
@@ -130,6 +130,14 @@
     1861
    ],
    "rank": 1,
+   "next": {
+    "opp": "Gaziantep",
+    "oppSlug": "gaziantep",
+    "ha": "a",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "win": 0.742,
+    "draw": 0.169
+   },
    "table": {
     "pos": 3,
     "p": 14,
@@ -245,6 +253,14 @@
     1850
    ],
    "rank": 2,
+   "next": {
+    "opp": "Trabzonspor",
+    "oppSlug": "trabzonspor",
+    "ha": "h",
+    "kickoff": "2026-12-13T16:00:00.000Z",
+    "win": 0.51,
+    "draw": 0.254
+   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -360,6 +376,14 @@
     1827
    ],
    "rank": 3,
+   "next": {
+    "opp": "Eyüpspor",
+    "oppSlug": "eyupspor",
+    "ha": "a",
+    "kickoff": "2026-12-12T16:00:00.000Z",
+    "win": 0.886,
+    "draw": 0.084
+   },
    "table": {
     "pos": 1,
     "p": 14,
@@ -475,6 +499,14 @@
     1805
    ],
    "rank": 4,
+   "next": {
+    "opp": "Fenerbahçe",
+    "oppSlug": "fenerbahce",
+    "ha": "a",
+    "kickoff": "2026-12-13T16:00:00.000Z",
+    "win": 0.236,
+    "draw": 0.254
+   },
    "table": {
     "pos": 2,
     "p": 14,
@@ -590,6 +622,14 @@
     1637
    ],
    "rank": 5,
+   "next": {
+    "opp": "Konyaspor",
+    "oppSlug": "konyaspor",
+    "ha": "h",
+    "kickoff": "2026-12-13T13:00:00.000Z",
+    "win": 0.522,
+    "draw": 0.261
+   },
    "table": {
     "pos": 10,
     "p": 14,
@@ -705,6 +745,14 @@
     1631
    ],
    "rank": 6,
+   "next": {
+    "opp": "Rizespor",
+    "oppSlug": "rizespor",
+    "ha": "a",
+    "kickoff": "2026-12-13T13:00:00.000Z",
+    "win": 0.312,
+    "draw": 0.27
+   },
    "table": {
     "pos": 6,
     "p": 14,
@@ -814,6 +862,14 @@
     1615
    ],
    "rank": 7,
+   "next": {
+    "opp": "Corum",
+    "oppSlug": "corum",
+    "ha": "a",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "win": 0.352,
+    "draw": 0.276
+   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -929,6 +985,14 @@
     1609
    ],
    "rank": 8,
+   "next": {
+    "opp": "İstanbul Başakşehir",
+    "oppSlug": "buyuksehyr",
+    "ha": "h",
+    "kickoff": "2026-12-13T13:00:00.000Z",
+    "win": 0.418,
+    "draw": 0.27
+   },
    "table": {
     "pos": 9,
     "p": 14,
@@ -1044,6 +1108,14 @@
     1573
    ],
    "rank": 9,
+   "next": {
+    "opp": "Erzurumspor",
+    "oppSlug": "erzurumspor",
+    "ha": "a",
+    "kickoff": "2026-12-12T10:30:00.000Z",
+    "win": 0.354,
+    "draw": 0.285
+   },
    "table": {
     "pos": 7,
     "p": 14,
@@ -1159,6 +1231,14 @@
     1569
    ],
    "rank": 10,
+   "next": {
+    "opp": "Gençlerbirliği",
+    "oppSlug": "genclerbirligi",
+    "ha": "h",
+    "kickoff": "2026-12-13T10:30:00.000Z",
+    "win": 0.563,
+    "draw": 0.254
+   },
    "table": {
     "pos": 8,
     "p": 14,
@@ -1268,6 +1348,14 @@
     1561
    ],
    "rank": 11,
+   "next": {
+    "opp": "Amedspor",
+    "oppSlug": "amedspor",
+    "ha": "h",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "win": 0.371,
+    "draw": 0.276
+   },
    "table": {
     "pos": 11,
     "p": 14,
@@ -1383,6 +1471,14 @@
     1551
    ],
    "rank": 12,
+   "next": {
+    "opp": "Göztepe",
+    "oppSlug": "goztep",
+    "ha": "a",
+    "kickoff": "2026-12-13T13:00:00.000Z",
+    "win": 0.217,
+    "draw": 0.261
+   },
    "table": {
     "pos": 14,
     "p": 14,
@@ -1498,6 +1594,14 @@
     1537
    ],
    "rank": 13,
+   "next": {
+    "opp": "Alanyaspor",
+    "oppSlug": "alanyaspor",
+    "ha": "a",
+    "kickoff": "2026-12-12T13:00:00.000Z",
+    "win": 0.336,
+    "draw": 0.28
+   },
    "table": {
     "pos": 16,
     "p": 14,
@@ -1613,6 +1717,14 @@
     1507
    ],
    "rank": 14,
+   "next": {
+    "opp": "Kasımpaşa",
+    "oppSlug": "kasimpasa",
+    "ha": "h",
+    "kickoff": "2026-12-12T10:30:00.000Z",
+    "win": 0.361,
+    "draw": 0.285
+   },
    "table": {
     "pos": 13,
     "p": 14,
@@ -1728,6 +1840,14 @@
     1487
    ],
    "rank": 15,
+   "next": {
+    "opp": "Beşiktaş",
+    "oppSlug": "besiktas",
+    "ha": "h",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "win": 0.09,
+    "draw": 0.169
+   },
    "table": {
     "pos": 17,
     "p": 14,
@@ -1843,6 +1963,14 @@
     1487
    ],
    "rank": 16,
+   "next": {
+    "opp": "Samsunspor",
+    "oppSlug": "samsunspor",
+    "ha": "h",
+    "kickoff": "2026-12-12T13:00:00.000Z",
+    "win": 0.384,
+    "draw": 0.28
+   },
    "table": {
     "pos": 15,
     "p": 14,
@@ -1958,6 +2086,14 @@
     1466
    ],
    "rank": 17,
+   "next": {
+    "opp": "Kocaelispor",
+    "oppSlug": "kocaelispor",
+    "ha": "a",
+    "kickoff": "2026-12-13T10:30:00.000Z",
+    "win": 0.182,
+    "draw": 0.254
+   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -2073,6 +2209,14 @@
     1279
    ],
    "rank": 18,
+   "next": {
+    "opp": "Galatasaray",
+    "oppSlug": "galatasaray",
+    "ha": "h",
+    "kickoff": "2026-12-12T16:00:00.000Z",
+    "win": 0.03,
+    "draw": 0.084
+   },
    "table": {
     "pos": 18,
     "p": 14,

@@ -1,6 +1,448 @@
 {
- "updated": "2026-12-11T07:01:08.661Z",
+ "updated": "2026-12-11T16:44:59.063Z",
  "league": "bundesliga",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-11T19:30:00.000Z",
+   "home": "Hamburg",
+   "away": "Schalke 04",
+   "homeSlug": "hamburg",
+   "awaySlug": "schalke-04",
+   "homeName": "Hamburger SV",
+   "awayName": "Schalke 04",
+   "elo": [
+    1711,
+    1707
+   ],
+   "dr": 57,
+   "H": 0.42,
+   "D": 0.279,
+   "A": 0.302,
+   "xg": [
+    1.6,
+    1.3
+   ],
+   "O25": 0.52,
+   "btts": 0.576,
+   "scores": [
+    [
+     "1-1",
+     0.139
+    ],
+    [
+     "2-1",
+     0.087
+    ],
+    [
+     "1-0",
+     0.087
+    ],
+    [
+     "1-2",
+     0.072
+    ],
+    [
+     "0-1",
+     0.071
+    ],
+    [
+     "0-0",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T14:30:00.000Z",
+   "home": "Dortmund",
+   "away": "Augsburg",
+   "homeSlug": "dortmund",
+   "awaySlug": "augsburg",
+   "homeName": "Borussia Dortmund",
+   "awayName": "FC Augsburg",
+   "elo": [
+    1958,
+    1761
+   ],
+   "dr": 270,
+   "H": 0.678,
+   "D": 0.197,
+   "A": 0.125,
+   "xg": [
+    2.4,
+    0.9
+   ],
+   "O25": 0.625,
+   "btts": 0.551,
+   "scores": [
+    [
+     "2-0",
+     0.101
+    ],
+    [
+     "1-1",
+     0.097
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "1-0",
+     0.085
+    ],
+    [
+     "3-0",
+     0.08
+    ],
+    [
+     "3-1",
+     0.074
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T14:30:00.000Z",
+   "home": "FC Koln",
+   "away": "RB Leipzig",
+   "homeSlug": "fc-koln",
+   "awaySlug": "rb-leipzig",
+   "homeName": "1. FC Köln",
+   "awayName": "RB Leipzig",
+   "elo": [
+    1746,
+    1910
+   ],
+   "dr": -125,
+   "H": 0.241,
+   "D": 0.249,
+   "A": 0.51,
+   "xg": [
+    1.3,
+    1.9
+   ],
+   "O25": 0.595,
+   "btts": 0.614,
+   "scores": [
+    [
+     "1-1",
+     0.121
+    ],
+    [
+     "1-2",
+     0.093
+    ],
+    [
+     "0-1",
+     0.077
+    ],
+    [
+     "0-2",
+     0.074
+    ],
+    [
+     "2-1",
+     0.061
+    ],
+    [
+     "1-3",
+     0.06
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T14:30:00.000Z",
+   "home": "Paderborn",
+   "away": "Elversberg",
+   "homeSlug": "paderborn",
+   "awaySlug": "elversberg",
+   "homeName": "Paderborn",
+   "awayName": "Elversberg",
+   "elo": [
+    1710,
+    1716
+   ],
+   "dr": 48,
+   "H": 0.431,
+   "D": 0.269,
+   "A": 0.3,
+   "xg": [
+    1.7,
+    1.3
+   ],
+   "O25": 0.554,
+   "btts": 0.601,
+   "scores": [
+    [
+     "1-1",
+     0.133
+    ],
+    [
+     "2-1",
+     0.088
+    ],
+    [
+     "1-0",
+     0.079
+    ],
+    [
+     "1-2",
+     0.072
+    ],
+    [
+     "2-0",
+     0.066
+    ],
+    [
+     "0-1",
+     0.064
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T14:30:00.000Z",
+   "home": "Stuttgart",
+   "away": "Union Berlin",
+   "homeSlug": "stuttgart",
+   "awaySlug": "union-berlin",
+   "homeName": "VfB Stuttgart",
+   "awayName": "Union Berlin",
+   "elo": [
+    1831,
+    1637
+   ],
+   "dr": 244,
+   "H": 0.685,
+   "D": 0.192,
+   "A": 0.123,
+   "xg": [
+    2.5,
+    1
+   ],
+   "O25": 0.645,
+   "btts": 0.565,
+   "scores": [
+    [
+     "2-0",
+     0.097
+    ],
+    [
+     "1-1",
+     0.094
+    ],
+    [
+     "2-1",
+     0.092
+    ],
+    [
+     "3-0",
+     0.079
+    ],
+    [
+     "1-0",
+     0.079
+    ],
+    [
+     "3-1",
+     0.076
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T17:30:00.000Z",
+   "home": "M'gladbach",
+   "away": "Ein Frankfurt",
+   "homeSlug": "m-gladbach",
+   "awaySlug": "ein-frankfurt",
+   "homeName": "Borussia M'gladbach",
+   "awayName": "Eintracht Frankfurt",
+   "elo": [
+    1699,
+    1806
+   ],
+   "dr": -17,
+   "H": 0.353,
+   "D": 0.261,
+   "A": 0.386,
+   "xg": [
+    1.6,
+    1.7
+   ],
+   "O25": 0.602,
+   "btts": 0.642,
+   "scores": [
+    [
+     "1-1",
+     0.124
+    ],
+    [
+     "1-2",
+     0.082
+    ],
+    [
+     "2-1",
+     0.077
+    ],
+    [
+     "2-2",
+     0.064
+    ],
+    [
+     "0-1",
+     0.064
+    ],
+    [
+     "1-0",
+     0.061
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T14:30:00.000Z",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "homeSlug": "mainz",
+   "awaySlug": "freiburg",
+   "homeName": "Mainz 05",
+   "awayName": "SC Freiburg",
+   "elo": [
+    1832,
+    1843
+   ],
+   "dr": 67,
+   "H": 0.443,
+   "D": 0.269,
+   "A": 0.289,
+   "xg": [
+    1.7,
+    1.3
+   ],
+   "O25": 0.552,
+   "btts": 0.598,
+   "scores": [
+    [
+     "1-1",
+     0.133
+    ],
+    [
+     "2-1",
+     0.089
+    ],
+    [
+     "1-0",
+     0.081
+    ],
+    [
+     "1-2",
+     0.07
+    ],
+    [
+     "2-0",
+     0.068
+    ],
+    [
+     "0-1",
+     0.063
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T16:30:00.000Z",
+   "home": "Hoffenheim",
+   "away": "Bayern Munich",
+   "homeSlug": "hoffenheim",
+   "awaySlug": "bayern-munich",
+   "homeName": "Hoffenheim",
+   "awayName": "Bayern Munich",
+   "elo": [
+    1834,
+    2038
+   ],
+   "dr": -152,
+   "H": 0.173,
+   "D": 0.219,
+   "A": 0.608,
+   "xg": [
+    1.1,
+    2.2
+   ],
+   "O25": 0.626,
+   "btts": 0.598,
+   "scores": [
+    [
+     "1-1",
+     0.107
+    ],
+    [
+     "1-2",
+     0.094
+    ],
+    [
+     "0-2",
+     0.085
+    ],
+    [
+     "0-1",
+     0.077
+    ],
+    [
+     "1-3",
+     0.07
+    ],
+    [
+     "0-3",
+     0.063
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T18:30:00.000Z",
+   "home": "Werder Bremen",
+   "away": "Leverkusen",
+   "homeSlug": "werder-bremen",
+   "awaySlug": "leverkusen",
+   "homeName": "Werder Bremen",
+   "awayName": "Bayer Leverkusen",
+   "elo": [
+    1788,
+    1966
+   ],
+   "dr": -137,
+   "H": 0.236,
+   "D": 0.246,
+   "A": 0.518,
+   "xg": [
+    1.3,
+    2
+   ],
+   "O25": 0.601,
+   "btts": 0.616,
+   "scores": [
+    [
+     "1-1",
+     0.119
+    ],
+    [
+     "1-2",
+     0.093
+    ],
+    [
+     "0-1",
+     0.077
+    ],
+    [
+     "0-2",
+     0.075
+    ],
+    [
+     "1-3",
+     0.061
+    ],
+    [
+     "2-1",
+     0.06
+    ]
+   ]
+  }
+ ]
 }

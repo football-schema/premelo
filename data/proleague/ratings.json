@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:01:11.899Z",
+ "updated": "2026-12-11T16:45:02.639Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-11-29",
@@ -123,6 +123,14 @@
     1890
    ],
    "rank": 1,
+   "next": {
+    "opp": "Westerlo",
+    "oppSlug": "westerlo",
+    "ha": "h",
+    "kickoff": "2026-12-13T15:00:00.000Z",
+    "win": 0.823,
+    "draw": 0.12
+   },
    "table": {
     "pos": 2,
     "p": 13,
@@ -212,6 +220,14 @@
     1879
    ],
    "rank": 2,
+   "next": {
+    "opp": "Mechelen",
+    "oppSlug": "mechelen",
+    "ha": "a",
+    "kickoff": "2026-12-13T17:30:00.000Z",
+    "win": 0.676,
+    "draw": 0.202
+   },
    "table": {
     "pos": 1,
     "p": 13,
@@ -301,6 +317,14 @@
     1757
    ],
    "rank": 3,
+   "next": {
+    "opp": "Charleroi",
+    "oppSlug": "charleroi",
+    "ha": "h",
+    "kickoff": "2026-12-13T12:30:00.000Z",
+    "win": 0.527,
+    "draw": 0.255
+   },
    "table": {
     "pos": 5,
     "p": 13,
@@ -390,6 +414,14 @@
     1741
    ],
    "rank": 4,
+   "next": {
+    "opp": "OH Leuven",
+    "oppSlug": "oud-heverlee-leuven",
+    "ha": "h",
+    "kickoff": "2026-12-11T19:45:00.000Z",
+    "win": 0.64,
+    "draw": 0.217
+   },
    "table": {
     "pos": 7,
     "p": 13,
@@ -479,6 +511,14 @@
     1707
    ],
    "rank": 5,
+   "next": {
+    "opp": "Gent",
+    "oppSlug": "gent",
+    "ha": "a",
+    "kickoff": "2026-12-13T18:15:00.000Z",
+    "win": 0.325,
+    "draw": 0.275
+   },
    "table": {
     "pos": 13,
     "p": 13,
@@ -568,6 +608,14 @@
     1693
    ],
    "rank": 6,
+   "next": {
+    "opp": "Sint-Truiden",
+    "oppSlug": "st-truiden",
+    "ha": "h",
+    "kickoff": "2026-12-13T18:15:00.000Z",
+    "win": 0.401,
+    "draw": 0.275
+   },
    "table": {
     "pos": 4,
     "p": 13,
@@ -657,6 +705,14 @@
     1693
    ],
    "rank": 7,
+   "next": {
+    "opp": "Anderlecht",
+    "oppSlug": "anderlecht",
+    "ha": "a",
+    "kickoff": "2026-12-13T12:30:00.000Z",
+    "win": 0.219,
+    "draw": 0.255
+   },
    "table": {
     "pos": 3,
     "p": 13,
@@ -746,6 +802,14 @@
     1674
    ],
    "rank": 8,
+   "next": {
+    "opp": "Waregem",
+    "oppSlug": "waregem",
+    "ha": "a",
+    "kickoff": "2026-12-12T19:45:00.000Z",
+    "win": 0.366,
+    "draw": 0.282
+   },
    "table": {
     "pos": 6,
     "p": 13,
@@ -835,6 +899,14 @@
     1629
    ],
    "rank": 9,
+   "next": {
+    "opp": "Beveren",
+    "oppSlug": "beveren",
+    "ha": "a",
+    "kickoff": "2026-12-12T19:45:00.000Z",
+    "win": 0.35,
+    "draw": 0.274
+   },
    "table": {
     "pos": 9,
     "p": 13,
@@ -924,6 +996,14 @@
     1616
    ],
    "rank": 10,
+   "next": {
+    "opp": "Standard Liège",
+    "oppSlug": "standard",
+    "ha": "h",
+    "kickoff": "2026-12-12T19:45:00.000Z",
+    "win": 0.353,
+    "draw": 0.282
+   },
    "table": {
     "pos": 10,
     "p": 13,
@@ -1013,6 +1093,14 @@
     1588
    ],
    "rank": 11,
+   "next": {
+    "opp": "Club Brugge",
+    "oppSlug": "club-brugge",
+    "ha": "a",
+    "kickoff": "2026-12-13T15:00:00.000Z",
+    "win": 0.056,
+    "draw": 0.12
+   },
    "table": {
     "pos": 11,
     "p": 13,
@@ -1102,6 +1190,14 @@
     1584
    ],
    "rank": 12,
+   "next": {
+    "opp": "Cercle Brugge",
+    "oppSlug": "cercle-brugge",
+    "ha": "h",
+    "kickoff": "2026-12-12T19:45:00.000Z",
+    "win": 0.376,
+    "draw": 0.274
+   },
    "table": {
     "pos": 12,
     "p": 13,
@@ -1191,6 +1287,14 @@
     1569
    ],
    "rank": 13,
+   "next": {
+    "opp": "Genk",
+    "oppSlug": "genk",
+    "ha": "a",
+    "kickoff": "2026-12-11T19:45:00.000Z",
+    "win": 0.143,
+    "draw": 0.217
+   },
    "table": {
     "pos": 14,
     "p": 13,
@@ -1280,6 +1384,14 @@
     1567
    ],
    "rank": 14,
+   "next": {
+    "opp": "RAAL La Louviere",
+    "oppSlug": "raal-la-louviere",
+    "ha": "a",
+    "kickoff": "2026-12-12T17:15:00.000Z",
+    "win": 0.326,
+    "draw": 0.278
+   },
    "table": {
     "pos": 15,
     "p": 13,
@@ -1369,6 +1481,14 @@
     1561
    ],
    "rank": 15,
+   "next": {
+    "opp": "Union Saint-Gilloise",
+    "oppSlug": "st-gilloise",
+    "ha": "h",
+    "kickoff": "2026-12-13T17:30:00.000Z",
+    "win": 0.122,
+    "draw": 0.202
+   },
    "table": {
     "pos": 16,
     "p": 13,
@@ -1458,6 +1578,14 @@
     1541
    ],
    "rank": 16,
+   "next": {
+    "opp": "Antwerp",
+    "oppSlug": "antwerp",
+    "ha": "h",
+    "kickoff": "2026-12-12T17:15:00.000Z",
+    "win": 0.396,
+    "draw": 0.278
+   },
    "table": {
     "pos": 17,
     "p": 13,
@@ -1547,6 +1675,14 @@
     1528
    ],
    "rank": 17,
+   "next": {
+    "opp": "Lommel SK",
+    "oppSlug": "lommel-sk",
+    "ha": "h",
+    "kickoff": "2026-12-12T15:00:00.000Z",
+    "win": 0.469,
+    "draw": 0.268
+   },
    "table": {
     "pos": 18,
     "p": 13,
@@ -1629,6 +1765,14 @@
     1492
    ],
    "rank": 18,
+   "next": {
+    "opp": "Kortrijk",
+    "oppSlug": "kortrijk",
+    "ha": "a",
+    "kickoff": "2026-12-12T15:00:00.000Z",
+    "win": 0.263,
+    "draw": 0.268
+   },
    "table": {
     "pos": 8,
     "p": 13,

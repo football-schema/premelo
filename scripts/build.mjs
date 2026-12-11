@@ -84,7 +84,7 @@ for (const [id, league] of Object.entries(LEAGUES)) {
   mkdirSync(`data/${id}/clubs`, { recursive: true });
     // a European match also says which league the opponent is from (none for clubs outside the big five), for the link
   const mine = new Set(list.flatMap((m) => [m.home, m.away]));
-  for (const club of mine) writeFileSync(`data/${id}/clubs/${slug(club)}.json`, JSON.stringify({ club, name: display(club), history: history.get(club).map((x) => x[6] === 'EU' ? [...x.slice(0, 6), 'europe', leagueOfClub.get(x[2]) ?? null] : [...x.slice(0, 6), where(x[6], top)]) }) + '\n');
+  for (const club of mine) writeFileSync(`data/${id}/clubs/${slug(club)}.json`, JSON.stringify({ club, name: display(club), history: history.get(club).map((x) => x[6] === 'EU' ? [...x.slice(0, 6), 'europe', leagueOfClub.get(x[2]) ?? null] : [...x.slice(0, 6), where(x[6], top), ...(x[7] ? [x[7], x[8]] : [])]) }) + '\n');
 
   // a match's chances: the Elo's grid and the attack/defence model's, blended as tuned (lib/attack.mjs). adj: the fixture's
   // context in points (lib/context.mjs), added to the Elo's gap and moving the attack model's goals as the Elo's would

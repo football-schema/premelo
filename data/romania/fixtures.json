@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-11T07:01:12.894Z",
+ "updated": "2026-12-11T16:45:03.658Z",
  "league": "romania",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-11T18:00:00.000Z",
+   "home": "U. Cluj",
+   "away": "CFR Cluj",
+   "homeSlug": "u-cluj",
+   "awaySlug": "cfr-cluj",
+   "homeName": "U. Cluj",
+   "awayName": "CFR Cluj",
+   "elo": [
+    1522,
+    1402
+   ],
+   "dr": 190,
+   "H": 0.564,
+   "D": 0.265,
+   "A": 0.171,
+   "xg": [
+    1.8,
+    0.9
+   ],
+   "O25": 0.464,
+   "btts": 0.479,
+   "scores": [
+    [
+     "1-1",
+     0.13
+    ],
+    [
+     "1-0",
+     0.124
+    ],
+    [
+     "2-0",
+     0.109
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "0-0",
+     0.088
+    ],
+    [
+     "3-0",
+     0.064
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T12:30:00.000Z",
+   "home": "Csikszereda M. Ciuc",
+   "away": "Farul Constanta",
+   "homeSlug": "csikszereda-m-ciuc",
+   "awaySlug": "farul-constanta",
+   "homeName": "Csikszereda M. Ciuc",
+   "awayName": "Farul Constanta",
+   "elo": [
+    1225,
+    1416
+   ],
+   "dr": -107,
+   "H": 0.239,
+   "D": 0.295,
+   "A": 0.466,
+   "xg": [
+    1,
+    1.5
+   ],
+   "O25": 0.431,
+   "btts": 0.492,
+   "scores": [
+    [
+     "1-1",
+     0.145
+    ],
+    [
+     "0-1",
+     0.119
+    ],
+    [
+     "0-0",
+     0.098
+    ],
+    [
+     "0-2",
+     0.089
+    ],
+    [
+     "1-2",
+     0.088
+    ],
+    [
+     "1-0",
+     0.079
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T15:00:00.000Z",
+   "home": "Corvinul",
+   "away": "FC Botosani",
+   "homeSlug": "corvinul",
+   "awaySlug": "fc-botosani",
+   "homeName": "Corvinul",
+   "awayName": "FC Botosani",
+   "elo": [
+    1494,
+    1367
+   ],
+   "dr": 203,
+   "H": 0.575,
+   "D": 0.261,
+   "A": 0.164,
+   "xg": [
+    1.8,
+    0.8
+   ],
+   "O25": 0.465,
+   "btts": 0.475,
+   "scores": [
+    [
+     "1-1",
+     0.128
+    ],
+    [
+     "1-0",
+     0.125
+    ],
+    [
+     "2-0",
+     0.112
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "0-0",
+     0.087
+    ],
+    [
+     "3-0",
+     0.066
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T18:00:00.000Z",
+   "home": "FCSB",
+   "away": "Sepsi Sf. Gheorghe",
+   "homeSlug": "fcsb",
+   "awaySlug": "sepsi-sf-gheorghe",
+   "homeName": "FCSB",
+   "awayName": "Sepsi Sf. Gheorghe",
+   "elo": [
+    1612,
+    1355
+   ],
+   "dr": 308,
+   "H": 0.697,
+   "D": 0.206,
+   "A": 0.097,
+   "xg": [
+    2.2,
+    0.7
+   ],
+   "O25": 0.524,
+   "btts": 0.438,
+   "scores": [
+    [
+     "2-0",
+     0.133
+    ],
+    [
+     "1-0",
+     0.122
+    ],
+    [
+     "1-1",
+     0.101
+    ],
+    [
+     "3-0",
+     0.097
+    ],
+    [
+     "2-1",
+     0.089
+    ],
+    [
+     "0-0",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T15:45:00.000Z",
+   "home": "FC Voluntari",
+   "away": "Dinamo Bucuresti",
+   "homeSlug": "fc-voluntari",
+   "awaySlug": "dinamo-bucuresti",
+   "homeName": "FC Voluntari",
+   "awayName": "Dinamo Bucuresti",
+   "elo": [
+    1340,
+    1620
+   ],
+   "dr": -212,
+   "H": 0.157,
+   "D": 0.256,
+   "A": 0.587,
+   "xg": [
+    0.8,
+    1.8
+   ],
+   "O25": 0.47,
+   "btts": 0.472,
+   "scores": [
+    [
+     "1-1",
+     0.126
+    ],
+    [
+     "0-1",
+     0.125
+    ],
+    [
+     "0-2",
+     0.114
+    ],
+    [
+     "1-2",
+     0.093
+    ],
+    [
+     "0-0",
+     0.085
+    ],
+    [
+     "0-3",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T18:30:00.000Z",
+   "home": "FC Rapid Bucuresti",
+   "away": "UTA Arad",
+   "homeSlug": "fc-rapid-bucuresti",
+   "awaySlug": "uta-arad",
+   "homeName": "FC Rapid Bucuresti",
+   "awayName": "UTA Arad",
+   "elo": [
+    1568,
+    1422
+   ],
+   "dr": 208,
+   "H": 0.586,
+   "D": 0.257,
+   "A": 0.157,
+   "xg": [
+    1.8,
+    0.8
+   ],
+   "O25": 0.468,
+   "btts": 0.471,
+   "scores": [
+    [
+     "1-1",
+     0.126
+    ],
+    [
+     "1-0",
+     0.126
+    ],
+    [
+     "2-0",
+     0.114
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "0-0",
+     0.086
+    ],
+    [
+     "3-0",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-14T17:30:00.000Z",
+   "home": "Otelul",
+   "away": "Petrolul",
+   "homeSlug": "otelul",
+   "awaySlug": "petrolul",
+   "homeName": "Otelul",
+   "awayName": "Petrolul",
+   "elo": [
+    1430,
+    1424
+   ],
+   "dr": 75,
+   "H": 0.426,
+   "D": 0.305,
+   "A": 0.269,
+   "xg": [
+    1.4,
+    1
+   ],
+   "O25": 0.415,
+   "btts": 0.489,
+   "scores": [
+    [
+     "1-1",
+     0.15
+    ],
+    [
+     "1-0",
+     0.117
+    ],
+    [
+     "0-0",
+     0.104
+    ],
+    [
+     "0-1",
+     0.088
+    ],
+    [
+     "2-1",
+     0.084
+    ],
+    [
+     "2-0",
+     0.081
+    ]
+   ]
+  }
+ ]
 }

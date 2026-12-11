@@ -1,6 +1,448 @@
 {
- "updated": "2026-12-11T07:01:11.899Z",
+ "updated": "2026-12-11T16:45:02.639Z",
  "league": "proleague",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-11T19:45:00.000Z",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "homeSlug": "genk",
+   "awaySlug": "oud-heverlee-leuven",
+   "homeName": "Genk",
+   "awayName": "OH Leuven",
+   "elo": [
+    1740,
+    1568
+   ],
+   "dr": 233,
+   "H": 0.64,
+   "D": 0.217,
+   "A": 0.143,
+   "xg": [
+    2.2,
+    0.9
+   ],
+   "O25": 0.573,
+   "btts": 0.531,
+   "scores": [
+    [
+     "1-1",
+     0.108
+    ],
+    [
+     "2-0",
+     0.105
+    ],
+    [
+     "1-0",
+     0.098
+    ],
+    [
+     "2-1",
+     0.096
+    ],
+    [
+     "3-0",
+     0.076
+    ],
+    [
+     "3-1",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T15:00:00.000Z",
+   "home": "Kortrijk",
+   "away": "Lommel SK",
+   "homeSlug": "kortrijk",
+   "awaySlug": "lommel-sk",
+   "homeName": "Kortrijk",
+   "awayName": "Lommel SK",
+   "elo": [
+    1527,
+    1492
+   ],
+   "dr": 104,
+   "H": 0.469,
+   "D": 0.268,
+   "A": 0.263,
+   "xg": [
+    1.7,
+    1.2
+   ],
+   "O25": 0.524,
+   "btts": 0.566,
+   "scores": [
+    [
+     "1-1",
+     0.133
+    ],
+    [
+     "1-0",
+     0.093
+    ],
+    [
+     "2-1",
+     0.092
+    ],
+    [
+     "2-0",
+     0.077
+    ],
+    [
+     "0-0",
+     0.067
+    ],
+    [
+     "0-1",
+     0.066
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T17:15:00.000Z",
+   "home": "RAAL La Louviere",
+   "away": "Antwerp",
+   "homeSlug": "raal-la-louviere",
+   "awaySlug": "antwerp",
+   "homeName": "RAAL La Louviere",
+   "awayName": "Antwerp",
+   "elo": [
+    1541,
+    1566
+   ],
+   "dr": 35,
+   "H": 0.396,
+   "D": 0.278,
+   "A": 0.326,
+   "xg": [
+    1.5,
+    1.3
+   ],
+   "O25": 0.515,
+   "btts": 0.572,
+   "scores": [
+    [
+     "1-1",
+     0.138
+    ],
+    [
+     "1-0",
+     0.086
+    ],
+    [
+     "2-1",
+     0.085
+    ],
+    [
+     "0-1",
+     0.077
+    ],
+    [
+     "1-2",
+     0.076
+    ],
+    [
+     "0-0",
+     0.07
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T19:45:00.000Z",
+   "home": "Beveren",
+   "away": "Cercle Brugge",
+   "homeSlug": "beveren",
+   "awaySlug": "cercle-brugge",
+   "homeName": "Beveren",
+   "awayName": "Cercle Brugge",
+   "elo": [
+    1583,
+    1629
+   ],
+   "dr": 3,
+   "H": 0.376,
+   "D": 0.274,
+   "A": 0.35,
+   "xg": [
+    1.5,
+    1.4
+   ],
+   "O25": 0.535,
+   "btts": 0.589,
+   "scores": [
+    [
+     "1-1",
+     0.135
+    ],
+    [
+     "2-1",
+     0.082
+    ],
+    [
+     "1-2",
+     0.079
+    ],
+    [
+     "1-0",
+     0.078
+    ],
+    [
+     "0-1",
+     0.075
+    ],
+    [
+     "0-0",
+     0.064
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T19:45:00.000Z",
+   "home": "Waregem",
+   "away": "Standard",
+   "homeSlug": "waregem",
+   "awaySlug": "standard",
+   "homeName": "Waregem",
+   "awayName": "Standard Liège",
+   "elo": [
+    1615,
+    1673
+   ],
+   "dr": -15,
+   "H": 0.353,
+   "D": 0.282,
+   "A": 0.366,
+   "xg": [
+    1.4,
+    1.4
+   ],
+   "O25": 0.503,
+   "btts": 0.564,
+   "scores": [
+    [
+     "1-1",
+     0.14
+    ],
+    [
+     "0-1",
+     0.085
+    ],
+    [
+     "1-0",
+     0.083
+    ],
+    [
+     "1-2",
+     0.081
+    ],
+    [
+     "2-1",
+     0.079
+    ],
+    [
+     "0-0",
+     0.073
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T12:30:00.000Z",
+   "home": "Anderlecht",
+   "away": "Charleroi",
+   "homeSlug": "anderlecht",
+   "awaySlug": "charleroi",
+   "homeName": "Anderlecht",
+   "awayName": "Charleroi",
+   "elo": [
+    1762,
+    1692
+   ],
+   "dr": 151,
+   "H": 0.527,
+   "D": 0.255,
+   "A": 0.219,
+   "xg": [
+    1.8,
+    1.1
+   ],
+   "O25": 0.537,
+   "btts": 0.558,
+   "scores": [
+    [
+     "1-1",
+     0.126
+    ],
+    [
+     "1-0",
+     0.096
+    ],
+    [
+     "2-1",
+     0.095
+    ],
+    [
+     "2-0",
+     0.087
+    ],
+    [
+     "0-0",
+     0.064
+    ],
+    [
+     "0-1",
+     0.058
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T15:00:00.000Z",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "homeSlug": "club-brugge",
+   "awaySlug": "westerlo",
+   "homeName": "Club Brugge",
+   "awayName": "Westerlo",
+   "elo": [
+    1890,
+    1587
+   ],
+   "dr": 376,
+   "H": 0.823,
+   "D": 0.12,
+   "A": 0.056,
+   "xg": [
+    3.1,
+    0.8
+   ],
+   "O25": 0.729,
+   "btts": 0.506,
+   "scores": [
+    [
+     "3-0",
+     0.103
+    ],
+    [
+     "2-0",
+     0.1
+    ],
+    [
+     "4-0",
+     0.08
+    ],
+    [
+     "3-1",
+     0.077
+    ],
+    [
+     "2-1",
+     0.074
+    ],
+    [
+     "1-0",
+     0.065
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T17:30:00.000Z",
+   "home": "Mechelen",
+   "away": "St. Gilloise",
+   "homeSlug": "mechelen",
+   "awaySlug": "st-gilloise",
+   "homeName": "Mechelen",
+   "awayName": "Union Saint-Gilloise",
+   "elo": [
+    1560,
+    1884
+   ],
+   "dr": -247,
+   "H": 0.122,
+   "D": 0.202,
+   "A": 0.676,
+   "xg": [
+    0.8,
+    2.3
+   ],
+   "O25": 0.586,
+   "btts": 0.516,
+   "scores": [
+    [
+     "0-2",
+     0.111
+    ],
+    [
+     "1-1",
+     0.1
+    ],
+    [
+     "0-1",
+     0.098
+    ],
+    [
+     "1-2",
+     0.094
+    ],
+    [
+     "0-3",
+     0.084
+    ],
+    [
+     "1-3",
+     0.071
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T18:15:00.000Z",
+   "home": "Gent",
+   "away": "St Truiden",
+   "homeSlug": "gent",
+   "awaySlug": "st-truiden",
+   "homeName": "Gent",
+   "awayName": "Sint-Truiden",
+   "elo": [
+    1693,
+    1708
+   ],
+   "dr": 24,
+   "H": 0.401,
+   "D": 0.275,
+   "A": 0.325,
+   "xg": [
+    1.5,
+    1.3
+   ],
+   "O25": 0.527,
+   "btts": 0.581,
+   "scores": [
+    [
+     "1-1",
+     0.136
+    ],
+    [
+     "2-1",
+     0.085
+    ],
+    [
+     "1-0",
+     0.083
+    ],
+    [
+     "1-2",
+     0.076
+    ],
+    [
+     "0-1",
+     0.074
+    ],
+    [
+     "0-0",
+     0.067
+    ]
+   ]
+  }
+ ]
 }

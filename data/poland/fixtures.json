@@ -1,6 +1,448 @@
 {
- "updated": "2026-12-11T07:01:12.888Z",
+ "updated": "2026-12-11T16:45:03.652Z",
  "league": "poland",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-11T17:00:00.000Z",
+   "home": "Wisla Plock",
+   "away": "Rakow",
+   "homeSlug": "wisla-plock",
+   "awaySlug": "rakow",
+   "homeName": "Wisla Plock",
+   "awayName": "Rakow",
+   "elo": [
+    1491,
+    1624
+   ],
+   "dr": -57,
+   "H": 0.3,
+   "D": 0.282,
+   "A": 0.419,
+   "xg": [
+    1.2,
+    1.5
+   ],
+   "O25": 0.481,
+   "btts": 0.54,
+   "scores": [
+    [
+     "1-1",
+     0.139
+    ],
+    [
+     "0-1",
+     0.099
+    ],
+    [
+     "1-2",
+     0.087
+    ],
+    [
+     "1-0",
+     0.081
+    ],
+    [
+     "0-0",
+     0.079
+    ],
+    [
+     "0-2",
+     0.072
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-11T19:30:00.000Z",
+   "home": "Legia",
+   "away": "Pogon Szczecin",
+   "homeSlug": "legia",
+   "awaySlug": "pogon-szczecin",
+   "homeName": "Legia",
+   "awayName": "Pogon Szczecin",
+   "elo": [
+    1666,
+    1577
+   ],
+   "dr": 141,
+   "H": 0.537,
+   "D": 0.257,
+   "A": 0.206,
+   "xg": [
+    1.8,
+    1
+   ],
+   "O25": 0.504,
+   "btts": 0.525,
+   "scores": [
+    [
+     "1-1",
+     0.127
+    ],
+    [
+     "1-0",
+     0.109
+    ],
+    [
+     "2-0",
+     0.096
+    ],
+    [
+     "2-1",
+     0.095
+    ],
+    [
+     "0-0",
+     0.073
+    ],
+    [
+     "0-1",
+     0.061
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T13:45:00.000Z",
+   "home": "Wieczysta Krakow",
+   "away": "Radomiak Radom",
+   "homeSlug": "wieczysta-krakow",
+   "awaySlug": "radomiak-radom",
+   "homeName": "Wieczysta Krakow",
+   "awayName": "Radomiak Radom",
+   "elo": [
+    1497,
+    1463
+   ],
+   "dr": 102,
+   "H": 0.506,
+   "D": 0.253,
+   "A": 0.24,
+   "xg": [
+    1.8,
+    1.2
+   ],
+   "O25": 0.553,
+   "btts": 0.577,
+   "scores": [
+    [
+     "1-1",
+     0.123
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "1-0",
+     0.09
+    ],
+    [
+     "2-0",
+     0.08
+    ],
+    [
+     "1-2",
+     0.061
+    ],
+    [
+     "0-0",
+     0.061
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T16:30:00.000Z",
+   "home": "Motor Lublin",
+   "away": "Widzew Lodz",
+   "homeSlug": "motor-lublin",
+   "awaySlug": "widzew-lodz",
+   "homeName": "Motor Lublin",
+   "awayName": "Widzew Lodz",
+   "elo": [
+    1587,
+    1567
+   ],
+   "dr": 91,
+   "H": 0.457,
+   "D": 0.271,
+   "A": 0.273,
+   "xg": [
+    1.6,
+    1.2
+   ],
+   "O25": 0.508,
+   "btts": 0.554,
+   "scores": [
+    [
+     "1-1",
+     0.133
+    ],
+    [
+     "1-0",
+     0.097
+    ],
+    [
+     "2-1",
+     0.091
+    ],
+    [
+     "2-0",
+     0.077
+    ],
+    [
+     "0-0",
+     0.071
+    ],
+    [
+     "0-1",
+     0.071
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-12T19:15:00.000Z",
+   "home": "Slask Wroclaw",
+   "away": "Gornik Zabrze",
+   "homeSlug": "slask-wroclaw",
+   "awaySlug": "gornik-zabrze",
+   "homeName": "Slask Wroclaw",
+   "awayName": "Gornik Zabrze",
+   "elo": [
+    1441,
+    1670
+   ],
+   "dr": -156,
+   "H": 0.198,
+   "D": 0.25,
+   "A": 0.552,
+   "xg": [
+    1,
+    1.8
+   ],
+   "O25": 0.52,
+   "btts": 0.532,
+   "scores": [
+    [
+     "1-1",
+     0.124
+    ],
+    [
+     "0-1",
+     0.106
+    ],
+    [
+     "0-2",
+     0.096
+    ],
+    [
+     "1-2",
+     0.096
+    ],
+    [
+     "0-0",
+     0.068
+    ],
+    [
+     "0-3",
+     0.059
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T11:15:00.000Z",
+   "home": "Korona Kielce",
+   "away": "Jagiellonia",
+   "homeSlug": "korona-kielce",
+   "awaySlug": "jagiellonia",
+   "homeName": "Korona Kielce",
+   "awayName": "Jagiellonia",
+   "elo": [
+    1547,
+    1588
+   ],
+   "dr": 45,
+   "H": 0.404,
+   "D": 0.284,
+   "A": 0.313,
+   "xg": [
+    1.4,
+    1.2
+   ],
+   "O25": 0.477,
+   "btts": 0.539,
+   "scores": [
+    [
+     "1-1",
+     0.14
+    ],
+    [
+     "1-0",
+     0.098
+    ],
+    [
+     "2-1",
+     0.085
+    ],
+    [
+     "0-1",
+     0.084
+    ],
+    [
+     "0-0",
+     0.08
+    ],
+    [
+     "1-2",
+     0.073
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T13:45:00.000Z",
+   "home": "Cracovia",
+   "away": "Lech Poznan",
+   "homeSlug": "cracovia",
+   "awaySlug": "lech-poznan",
+   "homeName": "Cracovia",
+   "awayName": "Lech Poznan",
+   "elo": [
+    1546,
+    1686
+   ],
+   "dr": -72,
+   "H": 0.294,
+   "D": 0.273,
+   "A": 0.433,
+   "xg": [
+    1.2,
+    1.6
+   ],
+   "O25": 0.511,
+   "btts": 0.562,
+   "scores": [
+    [
+     "1-1",
+     0.134
+    ],
+    [
+     "0-1",
+     0.093
+    ],
+    [
+     "1-2",
+     0.089
+    ],
+    [
+     "1-0",
+     0.074
+    ],
+    [
+     "0-2",
+     0.072
+    ],
+    [
+     "0-0",
+     0.071
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-13T16:30:00.000Z",
+   "home": "GKS Katowice",
+   "away": "Wisla",
+   "homeSlug": "gks-katowice",
+   "awaySlug": "wisla",
+   "homeName": "GKS Katowice",
+   "awayName": "Wisla",
+   "elo": [
+    1561,
+    1622
+   ],
+   "dr": 19,
+   "H": 0.386,
+   "D": 0.278,
+   "A": 0.336,
+   "xg": [
+    1.4,
+    1.3
+   ],
+   "O25": 0.504,
+   "btts": 0.562,
+   "scores": [
+    [
+     "1-1",
+     0.137
+    ],
+    [
+     "1-0",
+     0.088
+    ],
+    [
+     "2-1",
+     0.084
+    ],
+    [
+     "0-1",
+     0.081
+    ],
+    [
+     "1-2",
+     0.077
+    ],
+    [
+     "0-0",
+     0.073
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-14T18:00:00.000Z",
+   "home": "Piast Gliwice",
+   "away": "Zaglebie",
+   "homeSlug": "piast-gliwice",
+   "awaySlug": "zaglebie",
+   "homeName": "Piast Gliwice",
+   "awayName": "Zaglebie",
+   "elo": [
+    1498,
+    1495
+   ],
+   "dr": 83,
+   "H": 0.453,
+   "D": 0.285,
+   "A": 0.263,
+   "xg": [
+    1.5,
+    1.1
+   ],
+   "O25": 0.454,
+   "btts": 0.511,
+   "scores": [
+    [
+     "1-1",
+     0.14
+    ],
+    [
+     "1-0",
+     0.112
+    ],
+    [
+     "0-0",
+     0.089
+    ],
+    [
+     "2-1",
+     0.088
+    ],
+    [
+     "2-0",
+     0.083
+    ],
+    [
+     "0-1",
+     0.08
+    ]
+   ]
+  }
+ ]
 }

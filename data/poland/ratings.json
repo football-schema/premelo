@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:01:12.888Z",
+ "updated": "2026-12-11T16:45:03.652Z",
  "league": "poland",
  "name": "Ekstraklasa",
  "through": "2026-12-07",
@@ -129,6 +129,14 @@
     1686
    ],
    "rank": 1,
+   "next": {
+    "opp": "Cracovia",
+    "oppSlug": "cracovia",
+    "ha": "a",
+    "kickoff": "2026-12-13T13:45:00.000Z",
+    "win": 0.433,
+    "draw": 0.273
+   },
    "table": {
     "pos": 2,
     "p": 16,
@@ -244,6 +252,14 @@
     1668
    ],
    "rank": 2,
+   "next": {
+    "opp": "Slask Wroclaw",
+    "oppSlug": "slask-wroclaw",
+    "ha": "a",
+    "kickoff": "2026-12-12T19:15:00.000Z",
+    "win": 0.552,
+    "draw": 0.25
+   },
    "table": {
     "pos": 1,
     "p": 17,
@@ -359,6 +375,14 @@
     1663
    ],
    "rank": 3,
+   "next": {
+    "opp": "Pogon Szczecin",
+    "oppSlug": "pogon-szczecin",
+    "ha": "h",
+    "kickoff": "2026-12-11T19:30:00.000Z",
+    "win": 0.537,
+    "draw": 0.257
+   },
    "table": {
     "pos": 3,
     "p": 17,
@@ -474,6 +498,14 @@
     1621
    ],
    "rank": 4,
+   "next": {
+    "opp": "Wisla Plock",
+    "oppSlug": "wisla-plock",
+    "ha": "a",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "win": 0.419,
+    "draw": 0.282
+   },
    "table": {
     "pos": 13,
     "p": 17,
@@ -589,6 +621,14 @@
     1619
    ],
    "rank": 5,
+   "next": {
+    "opp": "GKS Katowice",
+    "oppSlug": "gks-katowice",
+    "ha": "a",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "win": 0.336,
+    "draw": 0.278
+   },
    "table": {
     "pos": 8,
     "p": 17,
@@ -704,6 +744,14 @@
     1585
    ],
    "rank": 6,
+   "next": {
+    "opp": "Korona Kielce",
+    "oppSlug": "korona-kielce",
+    "ha": "a",
+    "kickoff": "2026-12-13T11:15:00.000Z",
+    "win": 0.313,
+    "draw": 0.284
+   },
    "table": {
     "pos": 7,
     "p": 16,
@@ -819,6 +867,14 @@
     1584
    ],
    "rank": 7,
+   "next": {
+    "opp": "Widzew Lodz",
+    "oppSlug": "widzew-lodz",
+    "ha": "h",
+    "kickoff": "2026-12-12T16:30:00.000Z",
+    "win": 0.457,
+    "draw": 0.271
+   },
    "table": {
     "pos": 11,
     "p": 17,
@@ -934,6 +990,14 @@
     1574
    ],
    "rank": 8,
+   "next": {
+    "opp": "Legia",
+    "oppSlug": "legia",
+    "ha": "a",
+    "kickoff": "2026-12-11T19:30:00.000Z",
+    "win": 0.206,
+    "draw": 0.257
+   },
    "table": {
     "pos": 6,
     "p": 16,
@@ -1049,6 +1113,14 @@
     1564
    ],
    "rank": 9,
+   "next": {
+    "opp": "Motor Lublin",
+    "oppSlug": "motor-lublin",
+    "ha": "a",
+    "kickoff": "2026-12-12T16:30:00.000Z",
+    "win": 0.273,
+    "draw": 0.271
+   },
    "table": {
     "pos": 15,
     "p": 17,
@@ -1164,6 +1236,14 @@
     1558
    ],
    "rank": 10,
+   "next": {
+    "opp": "Wisla",
+    "oppSlug": "wisla",
+    "ha": "h",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "win": 0.386,
+    "draw": 0.278
+   },
    "table": {
     "pos": 9,
     "p": 17,
@@ -1279,6 +1359,14 @@
     1545
    ],
    "rank": 11,
+   "next": {
+    "opp": "Jagiellonia",
+    "oppSlug": "jagiellonia",
+    "ha": "h",
+    "kickoff": "2026-12-13T11:15:00.000Z",
+    "win": 0.404,
+    "draw": 0.284
+   },
    "table": {
     "pos": 12,
     "p": 17,
@@ -1394,6 +1482,14 @@
     1543
    ],
    "rank": 12,
+   "next": {
+    "opp": "Lech Poznan",
+    "oppSlug": "lech-poznan",
+    "ha": "h",
+    "kickoff": "2026-12-13T13:45:00.000Z",
+    "win": 0.294,
+    "draw": 0.273
+   },
    "table": {
     "pos": 10,
     "p": 17,
@@ -1509,6 +1605,14 @@
     1495
    ],
    "rank": 13,
+   "next": {
+    "opp": "Zaglebie",
+    "oppSlug": "zaglebie",
+    "ha": "h",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "win": 0.453,
+    "draw": 0.285
+   },
    "table": {
     "pos": 5,
     "p": 17,
@@ -1621,6 +1725,14 @@
     1495
    ],
    "rank": 14,
+   "next": {
+    "opp": "Radomiak Radom",
+    "oppSlug": "radomiak-radom",
+    "ha": "h",
+    "kickoff": "2026-12-12T13:45:00.000Z",
+    "win": 0.506,
+    "draw": 0.253
+   },
    "table": {
     "pos": 18,
     "p": 17,
@@ -1736,6 +1848,14 @@
     1492
    ],
    "rank": 15,
+   "next": {
+    "opp": "Piast Gliwice",
+    "oppSlug": "piast-gliwice",
+    "ha": "a",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "win": 0.263,
+    "draw": 0.285
+   },
    "table": {
     "pos": 4,
     "p": 17,
@@ -1851,6 +1971,14 @@
     1488
    ],
    "rank": 16,
+   "next": {
+    "opp": "Rakow",
+    "oppSlug": "rakow",
+    "ha": "h",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "win": 0.3,
+    "draw": 0.282
+   },
    "table": {
     "pos": 14,
     "p": 16,
@@ -1966,6 +2094,14 @@
     1460
    ],
    "rank": 17,
+   "next": {
+    "opp": "Wieczysta Krakow",
+    "oppSlug": "wieczysta-krakow",
+    "ha": "a",
+    "kickoff": "2026-12-12T13:45:00.000Z",
+    "win": 0.24,
+    "draw": 0.253
+   },
    "table": {
     "pos": 16,
     "p": 17,
@@ -2081,6 +2217,14 @@
     1439
    ],
    "rank": 18,
+   "next": {
+    "opp": "Gornik Zabrze",
+    "oppSlug": "gornik-zabrze",
+    "ha": "h",
+    "kickoff": "2026-12-12T19:15:00.000Z",
+    "win": 0.198,
+    "draw": 0.25
+   },
    "table": {
     "pos": 17,
     "p": 17,
