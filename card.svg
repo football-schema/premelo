@@ -11,33 +11,33 @@
   <g font-size="16" fill="#617067" font-weight="bold" letter-spacing="1.5"><text x="122" y="240">CLUB</text><text x="640" y="240" text-anchor="end">ELO</text><text x="760" y="240" text-anchor="end">30 DAYS</text><text x="820" y="240">LAST 20 MATCHES</text></g>
   <g font-size="27">
   <text x="80" y="296" fill="#617067">1</text><text x="122" y="296" fill="#17251e" font-weight="600">Barcelona <tspan fill="#617067" font-size="20" font-weight="normal">La Liga</tspan></text>
-  <text x="640" y="296" fill="#17251e" font-weight="bold" text-anchor="end">2162</text>
-  <text x="760" y="296" fill="#b54439" text-anchor="end">−2</text>
+  <text x="640" y="296" fill="#17251e" font-weight="bold" text-anchor="end">2164</text>
+  <text x="760" y="296" fill="#617067" text-anchor="end">0</text>
   <polyline points="820.0,292.0 835.3,285.6 850.5,283.6 865.8,277.4 881.1,274.4 896.3,274.0 911.6,276.9 926.8,274.2 942.1,270.0 957.4,274.2 972.6,272.7 987.9,272.5 1003.2,271.7 1018.4,272.5 1033.7,273.5 1048.9,272.2 1064.2,273.2 1079.5,273.5 1094.7,275.9 1110.0,274.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="274.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="314" y2="314" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="345" fill="#617067">2</text><text x="122" y="345" fill="#17251e" font-weight="600">Real Madrid <tspan fill="#617067" font-size="20" font-weight="normal">La Liga</tspan></text>
-  <text x="640" y="345" fill="#17251e" font-weight="bold" text-anchor="end">2158</text>
-  <text x="760" y="345" fill="#167450" text-anchor="end">+38</text>
+  <text x="640" y="345" fill="#17251e" font-weight="bold" text-anchor="end">2160</text>
+  <text x="760" y="345" fill="#167450" text-anchor="end">+40</text>
   <polyline points="820.0,341.0 835.3,337.6 850.5,336.0 865.8,333.9 881.1,330.9 896.3,331.8 911.6,333.0 926.8,329.1 942.1,329.9 957.4,329.1 972.6,330.1 987.9,327.8 1003.2,328.2 1018.4,327.0 1033.7,326.5 1048.9,325.5 1064.2,327.2 1079.5,325.5 1094.7,323.8 1110.0,319.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="319.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="363" y2="363" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="394" fill="#617067">3</text><text x="122" y="394" fill="#17251e" font-weight="600">Arsenal <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
-  <text x="640" y="394" fill="#17251e" font-weight="bold" text-anchor="end">2124</text>
-  <text x="760" y="394" fill="#b54439" text-anchor="end">−30</text>
+  <text x="640" y="394" fill="#17251e" font-weight="bold" text-anchor="end">2116</text>
+  <text x="760" y="394" fill="#b54439" text-anchor="end">−38</text>
   <polyline points="820.0,390.0 835.3,377.7 850.5,375.5 865.8,372.6 881.1,372.3 896.3,369.6 911.6,370.7 926.8,369.6 942.1,369.3 957.4,368.0 972.6,370.4 987.9,370.4 1003.2,370.4 1018.4,375.0 1033.7,372.3 1048.9,374.2 1064.2,375.2 1079.5,375.8 1094.7,376.0 1110.0,382.2" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="382.2" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="412" y2="412" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="443" fill="#617067">4</text><text x="122" y="443" fill="#17251e" font-weight="600">Manchester City <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
-  <text x="640" y="443" fill="#17251e" font-weight="bold" text-anchor="end">2121</text>
-  <text x="760" y="443" fill="#b54439" text-anchor="end">−14</text>
+  <text x="640" y="443" fill="#17251e" font-weight="bold" text-anchor="end">2114</text>
+  <text x="760" y="443" fill="#b54439" text-anchor="end">−21</text>
   <polyline points="820.0,421.0 835.3,422.2 850.5,427.4 865.8,424.0 881.1,423.4 896.3,423.7 911.6,417.0 926.8,424.0 942.1,427.4 957.4,426.2 972.6,427.4 987.9,431.7 1003.2,430.8 1018.4,433.8 1033.7,435.6 1048.9,439.0 1064.2,435.0 1079.5,434.1 1094.7,433.5 1110.0,435.3" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="435.3" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="461" y2="461" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="492" fill="#617067">5</text><text x="122" y="492" fill="#17251e" font-weight="600">Paris Saint-Germain <tspan fill="#617067" font-size="20" font-weight="normal">Ligue 1</tspan></text>
-  <text x="640" y="492" fill="#17251e" font-weight="bold" text-anchor="end">2097</text>
-  <text x="760" y="492" fill="#b54439" text-anchor="end">−11</text>
+  <text x="640" y="492" fill="#17251e" font-weight="bold" text-anchor="end">2099</text>
+  <text x="760" y="492" fill="#b54439" text-anchor="end">−9</text>
   <polyline points="820.0,488.0 835.3,482.1 850.5,480.5 865.8,474.3 881.1,474.6 896.3,471.1 911.6,468.4 926.8,475.4 942.1,467.2 957.4,472.3 972.6,466.0 987.9,467.6 1003.2,474.6 1018.4,467.6 1033.7,471.1 1048.9,472.7 1064.2,474.3 1079.5,478.6 1094.7,477.8 1110.0,478.2" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="478.2" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="510" y2="510" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="541" fill="#617067">6</text><text x="122" y="541" fill="#17251e" font-weight="600">Liverpool <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
-  <text x="640" y="541" fill="#17251e" font-weight="bold" text-anchor="end">2073</text>
-  <text x="760" y="541" fill="#167450" text-anchor="end">+11</text>
+  <text x="640" y="541" fill="#17251e" font-weight="bold" text-anchor="end">2066</text>
+  <text x="760" y="541" fill="#167450" text-anchor="end">+4</text>
   <polyline points="820.0,533.1 835.3,537.0 850.5,535.1 865.8,532.0 881.1,534.7 896.3,526.2 911.6,534.7 926.8,531.6 942.1,529.3 957.4,528.1 972.6,527.7 987.9,527.7 1003.2,533.5 1018.4,530.1 1033.7,528.9 1048.9,523.5 1064.2,516.2 1079.5,515.0 1094.7,517.3 1110.0,525.8" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="525.8" r="5" fill="#167451"/>
   
   </g>

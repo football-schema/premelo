@@ -13,7 +13,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/ARS.jsonld#this",
    "model": "#model",
-   "value": 2124,
+   "value": 2116,
    "asOf": "2026-12-09",
    "rank": 1
   },
@@ -21,7 +21,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/MCI.jsonld#this",
    "model": "#model",
-   "value": 2121,
+   "value": 2114,
    "asOf": "2026-12-09",
    "rank": 2
   },
@@ -29,7 +29,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/LIV.jsonld#this",
    "model": "#model",
-   "value": 2073,
+   "value": 2066,
    "asOf": "2026-12-09",
    "rank": 3
   },
@@ -37,7 +37,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/BHA.jsonld#this",
    "model": "#model",
-   "value": 2017,
+   "value": 2005,
    "asOf": "2026-12-09",
    "rank": 4
   },
@@ -45,7 +45,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/TOT.jsonld#this",
    "model": "#model",
-   "value": 1984,
+   "value": 1977,
    "asOf": "2026-12-09",
    "rank": 5
   },
@@ -53,7 +53,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/CHE.jsonld#this",
    "model": "#model",
-   "value": 1976,
+   "value": 1969,
    "asOf": "2026-12-09",
    "rank": 6
   },
@@ -61,23 +61,23 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/LEE.jsonld#this",
    "model": "#model",
-   "value": 1972,
+   "value": 1965,
    "asOf": "2026-12-09",
    "rank": 7
   },
   {
    "@type": "Rating",
-   "club": "https://melvin.me/public/matchday/data/clubs/BOU.jsonld#this",
+   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
    "model": "#model",
-   "value": 1969,
+   "value": 1952,
    "asOf": "2026-12-09",
    "rank": 8
   },
   {
    "@type": "Rating",
-   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
+   "club": "https://melvin.me/public/matchday/data/clubs/BOU.jsonld#this",
    "model": "#model",
-   "value": 1959,
+   "value": 1948,
    "asOf": "2026-12-09",
    "rank": 9
   },
@@ -85,7 +85,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/AVL.jsonld#this",
    "model": "#model",
-   "value": 1942,
+   "value": 1935,
    "asOf": "2026-12-09",
    "rank": 10
   },
@@ -93,7 +93,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/NFO.jsonld#this",
    "model": "#model",
-   "value": 1930,
+   "value": 1923,
    "asOf": "2026-12-09",
    "rank": 11
   },
@@ -101,7 +101,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/MUN.jsonld#this",
    "model": "#model",
-   "value": 1925,
+   "value": 1917,
    "asOf": "2026-12-09",
    "rank": 12
   },
@@ -109,7 +109,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/FUL.jsonld#this",
    "model": "#model",
-   "value": 1890,
+   "value": 1882,
    "asOf": "2026-12-09",
    "rank": 13
   },
@@ -117,7 +117,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/NEW.jsonld#this",
    "model": "#model",
-   "value": 1879,
+   "value": 1872,
    "asOf": "2026-12-09",
    "rank": 14
   },
@@ -125,7 +125,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/EVE.jsonld#this",
    "model": "#model",
-   "value": 1878,
+   "value": 1871,
    "asOf": "2026-12-09",
    "rank": 15
   },
@@ -133,7 +133,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/SUN.jsonld#this",
    "model": "#model",
-   "value": 1829,
+   "value": 1813,
    "asOf": "2026-12-09",
    "rank": 16
   },
@@ -141,7 +141,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/CRY.jsonld#this",
    "model": "#model",
-   "value": 1807,
+   "value": 1797,
    "asOf": "2026-12-09",
    "rank": 17
   },
@@ -149,7 +149,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/COV.jsonld#this",
    "model": "#model",
-   "value": 1780,
+   "value": 1773,
    "asOf": "2026-12-09",
    "rank": 18
   },
@@ -157,7 +157,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/IPS.jsonld#this",
    "model": "#model",
-   "value": 1773,
+   "value": 1766,
    "asOf": "2026-12-09",
    "rank": 19
   },
@@ -165,7 +165,7 @@
    "@type": "Rating",
    "club": "https://melvin.me/public/matchday/data/clubs/HUL.jsonld#this",
    "model": "#model",
-   "value": 1754,
+   "value": 1746,
    "asOf": "2026-12-09",
    "rank": 20
   },
@@ -173,7 +173,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#FUL-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.345,
    "draw": 0.284,
    "awayWin": 0.371,
@@ -230,7 +230,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#IPS-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.292,
    "draw": 0.271,
    "awayWin": 0.437,
@@ -287,7 +287,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#LIV-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.558,
    "draw": 0.249,
    "awayWin": 0.193,
@@ -344,7 +344,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#MCI-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.606,
    "draw": 0.23,
    "awayWin": 0.164,
@@ -401,18 +401,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#ARS-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.618,
-   "draw": 0.233,
-   "awayWin": 0.149,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.628,
+   "draw": 0.229,
+   "awayWin": 0.144,
    "expectedHomeGoals": 2,
    "expectedAwayGoals": 0.8,
-   "bothTeamsScore": 0.494,
+   "bothTeamsScore": 0.491,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.518
+     "over": 0.522
     }
    ],
    "scores": [
@@ -424,33 +424,33 @@
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 1,
-     "chance": 0.115
+     "home": 2,
+     "away": 0,
+     "chance": 0.114
     },
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 0,
+     "home": 1,
+     "away": 1,
      "chance": 0.112
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.095
+     "chance": 0.094
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.073
+     "chance": 0.076
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.07
+     "chance": 0.069
     }
    ]
   },
@@ -458,10 +458,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#BHA-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.572,
-   "draw": 0.251,
-   "awayWin": 0.176,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.569,
+   "draw": 0.253,
+   "awayWin": 0.178,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 0.9,
    "bothTeamsScore": 0.498,
@@ -469,7 +469,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.493
+     "over": 0.491
     }
    ],
    "scores": [
@@ -477,7 +477,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.123
+     "chance": 0.124
     },
     {
      "@type": "ScoreChance",
@@ -507,7 +507,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.064
+     "chance": 0.063
     }
    ]
   },
@@ -515,13 +515,13 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#SUN-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.307,
-   "draw": 0.298,
-   "awayWin": 0.395,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.302,
+   "draw": 0.297,
+   "awayWin": 0.401,
    "expectedHomeGoals": 1.1,
-   "expectedAwayGoals": 1.3,
-   "bothTeamsScore": 0.506,
+   "expectedAwayGoals": 1.4,
+   "bothTeamsScore": 0.505,
    "goalLines": [
     {
      "@type": "GoalLine",
@@ -540,31 +540,31 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.108
+     "chance": 0.109
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.098
+     "chance": 0.097
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.093
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.081
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.071
+     "chance": 0.072
     }
    ]
   },
@@ -572,7 +572,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#COV-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.238,
    "draw": 0.258,
    "awayWin": 0.505,
@@ -629,10 +629,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#CRY-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.273,
-   "draw": 0.272,
-   "awayWin": 0.456,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.271,
+   "draw": 0.271,
+   "awayWin": 0.458,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.6,
    "bothTeamsScore": 0.559,
@@ -666,7 +666,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.076
+     "chance": 0.077
     },
     {
      "@type": "ScoreChance",
@@ -686,7 +686,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw15.jsonld#HUL-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.179,
    "draw": 0.242,
    "awayWin": 0.579,
@@ -743,7 +743,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#BRE-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.54,
    "draw": 0.25,
    "awayWin": 0.21,
@@ -800,18 +800,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#BOU-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.677,
-   "draw": 0.2,
-   "awayWin": 0.123,
-   "expectedHomeGoals": 2.3,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.667,
+   "draw": 0.204,
+   "awayWin": 0.128,
+   "expectedHomeGoals": 2.2,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.52,
+   "bothTeamsScore": 0.523,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.592
+     "over": 0.587
     }
    ],
    "scores": [
@@ -819,13 +819,13 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.11
+     "chance": 0.109
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.099
+     "chance": 0.101
     },
     {
      "@type": "ScoreChance",
@@ -837,19 +837,19 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.094
+     "chance": 0.095
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.084
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 1,
-     "chance": 0.072
+     "chance": 0.071
     }
    ]
   },
@@ -857,7 +857,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#LEE-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.502,
    "draw": 0.27,
    "awayWin": 0.228,
@@ -914,7 +914,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#MCI-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.837,
    "draw": 0.117,
    "awayWin": 0.046,
@@ -971,7 +971,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#LIV-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.543,
    "draw": 0.25,
    "awayWin": 0.206,
@@ -1028,18 +1028,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#BHA-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.714,
-   "draw": 0.183,
-   "awayWin": 0.102,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.711,
+   "draw": 0.185,
+   "awayWin": 0.104,
    "expectedHomeGoals": 2.4,
    "expectedAwayGoals": 0.8,
-   "bothTeamsScore": 0.499,
+   "bothTeamsScore": 0.5,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.604
+     "over": 0.602
     }
    ],
    "scores": [
@@ -1059,7 +1059,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.093
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
@@ -1085,7 +1085,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#NFO-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.458,
    "draw": 0.287,
    "awayWin": 0.255,
@@ -1142,10 +1142,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#SUN-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.442,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.438,
    "draw": 0.287,
-   "awayWin": 0.271,
+   "awayWin": 0.275,
    "expectedHomeGoals": 1.5,
    "expectedAwayGoals": 1.1,
    "bothTeamsScore": 0.517,
@@ -1153,7 +1153,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.457
+     "over": 0.456
     }
    ],
    "scores": [
@@ -1173,7 +1173,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.088
+     "chance": 0.089
     },
     {
      "@type": "ScoreChance",
@@ -1185,13 +1185,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.081
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.08
+     "chance": 0.079
     }
    ]
   },
@@ -1199,7 +1199,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#ARS-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.67,
    "draw": 0.208,
    "awayWin": 0.122,
@@ -1256,7 +1256,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw16.jsonld#CHE-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.451,
    "draw": 0.269,
    "awayWin": 0.28,
@@ -1313,7 +1313,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#AVL-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.393,
    "draw": 0.281,
    "awayWin": 0.325,
@@ -1370,18 +1370,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#EVE-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.479,
-   "draw": 0.287,
-   "awayWin": 0.234,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.485,
+   "draw": 0.286,
+   "awayWin": 0.229,
    "expectedHomeGoals": 1.5,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.487,
+   "bothTeamsScore": 0.486,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.436
+     "over": 0.437
     }
    ],
    "scores": [
@@ -1389,7 +1389,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.137
+     "chance": 0.136
     },
     {
      "@type": "ScoreChance",
@@ -1407,7 +1407,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.089
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
@@ -1419,7 +1419,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.079
+     "chance": 0.078
     }
    ]
   },
@@ -1427,10 +1427,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#FUL-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.295,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.298,
    "draw": 0.284,
-   "awayWin": 0.421,
+   "awayWin": 0.418,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.5,
    "bothTeamsScore": 0.536,
@@ -1438,7 +1438,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.476
+     "over": 0.475
     }
    ],
    "scores": [
@@ -1446,19 +1446,19 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.14
+     "chance": 0.141
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.101
+     "chance": 0.1
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.087
+     "chance": 0.086
     },
     {
      "@type": "ScoreChance",
@@ -1484,7 +1484,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#IPS-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.215,
    "draw": 0.252,
    "awayWin": 0.533,
@@ -1541,18 +1541,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#TOT-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.43,
-   "draw": 0.277,
-   "awayWin": 0.294,
-   "expectedHomeGoals": 1.5,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.44,
+   "draw": 0.275,
+   "awayWin": 0.285,
+   "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.557,
+   "bothTeamsScore": 0.556,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.503
+     "over": 0.504
     }
    ],
    "scores": [
@@ -1560,37 +1560,37 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.137
+     "chance": 0.136
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.094
+     "chance": 0.095
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.088
+     "chance": 0.089
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 2,
+     "away": 0,
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.075
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
      "chance": 0.073
-    },
-    {
-     "@type": "ScoreChance",
-     "home": 2,
-     "away": 0,
-     "chance": 0.072
     }
    ]
   },
@@ -1598,7 +1598,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#HUL-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.113,
    "draw": 0.197,
    "awayWin": 0.69,
@@ -1655,7 +1655,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#NEW-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.2,
    "draw": 0.249,
    "awayWin": 0.55,
@@ -1712,7 +1712,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#COV-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.208,
    "draw": 0.246,
    "awayWin": 0.545,
@@ -1769,7 +1769,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#MUN-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.435,
    "draw": 0.279,
    "awayWin": 0.286,
@@ -1826,18 +1826,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw17.jsonld#CRY-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.113,
-   "draw": 0.205,
-   "awayWin": 0.682,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.112,
+   "draw": 0.204,
+   "awayWin": 0.684,
    "expectedHomeGoals": 0.8,
    "expectedAwayGoals": 2.2,
-   "bothTeamsScore": 0.475,
+   "bothTeamsScore": 0.474,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.548
+     "over": 0.55
     }
    ],
    "scores": [
@@ -1845,7 +1845,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.122
+     "chance": 0.123
     },
     {
      "@type": "ScoreChance",
@@ -1857,7 +1857,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.101
+     "chance": 0.1
     },
     {
      "@type": "ScoreChance",
@@ -1883,7 +1883,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#HUL-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.192,
    "draw": 0.254,
    "awayWin": 0.554,
@@ -1940,10 +1940,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#TOT-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.378,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.381,
    "draw": 0.282,
-   "awayWin": 0.339,
+   "awayWin": 0.337,
    "expectedHomeGoals": 1.4,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.556,
@@ -1965,13 +1965,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.089
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.084
+     "chance": 0.083
     },
     {
      "@type": "ScoreChance",
@@ -1989,7 +1989,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.076
+     "chance": 0.075
     }
    ]
   },
@@ -1997,7 +1997,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#EVE-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.185,
    "draw": 0.255,
    "awayWin": 0.559,
@@ -2054,7 +2054,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#COV-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.215,
    "draw": 0.251,
    "awayWin": 0.535,
@@ -2111,18 +2111,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#CRY-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.233,
-   "draw": 0.265,
-   "awayWin": 0.501,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.239,
+   "draw": 0.267,
+   "awayWin": 0.493,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.7,
-   "bothTeamsScore": 0.541,
+   "bothTeamsScore": 0.542,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.506
+     "over": 0.504
     }
    ],
    "scores": [
@@ -2130,37 +2130,37 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.131
+     "chance": 0.132
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.103
+     "chance": 0.102
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.094
+     "chance": 0.093
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.087
+     "chance": 0.086
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.072
+     "chance": 0.073
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.065
+     "chance": 0.067
     }
    ]
   },
@@ -2168,7 +2168,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#FUL-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.187,
    "draw": 0.259,
    "awayWin": 0.554,
@@ -2225,18 +2225,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#MUN-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.545,
-   "draw": 0.258,
-   "awayWin": 0.197,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.551,
+   "draw": 0.256,
+   "awayWin": 0.193,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.516,
+   "bothTeamsScore": 0.514,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.497
+     "over": 0.499
     }
    ],
    "scores": [
@@ -2244,7 +2244,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.127
+     "chance": 0.126
     },
     {
      "@type": "ScoreChance",
@@ -2256,7 +2256,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.098
+     "chance": 0.099
     },
     {
      "@type": "ScoreChance",
@@ -2274,7 +2274,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.061
+     "chance": 0.06
     }
    ]
   },
@@ -2282,7 +2282,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#NEW-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.405,
    "draw": 0.283,
    "awayWin": 0.312,
@@ -2339,7 +2339,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#AVL-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.273,
    "draw": 0.269,
    "awayWin": 0.457,
@@ -2396,7 +2396,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw18.jsonld#IPS-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.209,
    "draw": 0.248,
    "awayWin": 0.543,
@@ -2453,7 +2453,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#LEE-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.507,
    "draw": 0.273,
    "awayWin": 0.22,
@@ -2510,18 +2510,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#BHA-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.527,
-   "draw": 0.256,
-   "awayWin": 0.218,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.523,
+   "draw": 0.257,
+   "awayWin": 0.22,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.547,
+   "bothTeamsScore": 0.548,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.525
+     "over": 0.524
     }
    ],
    "scores": [
@@ -2535,7 +2535,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.101
+     "chance": 0.1
     },
     {
      "@type": "ScoreChance",
@@ -2547,7 +2547,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.09
+     "chance": 0.089
     },
     {
      "@type": "ScoreChance",
@@ -2567,7 +2567,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#ARS-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.829,
    "draw": 0.122,
    "awayWin": 0.049,
@@ -2624,18 +2624,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#BRE-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.64,
-   "draw": 0.218,
-   "awayWin": 0.142,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.642,
+   "draw": 0.217,
+   "awayWin": 0.141,
    "expectedHomeGoals": 2.1,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.52,
+   "bothTeamsScore": 0.519,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.561
+     "over": 0.562
     }
    ],
    "scores": [
@@ -2649,7 +2649,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.108
+     "chance": 0.107
     },
     {
      "@type": "ScoreChance",
@@ -2681,7 +2681,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#LIV-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.787,
    "draw": 0.144,
    "awayWin": 0.069,
@@ -2738,7 +2738,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#NFO-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.453,
    "draw": 0.283,
    "awayWin": 0.264,
@@ -2795,18 +2795,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#SUN-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.508,
-   "draw": 0.274,
-   "awayWin": 0.218,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.501,
+   "draw": 0.276,
+   "awayWin": 0.223,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.503,
+   "bothTeamsScore": 0.504,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.464
+     "over": 0.463
     }
    ],
    "scores": [
@@ -2826,7 +2826,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.094
+     "chance": 0.093
     },
     {
      "@type": "ScoreChance",
@@ -2838,13 +2838,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.086
+     "chance": 0.087
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.07
+     "chance": 0.071
     }
    ]
   },
@@ -2852,18 +2852,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#BOU-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.47,
-   "draw": 0.269,
-   "awayWin": 0.261,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.46,
+   "draw": 0.271,
+   "awayWin": 0.269,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.557,
+   "bothTeamsScore": 0.558,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.514
+     "over": 0.512
     }
    ],
    "scores": [
@@ -2871,7 +2871,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.133
+     "chance": 0.134
     },
     {
      "@type": "ScoreChance",
@@ -2883,25 +2883,25 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.092
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.079
+     "chance": 0.077
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.07
+     "chance": 0.071
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.068
+     "chance": 0.07
     }
    ]
   },
@@ -2909,7 +2909,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#CHE-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.518,
    "draw": 0.255,
    "awayWin": 0.227,
@@ -2966,7 +2966,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw19.jsonld#MCI-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.593,
    "draw": 0.236,
    "awayWin": 0.171,
@@ -3023,7 +3023,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#ARS-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.624,
    "draw": 0.229,
    "awayWin": 0.147,
@@ -3080,18 +3080,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#BHA-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.473,
-   "draw": 0.272,
-   "awayWin": 0.255,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.48,
+   "draw": 0.27,
+   "awayWin": 0.249,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.542,
+   "bothTeamsScore": 0.541,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.497
+     "over": 0.499
     }
    ],
    "scores": [
@@ -3099,7 +3099,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.135
+     "chance": 0.134
     },
     {
      "@type": "ScoreChance",
@@ -3117,19 +3117,19 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.082
+     "chance": 0.083
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.075
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.07
+     "chance": 0.069
     }
    ]
   },
@@ -3137,7 +3137,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#EVE-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.359,
    "draw": 0.289,
    "awayWin": 0.352,
@@ -3194,7 +3194,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#NFO-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.623,
    "draw": 0.231,
    "awayWin": 0.147,
@@ -3251,18 +3251,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#SUN-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.172,
-   "draw": 0.247,
-   "awayWin": 0.582,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.168,
+   "draw": 0.244,
+   "awayWin": 0.588,
    "expectedHomeGoals": 0.9,
    "expectedAwayGoals": 1.9,
-   "bothTeamsScore": 0.504,
+   "bothTeamsScore": 0.502,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.504
+     "over": 0.506
     }
    ],
    "scores": [
@@ -3270,7 +3270,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.121
+     "chance": 0.12
     },
     {
      "@type": "ScoreChance",
@@ -3282,7 +3282,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.106
+     "chance": 0.107
     },
     {
      "@type": "ScoreChance",
@@ -3300,7 +3300,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 3,
-     "chance": 0.066
+     "chance": 0.067
     }
    ]
   },
@@ -3308,13 +3308,13 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#CRY-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.23,
-   "draw": 0.26,
-   "awayWin": 0.511,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.228,
+   "draw": 0.259,
+   "awayWin": 0.513,
    "expectedHomeGoals": 1.1,
-   "expectedAwayGoals": 1.7,
-   "bothTeamsScore": 0.553,
+   "expectedAwayGoals": 1.8,
+   "bothTeamsScore": 0.552,
    "goalLines": [
     {
      "@type": "GoalLine",
@@ -3345,7 +3345,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.086
+     "chance": 0.087
     },
     {
      "@type": "ScoreChance",
@@ -3357,7 +3357,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.062
+     "chance": 0.061
     }
    ]
   },
@@ -3365,7 +3365,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#FUL-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.328,
    "draw": 0.284,
    "awayWin": 0.389,
@@ -3422,7 +3422,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#IPS-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.424,
    "draw": 0.271,
    "awayWin": 0.305,
@@ -3479,7 +3479,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#LEE-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.245,
    "draw": 0.271,
    "awayWin": 0.484,
@@ -3536,7 +3536,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw20.jsonld#MUN-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.484,
    "draw": 0.263,
    "awayWin": 0.253,
@@ -3593,7 +3593,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#COV-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.299,
    "draw": 0.283,
    "awayWin": 0.418,
@@ -3650,18 +3650,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#CHE-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.577,
-   "draw": 0.247,
-   "awayWin": 0.176,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.583,
+   "draw": 0.245,
+   "awayWin": 0.172,
    "expectedHomeGoals": 1.9,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.51,
+   "bothTeamsScore": 0.509,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.508
+     "over": 0.511
     }
    ],
    "scores": [
@@ -3669,7 +3669,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.122
+     "chance": 0.121
     },
     {
      "@type": "ScoreChance",
@@ -3681,7 +3681,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.104
+     "chance": 0.105
     },
     {
      "@type": "ScoreChance",
@@ -3693,13 +3693,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.072
+     "chance": 0.071
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.064
+     "chance": 0.066
     }
    ]
   },
@@ -3707,7 +3707,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#HUL-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.087,
    "draw": 0.18,
    "awayWin": 0.733,
@@ -3764,18 +3764,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#LIV-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.749,
-   "draw": 0.166,
-   "awayWin": 0.085,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.751,
+   "draw": 0.165,
+   "awayWin": 0.084,
    "expectedHomeGoals": 2.5,
    "expectedAwayGoals": 0.7,
-   "bothTeamsScore": 0.484,
+   "bothTeamsScore": 0.483,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.623
+     "over": 0.624
     }
    ],
    "scores": [
@@ -3821,7 +3821,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#MCI-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.653,
    "draw": 0.216,
    "awayWin": 0.13,
@@ -3878,7 +3878,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#NEW-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.448,
    "draw": 0.276,
    "awayWin": 0.276,
@@ -3935,7 +3935,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#AVL-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.442,
    "draw": 0.27,
    "awayWin": 0.288,
@@ -3992,18 +3992,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#BOU-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.678,
-   "draw": 0.2,
-   "awayWin": 0.122,
-   "expectedHomeGoals": 2.3,
-   "expectedAwayGoals": 0.8,
-   "bothTeamsScore": 0.515,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.669,
+   "draw": 0.204,
+   "awayWin": 0.127,
+   "expectedHomeGoals": 2.2,
+   "expectedAwayGoals": 0.9,
+   "bothTeamsScore": 0.518,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.588
+     "over": 0.582
     }
    ],
    "scores": [
@@ -4011,31 +4011,31 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.112
+     "chance": 0.11
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.099
+     "chance": 0.101
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.098
+     "chance": 0.099
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.094
+     "chance": 0.095
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.084
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
@@ -4049,7 +4049,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#TOT-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.432,
    "draw": 0.279,
    "awayWin": 0.29,
@@ -4106,10 +4106,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw21.jsonld#BRE-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.386,
-   "draw": 0.282,
-   "awayWin": 0.332,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.389,
+   "draw": 0.281,
+   "awayWin": 0.329,
    "expectedHomeGoals": 1.4,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.556,
@@ -4137,7 +4137,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.083
+     "chance": 0.084
     },
     {
      "@type": "ScoreChance",
@@ -4163,7 +4163,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#FUL-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.373,
    "draw": 0.283,
    "awayWin": 0.344,
@@ -4220,7 +4220,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#IPS-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.453,
    "draw": 0.274,
    "awayWin": 0.273,
@@ -4277,7 +4277,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#ARS-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.714,
    "draw": 0.187,
    "awayWin": 0.099,
@@ -4334,18 +4334,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#BHA-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.299,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.296,
    "draw": 0.281,
-   "awayWin": 0.42,
+   "awayWin": 0.424,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.5,
-   "bothTeamsScore": 0.547,
+   "bothTeamsScore": 0.546,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.488
+     "over": 0.489
     }
    ],
    "scores": [
@@ -4371,7 +4371,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.079
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
@@ -4391,18 +4391,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#CRY-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.221,
-   "draw": 0.259,
-   "awayWin": 0.52,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.22,
+   "draw": 0.258,
+   "awayWin": 0.522,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.8,
-   "bothTeamsScore": 0.545,
+   "bothTeamsScore": 0.544,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.518
+     "over": 0.519
     }
    ],
    "scores": [
@@ -4428,7 +4428,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.089
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
@@ -4448,7 +4448,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#EVE-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.332,
    "draw": 0.289,
    "awayWin": 0.378,
@@ -4505,18 +4505,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#NFO-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.361,
-   "draw": 0.289,
-   "awayWin": 0.35,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.371,
+   "draw": 0.288,
+   "awayWin": 0.341,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.3,
-   "bothTeamsScore": 0.537,
+   "bothTeamsScore": 0.536,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.469
+     "over": 0.47
     }
    ],
    "scores": [
@@ -4524,19 +4524,19 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.143
+     "chance": 0.142
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.093
+     "chance": 0.094
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.091
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
@@ -4548,13 +4548,13 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.079
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.078
+     "chance": 0.077
     }
    ]
   },
@@ -4562,18 +4562,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#SUN-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.482,
-   "draw": 0.274,
-   "awayWin": 0.245,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.476,
+   "draw": 0.275,
+   "awayWin": 0.249,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.53,
+   "bothTeamsScore": 0.531,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.485
+     "over": 0.484
     }
    ],
    "scores": [
@@ -4581,7 +4581,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.135
+     "chance": 0.136
     },
     {
      "@type": "ScoreChance",
@@ -4593,25 +4593,25 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.092
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.086
+     "chance": 0.084
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.078
+     "chance": 0.079
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.071
+     "chance": 0.072
     }
    ]
   },
@@ -4619,7 +4619,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#MUN-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.266,
    "draw": 0.267,
    "awayWin": 0.466,
@@ -4676,7 +4676,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw22.jsonld#LEE-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.406,
    "draw": 0.279,
    "awayWin": 0.315,
@@ -4733,7 +4733,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#LIV-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.653,
    "draw": 0.217,
    "awayWin": 0.13,
@@ -4790,7 +4790,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#AVL-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.638,
    "draw": 0.216,
    "awayWin": 0.147,
@@ -4847,10 +4847,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#NEW-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.307,
-   "draw": 0.278,
-   "awayWin": 0.415,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.31,
+   "draw": 0.279,
+   "awayWin": 0.412,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.5,
    "bothTeamsScore": 0.558,
@@ -4878,19 +4878,19 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.087
+     "chance": 0.086
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.077
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.073
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
@@ -4904,7 +4904,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#CHE-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.467,
    "draw": 0.273,
    "awayWin": 0.259,
@@ -4961,18 +4961,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#BOU-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.53,
-   "draw": 0.26,
-   "awayWin": 0.21,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.519,
+   "draw": 0.263,
+   "awayWin": 0.217,
    "expectedHomeGoals": 1.7,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.527,
+   "bothTeamsScore": 0.528,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.502
+     "over": 0.499
     }
    ],
    "scores": [
@@ -4980,7 +4980,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.129
+     "chance": 0.13
     },
     {
      "@type": "ScoreChance",
@@ -4998,7 +4998,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.094
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
@@ -5010,7 +5010,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.063
+     "chance": 0.064
     }
    ]
   },
@@ -5018,7 +5018,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#COV-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.215,
    "draw": 0.255,
    "awayWin": 0.529,
@@ -5075,10 +5075,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#HUL-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.351,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.353,
    "draw": 0.286,
-   "awayWin": 0.363,
+   "awayWin": 0.361,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.544,
@@ -5100,7 +5100,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.091
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
@@ -5110,14 +5110,14 @@
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 2,
+     "home": 0,
+     "away": 0,
      "chance": 0.08
     },
     {
      "@type": "ScoreChance",
-     "home": 0,
-     "away": 0,
+     "home": 1,
+     "away": 2,
      "chance": 0.08
     },
     {
@@ -5132,18 +5132,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#TOT-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.59,
-   "draw": 0.244,
-   "awayWin": 0.166,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.596,
+   "draw": 0.241,
+   "awayWin": 0.162,
    "expectedHomeGoals": 1.9,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.501,
+   "bothTeamsScore": 0.499,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.506
+     "over": 0.509
     }
    ],
    "scores": [
@@ -5151,7 +5151,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.12
+     "chance": 0.119
     },
     {
      "@type": "ScoreChance",
@@ -5163,7 +5163,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.108
+     "chance": 0.109
     },
     {
      "@type": "ScoreChance",
@@ -5175,13 +5175,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.073
+     "chance": 0.072
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.067
+     "chance": 0.069
     }
    ]
   },
@@ -5189,7 +5189,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#MCI-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.405,
    "draw": 0.289,
    "awayWin": 0.305,
@@ -5246,7 +5246,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw23.jsonld#BRE-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.49,
    "draw": 0.262,
    "awayWin": 0.247,
@@ -5303,7 +5303,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#ARS-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.492,
    "draw": 0.272,
    "awayWin": 0.236,
@@ -5360,18 +5360,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#BHA-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.733,
-   "draw": 0.177,
-   "awayWin": 0.09,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.73,
+   "draw": 0.178,
+   "awayWin": 0.092,
    "expectedHomeGoals": 2.4,
    "expectedAwayGoals": 0.7,
-   "bothTeamsScore": 0.473,
+   "bothTeamsScore": 0.474,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.596
+     "over": 0.594
     }
    ],
    "scores": [
@@ -5403,7 +5403,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.087
+     "chance": 0.088
     },
     {
      "@type": "ScoreChance",
@@ -5417,10 +5417,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#CRY-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.449,
-   "draw": 0.271,
-   "awayWin": 0.279,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.447,
+   "draw": 0.272,
+   "awayWin": 0.281,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
    "bothTeamsScore": 0.564,
@@ -5428,7 +5428,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.517
+     "over": 0.516
     }
    ],
    "scores": [
@@ -5460,13 +5460,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.07
+     "chance": 0.071
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.069
+     "chance": 0.07
     }
    ]
   },
@@ -5474,7 +5474,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#EVE-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.421,
    "draw": 0.284,
    "awayWin": 0.295,
@@ -5531,7 +5531,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#FUL-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.193,
    "draw": 0.253,
    "awayWin": 0.554,
@@ -5588,7 +5588,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#IPS-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.201,
    "draw": 0.247,
    "awayWin": 0.552,
@@ -5645,10 +5645,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#LEE-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.408,
-   "draw": 0.283,
-   "awayWin": 0.309,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.418,
+   "draw": 0.282,
+   "awayWin": 0.3,
    "expectedHomeGoals": 1.5,
    "expectedAwayGoals": 1.2,
    "bothTeamsScore": 0.544,
@@ -5656,7 +5656,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.483
+     "over": 0.484
     }
    ],
    "scores": [
@@ -5670,30 +5670,30 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.096
+     "chance": 0.097
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.086
+     "chance": 0.087
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.082
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.079
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 2,
+     "home": 2,
+     "away": 0,
      "chance": 0.072
     }
    ]
@@ -5702,7 +5702,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#MUN-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.381,
    "draw": 0.275,
    "awayWin": 0.344,
@@ -5759,7 +5759,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#NFO-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.366,
    "draw": 0.286,
    "awayWin": 0.348,
@@ -5816,18 +5816,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw24.jsonld#SUN-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.292,
-   "draw": 0.286,
-   "awayWin": 0.422,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.286,
+   "draw": 0.285,
+   "awayWin": 0.428,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.5,
-   "bothTeamsScore": 0.53,
+   "bothTeamsScore": 0.529,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.468
+     "over": 0.469
     }
    ],
    "scores": [
@@ -5841,13 +5841,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.103
+     "chance": 0.104
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.086
+     "chance": 0.087
     },
     {
      "@type": "ScoreChance",
@@ -5859,13 +5859,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.082
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.074
+     "chance": 0.076
     }
    ]
   },
@@ -5873,18 +5873,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#AVL-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.391,
-   "draw": 0.279,
-   "awayWin": 0.33,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.401,
+   "draw": 0.278,
+   "awayWin": 0.321,
    "expectedHomeGoals": 1.5,
    "expectedAwayGoals": 1.3,
-   "bothTeamsScore": 0.563,
+   "bothTeamsScore": 0.562,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.504
+     "over": 0.505
     }
    ],
    "scores": [
@@ -5898,25 +5898,25 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.089
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.084
+     "chance": 0.085
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.08
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.076
+     "chance": 0.075
     },
     {
      "@type": "ScoreChance",
@@ -5930,7 +5930,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#COV-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.128,
    "draw": 0.202,
    "awayWin": 0.669,
@@ -5987,10 +5987,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#CRY-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.236,
-   "draw": 0.264,
-   "awayWin": 0.5,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.234,
+   "draw": 0.263,
+   "awayWin": 0.502,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.7,
    "bothTeamsScore": 0.548,
@@ -5998,7 +5998,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.514
+     "over": 0.515
     }
    ],
    "scores": [
@@ -6006,7 +6006,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.131
+     "chance": 0.13
     },
     {
      "@type": "ScoreChance",
@@ -6044,7 +6044,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#EVE-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.33,
    "draw": 0.295,
    "awayWin": 0.376,
@@ -6101,7 +6101,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#FUL-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.39,
    "draw": 0.291,
    "awayWin": 0.319,
@@ -6158,10 +6158,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#HUL-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.321,
-   "draw": 0.295,
-   "awayWin": 0.384,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.327,
+   "draw": 0.296,
+   "awayWin": 0.378,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.515,
@@ -6183,7 +6183,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.104
+     "chance": 0.103
     },
     {
      "@type": "ScoreChance",
@@ -6195,19 +6195,19 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.092
+     "chance": 0.093
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.081
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.072
+     "chance": 0.073
     }
    ]
   },
@@ -6215,7 +6215,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#IPS-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.099,
    "draw": 0.187,
    "awayWin": 0.713,
@@ -6272,10 +6272,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#MUN-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.334,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.337,
    "draw": 0.28,
-   "awayWin": 0.386,
+   "awayWin": 0.382,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.4,
    "bothTeamsScore": 0.561,
@@ -6303,13 +6303,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.084
+     "chance": 0.083
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.081
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
@@ -6329,7 +6329,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#NEW-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.351,
    "draw": 0.276,
    "awayWin": 0.373,
@@ -6386,7 +6386,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw25.jsonld#TOT-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.26,
    "draw": 0.27,
    "awayWin": 0.469,
@@ -6443,7 +6443,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#ARS-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.705,
    "draw": 0.195,
    "awayWin": 0.1,
@@ -6500,18 +6500,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#BHA-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.459,
-   "draw": 0.273,
-   "awayWin": 0.268,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.456,
+   "draw": 0.274,
+   "awayWin": 0.27,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.55,
+   "bothTeamsScore": 0.551,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.503
+     "over": 0.502
     }
    ],
    "scores": [
@@ -6549,7 +6549,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.071
+     "chance": 0.072
     }
    ]
   },
@@ -6557,38 +6557,38 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#BOU-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.635,
-   "draw": 0.221,
-   "awayWin": 0.144,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.627,
+   "draw": 0.224,
+   "awayWin": 0.149,
    "expectedHomeGoals": 2.1,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.514,
+   "bothTeamsScore": 0.516,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.551
+     "over": 0.548
     }
    ],
    "scores": [
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 0,
-     "chance": 0.11
+     "home": 1,
+     "away": 1,
+     "chance": 0.111
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 1,
+     "home": 2,
+     "away": 0,
      "chance": 0.109
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.105
+     "chance": 0.106
     },
     {
      "@type": "ScoreChance",
@@ -6600,7 +6600,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.076
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
@@ -6614,7 +6614,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#BRE-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.682,
    "draw": 0.197,
    "awayWin": 0.121,
@@ -6671,7 +6671,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#CHE-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.663,
    "draw": 0.205,
    "awayWin": 0.132,
@@ -6728,7 +6728,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#LEE-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.443,
    "draw": 0.276,
    "awayWin": 0.281,
@@ -6785,7 +6785,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#LIV-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.803,
    "draw": 0.137,
    "awayWin": 0.06,
@@ -6842,7 +6842,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#MCI-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.705,
    "draw": 0.188,
    "awayWin": 0.108,
@@ -6899,7 +6899,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#NFO-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.41,
    "draw": 0.282,
    "awayWin": 0.308,
@@ -6956,10 +6956,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw26.jsonld#SUN-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.351,
-   "draw": 0.304,
-   "awayWin": 0.344,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.346,
+   "draw": 0.305,
+   "awayWin": 0.35,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.2,
    "bothTeamsScore": 0.496,
@@ -6985,27 +6985,27 @@
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 0,
-     "chance": 0.104
-    },
-    {
-     "@type": "ScoreChance",
      "home": 0,
      "away": 1,
      "chance": 0.104
     },
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 1,
-     "chance": 0.074
+     "home": 1,
+     "away": 0,
+     "chance": 0.103
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.073
+     "chance": 0.074
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 2,
+     "away": 1,
+     "chance": 0.074
     }
    ]
   },
@@ -7013,7 +7013,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#AVL-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.389,
    "draw": 0.276,
    "awayWin": 0.336,
@@ -7070,18 +7070,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#COV-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.213,
-   "draw": 0.252,
-   "awayWin": 0.535,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.22,
+   "draw": 0.255,
+   "awayWin": 0.525,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.8,
-   "bothTeamsScore": 0.554,
+   "bothTeamsScore": 0.555,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.536
+     "over": 0.534
     }
    ],
    "scores": [
@@ -7089,13 +7089,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.124
+     "chance": 0.126
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.098
+     "chance": 0.097
     },
     {
      "@type": "ScoreChance",
@@ -7107,19 +7107,19 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.089
+     "chance": 0.088
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.064
+     "chance": 0.065
     },
     {
      "@type": "ScoreChance",
      "home": 1,
-     "away": 3,
-     "chance": 0.058
+     "away": 0,
+     "chance": 0.059
     }
    ]
   },
@@ -7127,13 +7127,13 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#CRY-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.375,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.379,
    "draw": 0.294,
-   "awayWin": 0.331,
+   "awayWin": 0.327,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.521,
+   "bothTeamsScore": 0.52,
    "goalLines": [
     {
      "@type": "GoalLine",
@@ -7152,13 +7152,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.1
+     "chance": 0.101
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.093
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
@@ -7184,7 +7184,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#EVE-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.374,
    "draw": 0.298,
    "awayWin": 0.327,
@@ -7241,7 +7241,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#FUL-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.343,
    "draw": 0.289,
    "awayWin": 0.367,
@@ -7298,7 +7298,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#HUL-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.089,
    "draw": 0.175,
    "awayWin": 0.736,
@@ -7355,18 +7355,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#IPS-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.177,
-   "draw": 0.238,
-   "awayWin": 0.585,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.179,
+   "draw": 0.239,
+   "awayWin": 0.582,
    "expectedHomeGoals": 1,
-   "expectedAwayGoals": 2,
-   "bothTeamsScore": 0.536,
+   "expectedAwayGoals": 1.9,
+   "bothTeamsScore": 0.537,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.543
+     "over": 0.542
     }
    ],
    "scores": [
@@ -7386,7 +7386,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.1
+     "chance": 0.099
     },
     {
      "@type": "ScoreChance",
@@ -7398,12 +7398,12 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 3,
-     "chance": 0.065
+     "chance": 0.064
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 3,
+     "home": 0,
+     "away": 0,
      "chance": 0.063
     }
    ]
@@ -7412,7 +7412,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#MUN-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.216,
    "draw": 0.263,
    "awayWin": 0.521,
@@ -7469,7 +7469,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#NEW-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.359,
    "draw": 0.277,
    "awayWin": 0.364,
@@ -7526,7 +7526,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw27.jsonld#TOT-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.308,
    "draw": 0.276,
    "awayWin": 0.416,
@@ -7583,18 +7583,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#ARS-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.794,
-   "draw": 0.145,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.795,
+   "draw": 0.144,
    "awayWin": 0.061,
    "expectedHomeGoals": 2.7,
    "expectedAwayGoals": 0.6,
-   "bothTeamsScore": 0.432,
+   "bothTeamsScore": 0.431,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.627
+     "over": 0.628
     }
    ],
    "scores": [
@@ -7608,7 +7608,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.115
+     "chance": 0.116
     },
     {
      "@type": "ScoreChance",
@@ -7626,7 +7626,7 @@
      "@type": "ScoreChance",
      "home": 4,
      "away": 0,
-     "chance": 0.077
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
@@ -7640,10 +7640,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#BHA-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.569,
-   "draw": 0.249,
-   "awayWin": 0.183,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.565,
+   "draw": 0.25,
+   "awayWin": 0.185,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 0.9,
    "bothTeamsScore": 0.516,
@@ -7651,7 +7651,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.51
+     "over": 0.509
     }
    ],
    "scores": [
@@ -7659,7 +7659,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.123
+     "chance": 0.124
     },
     {
      "@type": "ScoreChance",
@@ -7671,7 +7671,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.102
+     "chance": 0.101
     },
     {
      "@type": "ScoreChance",
@@ -7683,13 +7683,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.071
+     "chance": 0.072
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.063
+     "chance": 0.062
     }
    ]
   },
@@ -7697,18 +7697,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#BOU-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.42,
-   "draw": 0.278,
-   "awayWin": 0.302,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.41,
+   "draw": 0.279,
+   "awayWin": 0.311,
    "expectedHomeGoals": 1.5,
-   "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.557,
+   "expectedAwayGoals": 1.3,
+   "bothTeamsScore": 0.558,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.502
+     "over": 0.501
     }
    ],
    "scores": [
@@ -7716,37 +7716,37 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.137
+     "chance": 0.138
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.093
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.087
+     "chance": 0.086
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.077
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.073
+     "chance": 0.074
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.072
+     "chance": 0.073
     }
    ]
   },
@@ -7754,7 +7754,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#BRE-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.683,
    "draw": 0.197,
    "awayWin": 0.12,
@@ -7811,7 +7811,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#CHE-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.661,
    "draw": 0.205,
    "awayWin": 0.134,
@@ -7868,7 +7868,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#LEE-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.672,
    "draw": 0.207,
    "awayWin": 0.121,
@@ -7925,7 +7925,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#LIV-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.594,
    "draw": 0.233,
    "awayWin": 0.173,
@@ -7982,7 +7982,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#MCI-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.697,
    "draw": 0.198,
    "awayWin": 0.105,
@@ -8039,7 +8039,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#NFO-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.458,
    "draw": 0.275,
    "awayWin": 0.267,
@@ -8096,10 +8096,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw28.jsonld#SUN-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.306,
-   "draw": 0.287,
-   "awayWin": 0.407,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.3,
+   "draw": 0.286,
+   "awayWin": 0.413,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.4,
    "bothTeamsScore": 0.532,
@@ -8115,7 +8115,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.142
+     "chance": 0.141
     },
     {
      "@type": "ScoreChance",
@@ -8131,21 +8131,21 @@
     },
     {
      "@type": "ScoreChance",
-     "home": 1,
-     "away": 0,
-     "chance": 0.084
-    },
-    {
-     "@type": "ScoreChance",
      "home": 0,
      "away": 0,
      "chance": 0.084
     },
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 1,
-     "chance": 0.071
+     "home": 1,
+     "away": 0,
+     "chance": 0.083
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 0,
+     "away": 2,
+     "chance": 0.072
     }
    ]
   },
@@ -8153,7 +8153,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#AVL-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.66,
    "draw": 0.21,
    "awayWin": 0.13,
@@ -8210,18 +8210,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#BOU-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.536,
-   "draw": 0.252,
-   "awayWin": 0.212,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.526,
+   "draw": 0.256,
+   "awayWin": 0.219,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.547,
+   "bothTeamsScore": 0.549,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.53
+     "over": 0.527
     }
    ],
    "scores": [
@@ -8229,7 +8229,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.125
+     "chance": 0.126
     },
     {
      "@type": "ScoreChance",
@@ -8247,19 +8247,19 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.091
+     "chance": 0.089
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.066
+     "chance": 0.067
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.058
+     "chance": 0.06
     }
    ]
   },
@@ -8267,7 +8267,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#CHE-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.239,
    "draw": 0.271,
    "awayWin": 0.489,
@@ -8324,7 +8324,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#COV-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.101,
    "draw": 0.181,
    "awayWin": 0.718,
@@ -8381,13 +8381,13 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#CRY-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.313,
-   "draw": 0.286,
-   "awayWin": 0.401,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.311,
+   "draw": 0.285,
+   "awayWin": 0.403,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.4,
-   "bothTeamsScore": 0.54,
+   "bothTeamsScore": 0.539,
    "goalLines": [
     {
      "@type": "GoalLine",
@@ -8438,10 +8438,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#LEE-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.358,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.361,
    "draw": 0.287,
-   "awayWin": 0.355,
+   "awayWin": 0.352,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.542,
@@ -8481,7 +8481,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.079
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
@@ -8495,7 +8495,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#LIV-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.787,
    "draw": 0.144,
    "awayWin": 0.069,
@@ -8552,7 +8552,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#MUN-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.484,
    "draw": 0.273,
    "awayWin": 0.243,
@@ -8609,18 +8609,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#SUN-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.267,
-   "draw": 0.283,
-   "awayWin": 0.45,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.262,
+   "draw": 0.282,
+   "awayWin": 0.456,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.5,
-   "bothTeamsScore": 0.524,
+   "bothTeamsScore": 0.523,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.468
+     "over": 0.469
     }
    ],
    "scores": [
@@ -8634,7 +8634,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.107
+     "chance": 0.108
     },
     {
      "@type": "ScoreChance",
@@ -8652,13 +8652,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.081
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.078
+     "chance": 0.077
     }
    ]
   },
@@ -8666,7 +8666,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw29.jsonld#TOT-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.481,
    "draw": 0.272,
    "awayWin": 0.247,
@@ -8723,18 +8723,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#ARS-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.756,
-   "draw": 0.171,
-   "awayWin": 0.073,
-   "expectedHomeGoals": 2.4,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.761,
+   "draw": 0.168,
+   "awayWin": 0.071,
+   "expectedHomeGoals": 2.5,
    "expectedAwayGoals": 0.6,
-   "bothTeamsScore": 0.42,
+   "bothTeamsScore": 0.418,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.569
+     "over": 0.573
     }
    ],
    "scores": [
@@ -8748,31 +8748,31 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.116
+     "chance": 0.115
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.108
+     "chance": 0.109
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.082
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.081
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
-     "home": 3,
-     "away": 1,
-     "chance": 0.066
+     "home": 4,
+     "away": 0,
+     "chance": 0.067
     }
    ]
   },
@@ -8780,18 +8780,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#BHA-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.713,
-   "draw": 0.183,
-   "awayWin": 0.103,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.71,
+   "draw": 0.185,
+   "awayWin": 0.105,
    "expectedHomeGoals": 2.4,
    "expectedAwayGoals": 0.8,
-   "bothTeamsScore": 0.504,
+   "bothTeamsScore": 0.505,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.608
+     "over": 0.606
     }
    ],
    "scores": [
@@ -8799,25 +8799,25 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.115
+     "chance": 0.114
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.095
-    },
-    {
-     "@type": "ScoreChance",
-     "home": 3,
-     "away": 0,
-     "chance": 0.092
+     "chance": 0.096
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
      "chance": 0.092
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 3,
+     "away": 0,
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
@@ -8829,7 +8829,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 1,
-     "chance": 0.074
+     "chance": 0.073
     }
    ]
   },
@@ -8837,18 +8837,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#BRE-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.438,
-   "draw": 0.275,
-   "awayWin": 0.287,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.448,
+   "draw": 0.274,
+   "awayWin": 0.279,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.557,
+   "bothTeamsScore": 0.556,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.504
+     "over": 0.506
     }
    ],
    "scores": [
@@ -8856,37 +8856,37 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.136
+     "chance": 0.135
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.095
+     "chance": 0.096
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.089
-    },
-    {
-     "@type": "ScoreChance",
-     "home": 0,
-     "away": 1,
-     "chance": 0.074
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.074
+     "chance": 0.076
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 0,
+     "away": 1,
+     "chance": 0.072
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.073
+     "chance": 0.072
     }
    ]
   },
@@ -8894,7 +8894,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#EVE-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.315,
    "draw": 0.289,
    "awayWin": 0.397,
@@ -8951,7 +8951,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#FUL-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.233,
    "draw": 0.266,
    "awayWin": 0.501,
@@ -9008,7 +9008,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#HUL-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.186,
    "draw": 0.244,
    "awayWin": 0.57,
@@ -9065,10 +9065,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#IPS-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.385,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.387,
    "draw": 0.279,
-   "awayWin": 0.335,
+   "awayWin": 0.333,
    "expectedHomeGoals": 1.4,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.563,
@@ -9076,7 +9076,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.504
+     "over": 0.505
     }
    ],
    "scores": [
@@ -9102,7 +9102,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.081
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
@@ -9122,7 +9122,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#MCI-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.659,
    "draw": 0.208,
    "awayWin": 0.132,
@@ -9179,7 +9179,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#NEW-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.357,
    "draw": 0.282,
    "awayWin": 0.361,
@@ -9236,7 +9236,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw30.jsonld#NFO-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.394,
    "draw": 0.284,
    "awayWin": 0.322,
@@ -9293,13 +9293,13 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#AVL-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.341,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.344,
    "draw": 0.281,
-   "awayWin": 0.378,
+   "awayWin": 0.374,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.4,
-   "bothTeamsScore": 0.559,
+   "bothTeamsScore": 0.56,
    "goalLines": [
     {
      "@type": "GoalLine",
@@ -9318,7 +9318,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.088
+     "chance": 0.087
     },
     {
      "@type": "ScoreChance",
@@ -9330,7 +9330,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.083
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
@@ -9350,18 +9350,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#BOU-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.265,
-   "draw": 0.274,
-   "awayWin": 0.461,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.257,
+   "draw": 0.272,
+   "awayWin": 0.471,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.6,
-   "bothTeamsScore": 0.547,
+   "bothTeamsScore": 0.546,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.499
+     "over": 0.5
     }
    ],
    "scores": [
@@ -9369,7 +9369,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.136
+     "chance": 0.135
     },
     {
      "@type": "ScoreChance",
@@ -9381,13 +9381,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.091
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.079
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
@@ -9399,7 +9399,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.072
+     "chance": 0.07
     }
    ]
   },
@@ -9407,7 +9407,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#CHE-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.512,
    "draw": 0.262,
    "awayWin": 0.226,
@@ -9464,7 +9464,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#COV-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.099,
    "draw": 0.186,
    "awayWin": 0.715,
@@ -9521,10 +9521,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#CRY-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.32,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.318,
    "draw": 0.292,
-   "awayWin": 0.388,
+   "awayWin": 0.39,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.4,
    "bothTeamsScore": 0.523,
@@ -9540,7 +9540,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.144
+     "chance": 0.143
     },
     {
      "@type": "ScoreChance",
@@ -9578,7 +9578,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#LEE-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.458,
    "draw": 0.281,
    "awayWin": 0.261,
@@ -9635,7 +9635,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#LIV-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.659,
    "draw": 0.207,
    "awayWin": 0.134,
@@ -9692,7 +9692,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#MUN-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.653,
    "draw": 0.213,
    "awayWin": 0.135,
@@ -9749,18 +9749,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#SUN-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.484,
-   "draw": 0.274,
-   "awayWin": 0.242,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.478,
+   "draw": 0.276,
+   "awayWin": 0.247,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.525,
+   "bothTeamsScore": 0.526,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.481
+     "over": 0.479
     }
    ],
    "scores": [
@@ -9768,7 +9768,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.135
+     "chance": 0.136
     },
     {
      "@type": "ScoreChance",
@@ -9786,19 +9786,19 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.087
+     "chance": 0.085
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.08
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.071
+     "chance": 0.072
     }
    ]
   },
@@ -9806,7 +9806,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw31.jsonld#TOT-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.435,
    "draw": 0.274,
    "awayWin": 0.292,
@@ -9863,7 +9863,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#ARS-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.654,
    "draw": 0.215,
    "awayWin": 0.131,
@@ -9920,18 +9920,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#BHA-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.472,
-   "draw": 0.269,
-   "awayWin": 0.259,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.469,
+   "draw": 0.27,
+   "awayWin": 0.262,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.555,
+   "bothTeamsScore": 0.556,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.513
+     "over": 0.512
     }
    ],
    "scores": [
@@ -9957,7 +9957,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.08
+     "chance": 0.079
     },
     {
      "@type": "ScoreChance",
@@ -9969,7 +9969,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.068
+     "chance": 0.069
     }
    ]
   },
@@ -9977,7 +9977,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#BRE-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.44,
    "draw": 0.277,
    "awayWin": 0.283,
@@ -10034,10 +10034,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#EVE-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.328,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.337,
    "draw": 0.292,
-   "awayWin": 0.38,
+   "awayWin": 0.371,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.525,
@@ -10059,13 +10059,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.1
+     "chance": 0.099
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.091
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
@@ -10077,13 +10077,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.081
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.074
+     "chance": 0.075
     }
    ]
   },
@@ -10091,18 +10091,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#FUL-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.497,
-   "draw": 0.278,
-   "awayWin": 0.226,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.503,
+   "draw": 0.276,
+   "awayWin": 0.221,
    "expectedHomeGoals": 1.6,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.501,
+   "bothTeamsScore": 0.499,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.458
+     "over": 0.46
     }
    ],
    "scores": [
@@ -10110,7 +10110,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.135
+     "chance": 0.134
     },
     {
      "@type": "ScoreChance",
@@ -10122,7 +10122,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.091
+     "chance": 0.093
     },
     {
      "@type": "ScoreChance",
@@ -10140,7 +10140,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.074
+     "chance": 0.073
     }
    ]
   },
@@ -10148,7 +10148,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#HUL-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.388,
    "draw": 0.28,
    "awayWin": 0.333,
@@ -10205,7 +10205,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#IPS-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.25,
    "draw": 0.262,
    "awayWin": 0.488,
@@ -10262,18 +10262,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#MCI-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.788,
-   "draw": 0.146,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.79,
+   "draw": 0.145,
    "awayWin": 0.066,
    "expectedHomeGoals": 2.7,
    "expectedAwayGoals": 0.7,
-   "bothTeamsScore": 0.459,
+   "bothTeamsScore": 0.458,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.645
+     "over": 0.646
     }
    ],
    "scores": [
@@ -10293,7 +10293,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.091
+     "chance": 0.09
     },
     {
      "@type": "ScoreChance",
@@ -10305,7 +10305,7 @@
      "@type": "ScoreChance",
      "home": 4,
      "away": 0,
-     "chance": 0.075
+     "chance": 0.076
     },
     {
      "@type": "ScoreChance",
@@ -10319,7 +10319,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#NEW-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.34,
    "draw": 0.278,
    "awayWin": 0.382,
@@ -10376,7 +10376,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw32.jsonld#NFO-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.25,
    "draw": 0.273,
    "awayWin": 0.477,
@@ -10433,7 +10433,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#AVL-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.636,
    "draw": 0.216,
    "awayWin": 0.148,
@@ -10490,18 +10490,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#BOU-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.256,
-   "draw": 0.28,
-   "awayWin": 0.463,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.248,
+   "draw": 0.278,
+   "awayWin": 0.473,
    "expectedHomeGoals": 1.1,
-   "expectedAwayGoals": 1.5,
-   "bothTeamsScore": 0.522,
+   "expectedAwayGoals": 1.6,
+   "bothTeamsScore": 0.521,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.47
+     "over": 0.472
     }
    ],
    "scores": [
@@ -10509,13 +10509,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.138
+     "chance": 0.137
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.109
+     "chance": 0.11
     },
     {
      "@type": "ScoreChance",
@@ -10527,19 +10527,19 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.084
+     "chance": 0.086
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.084
+     "chance": 0.083
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.075
+     "chance": 0.074
     }
    ]
   },
@@ -10547,7 +10547,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#BRE-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.534,
    "draw": 0.257,
    "awayWin": 0.209,
@@ -10604,7 +10604,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#CHE-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.248,
    "draw": 0.265,
    "awayWin": 0.487,
@@ -10661,10 +10661,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#EVE-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.283,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.286,
    "draw": 0.289,
-   "awayWin": 0.428,
+   "awayWin": 0.425,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.4,
    "bothTeamsScore": 0.519,
@@ -10704,13 +10704,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.083
+     "chance": 0.084
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.077
+     "chance": 0.076
     }
    ]
   },
@@ -10718,7 +10718,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#LEE-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.29,
    "draw": 0.278,
    "awayWin": 0.432,
@@ -10775,10 +10775,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#MUN-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.586,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.588,
    "draw": 0.237,
-   "awayWin": 0.177,
+   "awayWin": 0.175,
    "expectedHomeGoals": 2,
    "expectedAwayGoals": 1,
    "bothTeamsScore": 0.538,
@@ -10786,7 +10786,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.545
+     "over": 0.546
     }
    ],
    "scores": [
@@ -10806,7 +10806,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.099
+     "chance": 0.1
     },
     {
      "@type": "ScoreChance",
@@ -10832,7 +10832,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#NEW-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.599,
    "draw": 0.23,
    "awayWin": 0.171,
@@ -10889,18 +10889,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#NFO-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.517,
-   "draw": 0.274,
-   "awayWin": 0.209,
-   "expectedHomeGoals": 1.6,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.523,
+   "draw": 0.272,
+   "awayWin": 0.205,
+   "expectedHomeGoals": 1.7,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.492,
+   "bothTeamsScore": 0.491,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.457
+     "over": 0.459
     }
    ],
    "scores": [
@@ -10908,7 +10908,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.132
+     "chance": 0.131
     },
     {
      "@type": "ScoreChance",
@@ -10920,13 +10920,13 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.096
+     "chance": 0.098
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.09
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
@@ -10938,7 +10938,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.071
+     "chance": 0.07
     }
    ]
   },
@@ -10946,7 +10946,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw33.jsonld#TOT-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.696,
    "draw": 0.194,
    "awayWin": 0.11,
@@ -11003,7 +11003,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#ARS-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.605,
    "draw": 0.237,
    "awayWin": 0.159,
@@ -11060,10 +11060,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#BHA-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.524,
-   "draw": 0.264,
-   "awayWin": 0.212,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.521,
+   "draw": 0.265,
+   "awayWin": 0.214,
    "expectedHomeGoals": 1.7,
    "expectedAwayGoals": 1,
    "bothTeamsScore": 0.519,
@@ -11071,7 +11071,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.49
+     "over": 0.489
     }
    ],
    "scores": [
@@ -11079,7 +11079,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.13
+     "chance": 0.131
     },
     {
      "@type": "ScoreChance",
@@ -11091,7 +11091,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.095
+     "chance": 0.094
     },
     {
      "@type": "ScoreChance",
@@ -11103,7 +11103,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.077
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
@@ -11117,7 +11117,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#COV-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.25,
    "draw": 0.26,
    "awayWin": 0.489,
@@ -11174,10 +11174,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#CRY-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.26,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.258,
    "draw": 0.269,
-   "awayWin": 0.471,
+   "awayWin": 0.473,
    "expectedHomeGoals": 1.2,
    "expectedAwayGoals": 1.6,
    "bothTeamsScore": 0.555,
@@ -11217,7 +11217,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.071
+     "chance": 0.07
     },
     {
      "@type": "ScoreChance",
@@ -11231,7 +11231,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#FUL-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.438,
    "draw": 0.289,
    "awayWin": 0.273,
@@ -11288,18 +11288,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#HUL-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.19,
-   "draw": 0.25,
-   "awayWin": 0.56,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.197,
+   "draw": 0.253,
+   "awayWin": 0.55,
    "expectedHomeGoals": 1,
    "expectedAwayGoals": 1.8,
-   "bothTeamsScore": 0.525,
+   "bothTeamsScore": 0.527,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.516
+     "over": 0.513
     }
    ],
    "scores": [
@@ -11307,25 +11307,25 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.124
+     "chance": 0.125
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.108
+     "chance": 0.107
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.099
+     "chance": 0.097
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.096
+     "chance": 0.095
     },
     {
      "@type": "ScoreChance",
@@ -11337,7 +11337,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 3,
-     "chance": 0.061
+     "chance": 0.059
     }
    ]
   },
@@ -11345,7 +11345,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#IPS-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.215,
    "draw": 0.257,
    "awayWin": 0.528,
@@ -11402,7 +11402,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#LIV-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.556,
    "draw": 0.245,
    "awayWin": 0.198,
@@ -11459,7 +11459,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#MCI-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.612,
    "draw": 0.228,
    "awayWin": 0.16,
@@ -11516,10 +11516,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw34.jsonld#SUN-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.349,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.343,
    "draw": 0.29,
-   "awayWin": 0.361,
+   "awayWin": 0.367,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.3,
    "bothTeamsScore": 0.532,
@@ -11547,7 +11547,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.092
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
@@ -11559,7 +11559,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.079
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
@@ -11573,18 +11573,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#BHA-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.631,
-   "draw": 0.229,
-   "awayWin": 0.14,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.634,
+   "draw": 0.228,
+   "awayWin": 0.138,
    "expectedHomeGoals": 2,
    "expectedAwayGoals": 0.8,
-   "bothTeamsScore": 0.481,
+   "bothTeamsScore": 0.48,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.514
+     "over": 0.515
     }
    ],
    "scores": [
@@ -11592,7 +11592,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.119
+     "chance": 0.118
     },
     {
      "@type": "ScoreChance",
@@ -11604,7 +11604,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.112
+     "chance": 0.111
     },
     {
      "@type": "ScoreChance",
@@ -11630,18 +11630,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#BOU-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.486,
-   "draw": 0.265,
-   "awayWin": 0.249,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.476,
+   "draw": 0.267,
+   "awayWin": 0.257,
    "expectedHomeGoals": 1.7,
-   "expectedAwayGoals": 1.1,
-   "bothTeamsScore": 0.556,
+   "expectedAwayGoals": 1.2,
+   "bothTeamsScore": 0.558,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.52
+     "over": 0.517
     }
    ],
    "scores": [
@@ -11649,37 +11649,37 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.131
+     "chance": 0.132
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.097
+     "chance": 0.096
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.093
+     "chance": 0.092
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.082
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.068
+     "chance": 0.069
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.065
+     "chance": 0.067
     }
    ]
   },
@@ -11687,7 +11687,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#BRE-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.474,
    "draw": 0.266,
    "awayWin": 0.26,
@@ -11744,7 +11744,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#EVE-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.583,
    "draw": 0.249,
    "awayWin": 0.168,
@@ -11801,7 +11801,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#FUL-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.579,
    "draw": 0.241,
    "awayWin": 0.179,
@@ -11858,7 +11858,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#LEE-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.237,
    "draw": 0.278,
    "awayWin": 0.486,
@@ -11915,7 +11915,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#MCI-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.477,
    "draw": 0.269,
    "awayWin": 0.255,
@@ -11972,7 +11972,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#NEW-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.597,
    "draw": 0.23,
    "awayWin": 0.173,
@@ -12029,18 +12029,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#NFO-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.556,
-   "draw": 0.254,
-   "awayWin": 0.19,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.558,
+   "draw": 0.253,
+   "awayWin": 0.189,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.515,
+   "bothTeamsScore": 0.514,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.502
+     "over": 0.503
     }
    ],
    "scores": [
@@ -12078,7 +12078,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.06
+     "chance": 0.061
     }
    ]
   },
@@ -12086,7 +12086,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw35.jsonld#TOT-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.428,
    "draw": 0.273,
    "awayWin": 0.299,
@@ -12143,7 +12143,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#ARS-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.663,
    "draw": 0.216,
    "awayWin": 0.12,
@@ -12200,7 +12200,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#AVL-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.492,
    "draw": 0.261,
    "awayWin": 0.247,
@@ -12257,7 +12257,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#CHE-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.516,
    "draw": 0.265,
    "awayWin": 0.219,
@@ -12314,7 +12314,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#COV-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.201,
    "draw": 0.245,
    "awayWin": 0.554,
@@ -12371,10 +12371,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#CRY-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.195,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.196,
    "draw": 0.252,
-   "awayWin": 0.553,
+   "awayWin": 0.552,
    "expectedHomeGoals": 1,
    "expectedAwayGoals": 1.8,
    "bothTeamsScore": 0.529,
@@ -12382,7 +12382,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.516
+     "over": 0.515
     }
    ],
    "scores": [
@@ -12428,7 +12428,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#HUL-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.263,
    "draw": 0.279,
    "awayWin": 0.458,
@@ -12485,7 +12485,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#IPS-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.102,
    "draw": 0.183,
    "awayWin": 0.716,
@@ -12542,7 +12542,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#LIV-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.563,
    "draw": 0.244,
    "awayWin": 0.193,
@@ -12599,7 +12599,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#MUN-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.386,
    "draw": 0.281,
    "awayWin": 0.333,
@@ -12656,10 +12656,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw36.jsonld#SUN-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.264,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.267,
    "draw": 0.285,
-   "awayWin": 0.451,
+   "awayWin": 0.448,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.5,
    "bothTeamsScore": 0.517,
@@ -12667,7 +12667,7 @@
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.46
+     "over": 0.459
     }
    ],
    "scores": [
@@ -12699,13 +12699,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.082
+     "chance": 0.081
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.079
+     "chance": 0.08
     }
    ]
   },
@@ -12713,10 +12713,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#BHA-LIV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.349,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.346,
    "draw": 0.282,
-   "awayWin": 0.37,
+   "awayWin": 0.372,
    "expectedHomeGoals": 1.3,
    "expectedAwayGoals": 1.4,
    "bothTeamsScore": 0.556,
@@ -12744,19 +12744,19 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.085
+     "chance": 0.084
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 2,
-     "chance": 0.081
+     "chance": 0.082
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.079
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
@@ -12770,18 +12770,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#BOU-CHE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.432,
-   "draw": 0.274,
-   "awayWin": 0.294,
-   "expectedHomeGoals": 1.6,
-   "expectedAwayGoals": 1.2,
-   "bothTeamsScore": 0.563,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.422,
+   "draw": 0.276,
+   "awayWin": 0.302,
+   "expectedHomeGoals": 1.5,
+   "expectedAwayGoals": 1.3,
+   "bothTeamsScore": 0.564,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.511
+     "over": 0.51
     }
    ],
    "scores": [
@@ -12795,24 +12795,24 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.092
+     "chance": 0.091
     },
     {
      "@type": "ScoreChance",
      "home": 2,
      "away": 1,
-     "chance": 0.089
+     "chance": 0.088
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.073
+     "chance": 0.075
     },
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 0,
+     "home": 1,
+     "away": 2,
      "chance": 0.072
     },
     {
@@ -12827,7 +12827,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#BRE-HUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.704,
    "draw": 0.19,
    "awayWin": 0.106,
@@ -12884,7 +12884,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#EVE-ARS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.179,
    "draw": 0.262,
    "awayWin": 0.559,
@@ -12941,7 +12941,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#FUL-COV",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.578,
    "draw": 0.241,
    "awayWin": 0.181,
@@ -12998,18 +12998,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#LEE-SUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.566,
-   "draw": 0.255,
-   "awayWin": 0.178,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.573,
+   "draw": 0.253,
+   "awayWin": 0.174,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.492,
+   "bothTeamsScore": 0.491,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.483
+     "over": 0.485
     }
    ],
    "scores": [
@@ -13017,7 +13017,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.124
+     "chance": 0.123
     },
     {
      "@type": "ScoreChance",
@@ -13029,7 +13029,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.105
+     "chance": 0.106
     },
     {
      "@type": "ScoreChance",
@@ -13041,13 +13041,13 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.081
+     "chance": 0.08
     },
     {
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.062
+     "chance": 0.064
     }
    ]
   },
@@ -13055,7 +13055,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#MCI-AVL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.643,
    "draw": 0.216,
    "awayWin": 0.141,
@@ -13112,18 +13112,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#NEW-CRY",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.554,
-   "draw": 0.248,
-   "awayWin": 0.198,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.556,
+   "draw": 0.247,
+   "awayWin": 0.196,
    "expectedHomeGoals": 1.9,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.543,
+   "bothTeamsScore": 0.542,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.533
+     "over": 0.534
     }
    ],
    "scores": [
@@ -13131,13 +13131,13 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.123
+     "chance": 0.122
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.101
+     "chance": 0.102
     },
     {
      "@type": "ScoreChance",
@@ -13149,7 +13149,7 @@
      "@type": "ScoreChance",
      "home": 2,
      "away": 0,
-     "chance": 0.094
+     "chance": 0.095
     },
     {
      "@type": "ScoreChance",
@@ -13169,7 +13169,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#NFO-IPS",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.6,
    "draw": 0.235,
    "awayWin": 0.165,
@@ -13226,7 +13226,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw37.jsonld#TOT-MUN",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.482,
    "draw": 0.264,
    "awayWin": 0.253,
@@ -13283,18 +13283,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#ARS-BHA",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.565,
-   "draw": 0.253,
-   "awayWin": 0.181,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.569,
+   "draw": 0.252,
+   "awayWin": 0.179,
    "expectedHomeGoals": 1.8,
    "expectedAwayGoals": 0.9,
-   "bothTeamsScore": 0.503,
+   "bothTeamsScore": 0.502,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.493
+     "over": 0.494
     }
    ],
    "scores": [
@@ -13302,7 +13302,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.125
+     "chance": 0.124
     },
     {
      "@type": "ScoreChance",
@@ -13332,7 +13332,7 @@
      "@type": "ScoreChance",
      "home": 3,
      "away": 0,
-     "chance": 0.062
+     "chance": 0.063
     }
    ]
   },
@@ -13340,7 +13340,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#AVL-TOT",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.377,
    "draw": 0.278,
    "awayWin": 0.345,
@@ -13397,7 +13397,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#CHE-BRE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.42,
    "draw": 0.274,
    "awayWin": 0.306,
@@ -13454,7 +13454,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#COV-NFO",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.256,
    "draw": 0.271,
    "awayWin": 0.473,
@@ -13511,10 +13511,10 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#CRY-LEE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.236,
-   "draw": 0.269,
-   "awayWin": 0.496,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.234,
+   "draw": 0.268,
+   "awayWin": 0.498,
    "expectedHomeGoals": 1.1,
    "expectedAwayGoals": 1.7,
    "bothTeamsScore": 0.534,
@@ -13548,7 +13548,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.087
+     "chance": 0.088
     },
     {
      "@type": "ScoreChance",
@@ -13560,7 +13560,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 0,
-     "chance": 0.068
+     "chance": 0.067
     }
    ]
   },
@@ -13568,7 +13568,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#HUL-NEW",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.263,
    "draw": 0.272,
    "awayWin": 0.465,
@@ -13625,7 +13625,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#IPS-EVE",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.298,
    "draw": 0.285,
    "awayWin": 0.417,
@@ -13682,18 +13682,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#LIV-BOU",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.557,
-   "draw": 0.248,
-   "awayWin": 0.195,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.567,
+   "draw": 0.244,
+   "awayWin": 0.189,
    "expectedHomeGoals": 1.9,
    "expectedAwayGoals": 1,
-   "bothTeamsScore": 0.54,
+   "bothTeamsScore": 0.538,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.531
+     "over": 0.535
     }
    ],
    "scores": [
@@ -13701,7 +13701,7 @@
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.123
+     "chance": 0.121
     },
     {
      "@type": "ScoreChance",
@@ -13712,26 +13712,26 @@
     {
      "@type": "ScoreChance",
      "home": 2,
+     "away": 0,
+     "chance": 0.097
+    },
+    {
+     "@type": "ScoreChance",
+     "home": 2,
      "away": 1,
      "chance": 0.096
     },
     {
      "@type": "ScoreChance",
-     "home": 2,
-     "away": 0,
-     "chance": 0.095
-    },
-    {
-     "@type": "ScoreChance",
      "home": 0,
      "away": 0,
-     "chance": 0.065
+     "chance": 0.064
     },
     {
      "@type": "ScoreChance",
      "home": 3,
-     "away": 1,
-     "chance": 0.06
+     "away": 0,
+     "chance": 0.061
     }
    ]
   },
@@ -13739,7 +13739,7 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#MUN-FUL",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "homeWin": 0.479,
    "draw": 0.27,
    "awayWin": 0.251,
@@ -13796,18 +13796,18 @@
    "@type": "MatchForecast",
    "fixture": "https://melvin.me/public/matchday/data/matches/2026-27/mw38.jsonld#SUN-MCI",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "homeWin": 0.14,
-   "draw": 0.228,
-   "awayWin": 0.632,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "homeWin": 0.136,
+   "draw": 0.226,
+   "awayWin": 0.638,
    "expectedHomeGoals": 0.8,
    "expectedAwayGoals": 2,
-   "bothTeamsScore": 0.484,
+   "bothTeamsScore": 0.482,
    "goalLines": [
     {
      "@type": "GoalLine",
      "line": 2.5,
-     "over": 0.517
+     "over": 0.52
     }
    ],
    "scores": [
@@ -13815,19 +13815,19 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 1,
-     "chance": 0.118
+     "chance": 0.117
     },
     {
      "@type": "ScoreChance",
      "home": 0,
      "away": 2,
-     "chance": 0.116
+     "chance": 0.117
     },
     {
      "@type": "ScoreChance",
      "home": 1,
      "away": 1,
-     "chance": 0.112
+     "chance": 0.111
     },
     {
      "@type": "ScoreChance",
@@ -13839,7 +13839,7 @@
      "@type": "ScoreChance",
      "home": 0,
      "away": 3,
-     "chance": 0.077
+     "chance": 0.078
     },
     {
      "@type": "ScoreChance",
@@ -13854,17 +13854,17 @@
    "club": "https://melvin.me/public/matchday/data/clubs/ARS.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 81,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 81.2,
    "positions": [
-    0.594,
-    0.241,
-    0.101,
-    0.036,
+    0.59,
+    0.245,
+    0.098,
+    0.041,
     0.015,
-    0.008,
+    0.006,
     0.003,
-    0.002,
+    0.001,
     0.001,
     0,
     0,
@@ -13884,114 +13884,114 @@
    "club": "https://melvin.me/public/matchday/data/clubs/ARS.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 80.9,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 81.1,
    "positions": [
-    0.747,
-    0.165,
-    0.052,
-    0.019,
-    0.009,
-    0.004,
-    0.002,
-    0.001,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/MCI.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 75.9,
-   "positions": [
-    0.262,
-    0.365,
-    0.188,
-    0.091,
-    0.045,
-    0.024,
-    0.013,
-    0.005,
-    0.004,
-    0.002,
-    0.001,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/MCI.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 41.1,
-   "positions": [
-    0.032,
-    0.061,
-    0.051,
-    0.041,
-    0.035,
-    0.031,
-    0.031,
-    0.029,
-    0.032,
-    0.032,
-    0.031,
-    0.031,
-    0.028,
-    0.028,
-    0.029,
-    0.03,
-    0.035,
-    0.042,
-    0.062,
-    0.259
-   ],
-   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/LIV.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 70.7,
-   "positions": [
-    0.094,
-    0.212,
-    0.272,
-    0.167,
-    0.1,
-    0.061,
-    0.039,
-    0.024,
-    0.016,
+    0.741,
+    0.169,
+    0.055,
+    0.021,
     0.007,
     0.004,
+    0.001,
+    0.001,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/MCI.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 75.8,
+   "positions": [
+    0.261,
+    0.356,
+    0.191,
+    0.094,
+    0.046,
+    0.024,
+    0.013,
+    0.008,
     0.003,
+    0.001,
     0.002,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/MCI.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 40.9,
+   "positions": [
+    0.031,
+    0.059,
+    0.052,
+    0.042,
+    0.035,
+    0.031,
+    0.03,
+    0.03,
+    0.031,
+    0.031,
+    0.031,
+    0.03,
+    0.03,
+    0.029,
+    0.029,
+    0.03,
+    0.033,
+    0.043,
+    0.062,
+    0.261
+   ],
+   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/LIV.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 71.1,
+   "positions": [
+    0.103,
+    0.216,
+    0.275,
+    0.164,
+    0.098,
+    0.06,
+    0.034,
+    0.023,
+    0.014,
+    0.007,
+    0.004,
+    0.002,
+    0.001,
     0,
     0,
     0,
@@ -14006,22 +14006,22 @@
    "club": "https://melvin.me/public/matchday/data/clubs/LIV.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 70.7,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 71,
    "positions": [
-    0.14,
-    0.368,
+    0.148,
+    0.373,
     0.2,
-    0.115,
-    0.069,
-    0.044,
-    0.027,
-    0.017,
+    0.113,
+    0.067,
+    0.039,
+    0.025,
+    0.015,
     0.009,
-    0.004,
+    0.005,
     0.003,
-    0.002,
     0.001,
+    0,
     0,
     0,
     0,
@@ -14037,26 +14037,26 @@
    "club": "https://melvin.me/public/matchday/data/clubs/BHA.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 64.3,
    "positions": [
-    0.024,
-    0.078,
-    0.156,
-    0.181,
-    0.155,
-    0.116,
-    0.089,
-    0.068,
-    0.048,
-    0.035,
     0.023,
-    0.011,
-    0.009,
+    0.078,
+    0.157,
+    0.191,
+    0.143,
+    0.116,
+    0.097,
+    0.072,
+    0.044,
+    0.031,
+    0.021,
+    0.013,
+    0.008,
     0.004,
     0.002,
     0.001,
-    0.001,
+    0,
     0,
     0,
     0
@@ -14067,19 +14067,19 @@
    "club": "https://melvin.me/public/matchday/data/clubs/BHA.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 64.1,
    "positions": [
-    0.038,
-    0.156,
-    0.195,
-    0.163,
-    0.124,
-    0.096,
-    0.073,
+    0.037,
+    0.153,
+    0.204,
+    0.157,
+    0.122,
+    0.1,
+    0.077,
     0.053,
-    0.038,
-    0.027,
+    0.035,
+    0.024,
     0.016,
     0.01,
     0.006,
@@ -14098,57 +14098,57 @@
    "club": "https://melvin.me/public/matchday/data/clubs/TOT.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 55.7,
+   "positions": [
+    0.002,
+    0.012,
+    0.03,
+    0.059,
+    0.088,
+    0.101,
+    0.103,
+    0.115,
+    0.117,
+    0.1,
+    0.084,
+    0.062,
+    0.047,
+    0.032,
+    0.023,
+    0.012,
+    0.008,
+    0.003,
+    0.002,
+    0
+   ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/TOT.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 55.6,
    "positions": [
     0.003,
-    0.01,
-    0.03,
-    0.061,
-    0.08,
-    0.097,
-    0.112,
-    0.115,
-    0.11,
-    0.101,
-    0.084,
-    0.068,
-    0.048,
-    0.032,
-    0.023,
-    0.014,
-    0.007,
-    0.003,
-    0.001,
-    0.001
-   ]
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/TOT.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 55.5,
-   "positions": [
-    0.003,
     0.027,
     0.056,
-    0.078,
-    0.093,
-    0.107,
-    0.111,
-    0.108,
-    0.102,
+    0.084,
+    0.097,
+    0.101,
+    0.11,
+    0.114,
+    0.101,
     0.087,
-    0.073,
-    0.054,
+    0.068,
+    0.052,
     0.038,
-    0.027,
-    0.018,
+    0.026,
+    0.017,
     0.01,
-    0.005,
-    0.002,
+    0.006,
+    0.003,
     0.001,
     0
    ],
@@ -14159,86 +14159,25 @@
    "club": "https://melvin.me/public/matchday/data/clubs/CHE.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 58.4,
-   "positions": [
-    0.006,
-    0.019,
-    0.051,
-    0.091,
-    0.113,
-    0.126,
-    0.12,
-    0.114,
-    0.099,
-    0.084,
-    0.062,
-    0.043,
-    0.033,
-    0.017,
-    0.012,
-    0.007,
-    0.003,
-    0.001,
-    0.001,
-    0
-   ]
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/CHE.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 58.3,
    "positions": [
-    0.008,
-    0.043,
-    0.09,
-    0.111,
-    0.124,
-    0.12,
-    0.112,
-    0.101,
-    0.086,
-    0.067,
-    0.047,
-    0.036,
-    0.023,
-    0.014,
-    0.009,
-    0.005,
-    0.002,
-    0.001,
-    0,
-    0
-   ],
-   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/LEE.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 58.6,
-   "positions": [
-    0.006,
-    0.02,
-    0.055,
-    0.099,
-    0.121,
-    0.125,
-    0.118,
-    0.115,
-    0.088,
-    0.077,
-    0.061,
-    0.046,
-    0.029,
+    0.004,
     0.019,
-    0.012,
-    0.005,
+    0.05,
+    0.088,
+    0.124,
+    0.123,
+    0.117,
+    0.117,
+    0.096,
+    0.083,
+    0.064,
+    0.043,
+    0.027,
+    0.022,
+    0.011,
+    0.008,
     0.003,
     0.001,
     0.001,
@@ -14247,59 +14186,181 @@
   },
   {
    "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/LEE.jsonld#this",
+   "club": "https://melvin.me/public/matchday/data/clubs/CHE.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 58.6,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 58.2,
    "positions": [
+    0.006,
+    0.043,
+    0.086,
+    0.118,
+    0.125,
+    0.117,
+    0.113,
+    0.1,
+    0.085,
+    0.069,
+    0.049,
+    0.033,
+    0.023,
+    0.016,
     0.009,
-    0.049,
-    0.096,
-    0.118,
-    0.124,
-    0.118,
-    0.114,
-    0.094,
-    0.078,
-    0.064,
-    0.049,
-    0.035,
-    0.022,
-    0.014,
-    0.008,
-    0.004,
+    0.005,
     0.002,
     0.001,
-    0,
+    0.001,
     0
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
   {
    "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/BOU.jsonld#this",
+   "club": "https://melvin.me/public/matchday/data/clubs/LEE.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 58.2,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 58.5,
    "positions": [
-    0.006,
-    0.018,
-    0.048,
-    0.09,
+    0.004,
+    0.025,
+    0.058,
+    0.094,
     0.114,
     0.123,
-    0.122,
-    0.116,
-    0.099,
-    0.078,
-    0.065,
-    0.042,
-    0.032,
+    0.119,
+    0.111,
+    0.096,
+    0.079,
+    0.063,
+    0.04,
+    0.028,
     0.022,
     0.012,
-    0.008,
+    0.007,
+    0.004,
+    0.001,
+    0,
+    0
+   ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/LEE.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 58.5,
+   "positions": [
+    0.009,
+    0.054,
+    0.094,
+    0.111,
+    0.122,
+    0.119,
+    0.11,
+    0.098,
+    0.082,
+    0.066,
+    0.047,
+    0.032,
+    0.023,
+    0.016,
+    0.009,
+    0.005,
+    0.002,
+    0.001,
+    0,
+    0
+   ],
+   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 60.1,
+   "positions": [
+    0.007,
+    0.028,
+    0.072,
+    0.126,
+    0.143,
+    0.142,
+    0.122,
+    0.103,
+    0.079,
+    0.063,
+    0.043,
+    0.029,
+    0.021,
+    0.011,
+    0.007,
+    0.002,
+    0.002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 60,
+   "positions": [
+    0.012,
+    0.063,
+    0.122,
+    0.144,
+    0.14,
+    0.125,
+    0.107,
+    0.083,
+    0.067,
+    0.049,
+    0.033,
+    0.023,
+    0.015,
+    0.009,
+    0.005,
+    0.002,
+    0.001,
+    0,
+    0,
+    0
+   ],
+   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/BOU.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 57.9,
+   "positions": [
+    0.005,
+    0.015,
+    0.044,
+    0.081,
+    0.111,
+    0.128,
+    0.126,
+    0.107,
+    0.104,
+    0.084,
+    0.065,
+    0.047,
+    0.035,
+    0.023,
+    0.013,
+    0.007,
     0.003,
     0.002,
     0.001,
@@ -14311,88 +14372,27 @@
    "club": "https://melvin.me/public/matchday/data/clubs/BOU.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 58.2,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 57.8,
    "positions": [
-    0.01,
-    0.042,
-    0.086,
-    0.111,
-    0.121,
-    0.122,
-    0.115,
-    0.101,
-    0.081,
-    0.067,
-    0.049,
-    0.035,
-    0.025,
-    0.016,
+    0.009,
+    0.038,
+    0.077,
+    0.106,
+    0.123,
+    0.125,
+    0.11,
+    0.103,
+    0.088,
+    0.069,
+    0.051,
+    0.039,
+    0.027,
+    0.018,
     0.009,
     0.005,
     0.002,
     0.001,
-    0.001,
-    0
-   ],
-   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 60,
-   "positions": [
-    0.006,
-    0.032,
-    0.072,
-    0.12,
-    0.143,
-    0.138,
-    0.124,
-    0.102,
-    0.081,
-    0.06,
-    0.045,
-    0.033,
-    0.02,
-    0.011,
-    0.006,
-    0.004,
-    0.002,
-    0.001,
-    0,
-    0
-   ]
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/BRE.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 59.9,
-   "positions": [
-    0.012,
-    0.068,
-    0.118,
-    0.14,
-    0.139,
-    0.125,
-    0.107,
-    0.085,
-    0.065,
-    0.048,
-    0.036,
-    0.024,
-    0.015,
-    0.008,
-    0.005,
-    0.002,
-    0.001,
-    0.001,
     0,
     0
    ],
@@ -14403,28 +14403,28 @@
    "club": "https://melvin.me/public/matchday/data/clubs/AVL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 52.4,
    "positions": [
-    0,
-    0.004,
-    0.015,
-    0.031,
-    0.049,
-    0.066,
-    0.086,
-    0.093,
-    0.11,
-    0.111,
-    0.104,
-    0.095,
-    0.08,
-    0.059,
-    0.042,
-    0.027,
+    0.001,
+    0.005,
     0.016,
-    0.008,
-    0.004,
+    0.028,
+    0.048,
+    0.066,
+    0.084,
+    0.096,
+    0.106,
+    0.112,
+    0.107,
+    0.097,
+    0.075,
+    0.059,
+    0.043,
+    0.029,
+    0.015,
+    0.009,
+    0.003,
     0.001
    ]
   },
@@ -14433,29 +14433,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/AVL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 52.2,
    "positions": [
-    0.001,
-    0.012,
-    0.027,
-    0.045,
-    0.06,
-    0.079,
-    0.089,
-    0.102,
-    0.108,
-    0.104,
-    0.095,
-    0.084,
-    0.067,
-    0.049,
-    0.034,
+    0.002,
+    0.013,
+    0.026,
+    0.043,
+    0.061,
+    0.078,
+    0.09,
+    0.101,
+    0.106,
+    0.105,
+    0.1,
+    0.081,
+    0.066,
+    0.05,
+    0.036,
     0.022,
     0.012,
-    0.006,
-    0.003,
-    0.001
+    0.007,
+    0.002,
+    0
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14464,29 +14464,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/NFO.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 46.8,
    "positions": [
     0,
-    0,
-    0.003,
+    0.001,
+    0.002,
     0.007,
-    0.014,
+    0.015,
     0.025,
-    0.04,
-    0.051,
-    0.071,
-    0.089,
-    0.1,
-    0.109,
-    0.109,
-    0.099,
-    0.093,
+    0.039,
+    0.053,
+    0.068,
+    0.085,
+    0.102,
+    0.118,
+    0.11,
+    0.101,
+    0.088,
     0.07,
-    0.056,
-    0.038,
-    0.019,
-    0.007
+    0.052,
+    0.037,
+    0.02,
+    0.008
    ]
   },
   {
@@ -14494,29 +14494,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/NFO.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 46.6,
    "positions": [
     0,
     0.002,
     0.006,
-    0.012,
-    0.021,
+    0.013,
+    0.022,
     0.034,
     0.047,
-    0.063,
-    0.081,
+    0.061,
+    0.077,
+    0.093,
+    0.109,
+    0.109,
+    0.103,
     0.092,
-    0.102,
-    0.106,
-    0.1,
-    0.095,
-    0.08,
-    0.063,
-    0.047,
-    0.03,
-    0.015,
-    0.004
+    0.078,
+    0.06,
+    0.045,
+    0.029,
+    0.016,
+    0.005
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14525,29 +14525,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/MUN.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 44.1,
    "positions": [
     0,
     0,
     0.001,
     0.004,
-    0.006,
+    0.007,
     0.013,
     0.023,
     0.033,
-    0.05,
-    0.063,
-    0.085,
-    0.1,
-    0.105,
-    0.116,
-    0.108,
-    0.094,
-    0.079,
-    0.06,
-    0.041,
-    0.02
+    0.049,
+    0.064,
+    0.082,
+    0.099,
+    0.111,
+    0.114,
+    0.112,
+    0.097,
+    0.078,
+    0.057,
+    0.036,
+    0.021
    ]
   },
   {
@@ -14555,29 +14555,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/MUN.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 44,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 44.1,
    "positions": [
     0,
-    0,
+    0.001,
     0.003,
     0.006,
     0.011,
     0.02,
     0.03,
-    0.044,
-    0.057,
-    0.076,
-    0.092,
-    0.099,
-    0.107,
-    0.108,
-    0.098,
-    0.085,
-    0.068,
-    0.05,
-    0.032,
-    0.013
+    0.043,
+    0.058,
+    0.073,
+    0.09,
+    0.103,
+    0.11,
+    0.11,
+    0.102,
+    0.086,
+    0.066,
+    0.047,
+    0.029,
+    0.014
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14586,29 +14586,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/FUL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 42.1,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 42.3,
    "positions": [
     0,
     0,
     0.001,
     0.002,
-    0.005,
+    0.006,
     0.009,
-    0.013,
-    0.023,
-    0.035,
-    0.053,
-    0.065,
-    0.081,
-    0.104,
+    0.016,
+    0.027,
+    0.034,
+    0.051,
+    0.064,
+    0.088,
+    0.108,
+    0.113,
     0.121,
-    0.12,
     0.117,
-    0.098,
-    0.079,
-    0.053,
-    0.023
+    0.095,
+    0.076,
+    0.048,
+    0.026
    ]
   },
   {
@@ -14616,29 +14616,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/FUL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 42,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 42.2,
    "positions": [
     0,
-    0.001,
+    0,
     0.002,
-    0.004,
+    0.005,
     0.008,
-    0.012,
-    0.02,
+    0.014,
+    0.023,
     0.03,
     0.045,
-    0.059,
-    0.072,
-    0.09,
-    0.109,
-    0.118,
-    0.114,
-    0.106,
-    0.087,
-    0.068,
-    0.041,
-    0.016
+    0.057,
+    0.076,
+    0.096,
+    0.107,
+    0.113,
+    0.115,
+    0.105,
+    0.085,
+    0.063,
+    0.038,
+    0.018
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14647,28 +14647,28 @@
    "club": "https://melvin.me/public/matchday/data/clubs/NEW.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 49,
    "positions": [
     0,
     0.001,
     0.004,
-    0.013,
-    0.024,
-    0.038,
-    0.05,
-    0.068,
-    0.089,
-    0.101,
-    0.106,
-    0.114,
-    0.105,
-    0.093,
-    0.072,
+    0.011,
+    0.026,
+    0.034,
     0.053,
-    0.035,
-    0.021,
-    0.01,
+    0.071,
+    0.087,
+    0.098,
+    0.111,
+    0.115,
+    0.104,
+    0.093,
+    0.07,
+    0.055,
+    0.037,
+    0.02,
+    0.008,
     0.002
    ]
   },
@@ -14677,28 +14677,28 @@
    "club": "https://melvin.me/public/matchday/data/clubs/NEW.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 48.9,
    "positions": [
     0,
-    0.004,
-    0.011,
-    0.022,
-    0.034,
+    0.003,
+    0.01,
+    0.023,
+    0.032,
     0.047,
-    0.061,
-    0.081,
-    0.095,
-    0.102,
-    0.106,
+    0.065,
+    0.08,
+    0.093,
+    0.103,
+    0.11,
     0.105,
-    0.096,
+    0.094,
     0.079,
-    0.061,
-    0.043,
+    0.06,
+    0.045,
     0.028,
-    0.016,
-    0.007,
+    0.015,
+    0.006,
     0.001
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
@@ -14708,28 +14708,28 @@
    "club": "https://melvin.me/public/matchday/data/clubs/EVE.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 46.7,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 46.8,
    "positions": [
     0,
     0.001,
-    0.003,
-    0.008,
+    0.002,
+    0.009,
     0.014,
     0.025,
-    0.035,
-    0.051,
-    0.062,
-    0.081,
-    0.101,
-    0.107,
-    0.115,
-    0.109,
-    0.097,
-    0.076,
-    0.06,
-    0.034,
-    0.018,
+    0.039,
+    0.046,
+    0.068,
+    0.079,
+    0.1,
+    0.11,
+    0.112,
+    0.113,
+    0.092,
+    0.077,
+    0.058,
+    0.032,
+    0.019,
     0.005
    ]
   },
@@ -14738,29 +14738,29 @@
    "club": "https://melvin.me/public/matchday/data/clubs/EVE.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 46.6,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 46.7,
    "positions": [
     0,
     0.002,
-    0.006,
+    0.007,
     0.013,
     0.022,
-    0.032,
-    0.046,
-    0.057,
+    0.035,
+    0.044,
+    0.059,
     0.073,
-    0.089,
-    0.103,
-    0.108,
-    0.108,
-    0.1,
-    0.085,
+    0.091,
+    0.102,
+    0.107,
+    0.11,
+    0.098,
+    0.082,
     0.066,
-    0.047,
+    0.045,
     0.026,
     0.013,
-    0.004
+    0.003
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14769,8 +14769,8 @@
    "club": "https://melvin.me/public/matchday/data/clubs/SUN.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 38.8,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 38.4,
    "positions": [
     0,
     0,
@@ -14779,19 +14779,19 @@
     0.001,
     0.003,
     0.006,
-    0.01,
-    0.017,
-    0.026,
-    0.04,
-    0.052,
-    0.076,
-    0.095,
-    0.11,
-    0.129,
-    0.14,
-    0.121,
-    0.103,
-    0.07
+    0.008,
+    0.016,
+    0.024,
+    0.033,
+    0.049,
+    0.073,
+    0.088,
+    0.112,
+    0.135,
+    0.133,
+    0.127,
+    0.113,
+    0.079
    ]
   },
   {
@@ -14799,8 +14799,8 @@
    "club": "https://melvin.me/public/matchday/data/clubs/SUN.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 38.8,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 38.3,
    "positions": [
     0,
     0,
@@ -14809,19 +14809,19 @@
     0.002,
     0.005,
     0.008,
-    0.015,
-    0.023,
-    0.034,
-    0.046,
-    0.065,
-    0.083,
-    0.101,
-    0.115,
-    0.129,
-    0.127,
-    0.11,
-    0.088,
-    0.047
+    0.013,
+    0.021,
+    0.029,
+    0.042,
+    0.061,
+    0.079,
+    0.097,
+    0.12,
+    0.13,
+    0.126,
+    0.117,
+    0.096,
+    0.053
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -14830,7 +14830,7 @@
    "club": "https://melvin.me/public/matchday/data/clubs/CRY.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 30.4,
    "positions": [
     0,
@@ -14840,19 +14840,19 @@
     0,
     0,
     0,
-    0,
+    0.001,
     0.001,
     0.003,
     0.005,
     0.009,
-    0.014,
-    0.028,
-    0.044,
-    0.063,
-    0.096,
-    0.148,
+    0.016,
+    0.026,
+    0.041,
+    0.064,
+    0.098,
+    0.149,
     0.217,
-    0.372
+    0.371
    ]
   },
   {
@@ -14860,7 +14860,7 @@
    "club": "https://melvin.me/public/matchday/data/clubs/CRY.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 30.4,
    "positions": [
     0,
@@ -14869,94 +14869,31 @@
     0,
     0,
     0,
-    0,
-    0.001,
-    0.002,
-    0.004,
-    0.008,
-    0.011,
-    0.021,
-    0.034,
-    0.052,
-    0.076,
-    0.113,
-    0.166,
-    0.247,
-    0.262
-   ],
-   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/COV.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 34.2,
-   "positions": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0.001,
-    0.002,
-    0.002,
-    0.006,
-    0.008,
-    0.011,
-    0.021,
-    0.031,
-    0.048,
-    0.071,
-    0.099,
-    0.134,
-    0.179,
-    0.215,
-    0.175
-   ]
-  },
-  {
-   "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/COV.jsonld#this",
-   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
-   "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 34.2,
-   "positions": [
-    0,
-    0,
-    0,
-    0,
     0.001,
     0.001,
-    0.002,
+    0.003,
     0.004,
     0.007,
-    0.009,
-    0.017,
-    0.026,
-    0.039,
-    0.058,
-    0.082,
-    0.112,
-    0.147,
-    0.184,
-    0.19,
-    0.12
+    0.013,
+    0.021,
+    0.033,
+    0.051,
+    0.077,
+    0.115,
+    0.167,
+    0.248,
+    0.26
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
   {
    "@type": "SeasonProjection",
-   "club": "https://melvin.me/public/matchday/data/clubs/IPS.jsonld#this",
+   "club": "https://melvin.me/public/matchday/data/clubs/COV.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 31.8,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 34.3,
    "positions": [
-    0,
-    0,
     0,
     0,
     0,
@@ -14964,25 +14901,58 @@
     0,
     0.001,
     0.002,
-    0.003,
+    0.002,
+    0.004,
     0.007,
     0.012,
-    0.017,
-    0.03,
+    0.02,
+    0.033,
     0.049,
-    0.078,
-    0.118,
-    0.168,
-    0.23,
-    0.283
+    0.071,
+    0.094,
+    0.141,
+    0.183,
+    0.208,
+    0.172
    ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/COV.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 34.3,
+   "positions": [
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0.001,
+    0.002,
+    0.004,
+    0.006,
+    0.01,
+    0.016,
+    0.027,
+    0.04,
+    0.058,
+    0.081,
+    0.112,
+    0.154,
+    0.185,
+    0.186,
+    0.116
+   ],
+   "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
   {
    "@type": "SeasonProjection",
    "club": "https://melvin.me/public/matchday/data/clubs/IPS.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 31.8,
    "positions": [
     0,
@@ -14992,19 +14962,49 @@
     0,
     0,
     0.001,
-    0.002,
+    0.001,
+    0.001,
     0.003,
     0.006,
-    0.01,
-    0.015,
-    0.025,
-    0.038,
+    0.012,
+    0.019,
+    0.033,
+    0.051,
+    0.077,
+    0.117,
+    0.168,
+    0.236,
+    0.274
+   ]
+  },
+  {
+   "@type": "SeasonProjection",
+   "club": "https://melvin.me/public/matchday/data/clubs/IPS.jsonld#this",
+   "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
+   "model": "#model",
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 31.8,
+   "positions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0.001,
+    0.003,
+    0.005,
+    0.009,
+    0.016,
+    0.026,
+    0.042,
     0.061,
     0.093,
-    0.135,
+    0.134,
     0.184,
-    0.232,
-    0.196
+    0.233,
+    0.191
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   },
@@ -15013,7 +15013,7 @@
    "club": "https://melvin.me/public/matchday/data/clubs/HUL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
+   "issued": "2026-12-11T07:01:06.295Z",
    "expectedPoints": 39.1,
    "positions": [
     0,
@@ -15021,20 +15021,20 @@
     0,
     0,
     0.001,
-    0.003,
+    0.002,
     0.004,
     0.008,
-    0.012,
-    0.019,
-    0.033,
-    0.054,
+    0.013,
+    0.023,
+    0.034,
+    0.049,
     0.073,
     0.096,
-    0.127,
-    0.155,
-    0.151,
-    0.136,
-    0.087,
+    0.13,
+    0.146,
+    0.156,
+    0.134,
+    0.089,
     0.041
    ]
   },
@@ -15043,8 +15043,8 @@
    "club": "https://melvin.me/public/matchday/data/clubs/HUL.jsonld#this",
    "season": "https://melvin.me/public/matchday/data/seasons/2026-27.jsonld#this",
    "model": "#model",
-   "issued": "2026-12-10T07:01:06.871Z",
-   "expectedPoints": 39.1,
+   "issued": "2026-12-11T07:01:06.295Z",
+   "expectedPoints": 39,
    "positions": [
     0,
     0,
@@ -15053,19 +15053,19 @@
     0.002,
     0.003,
     0.007,
-    0.011,
-    0.016,
-    0.027,
-    0.045,
-    0.064,
-    0.084,
-    0.108,
-    0.137,
-    0.149,
-    0.139,
-    0.113,
-    0.068,
-    0.026
+    0.012,
+    0.019,
+    0.03,
+    0.042,
+    0.062,
+    0.082,
+    0.11,
+    0.135,
+    0.146,
+    0.142,
+    0.111,
+    0.069,
+    0.027
    ],
    "scenario": "City sanction: An independent commission found Manchester City guilty of almost all of the Premier League's 115 charges in September 2026; no sanction has been set and City say they will appeal."
   }

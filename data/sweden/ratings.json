@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.067Z",
+ "updated": "2026-12-11T07:01:12.482Z",
  "league": "sweden",
  "name": "Allsvenskan",
  "through": "2026-11-29",
@@ -57,8 +57,8 @@
    "name": "Hammarby",
    "slug": "hammarby",
    "div": "top",
-   "elo": 1802,
-   "change30": 64,
+   "elo": 1801,
+   "change30": 63,
    "played": 23,
    "form": [
     {
@@ -170,8 +170,8 @@
    "name": "Djurgarden",
    "slug": "djurgarden",
    "div": "top",
-   "elo": 1619,
-   "change30": -44,
+   "elo": 1618,
+   "change30": -45,
    "played": 21,
    "form": [
     {
@@ -283,8 +283,8 @@
    "name": "Hacken",
    "slug": "hacken",
    "div": "top",
-   "elo": 1619,
-   "change30": 17,
+   "elo": 1618,
+   "change30": 16,
    "played": 20,
    "form": [
     {
@@ -396,8 +396,8 @@
    "name": "Sirius",
    "slug": "sirius",
    "div": "top",
-   "elo": 1604,
-   "change30": 49,
+   "elo": 1603,
+   "change30": 48,
    "played": 20,
    "form": [
     {
@@ -509,8 +509,8 @@
    "name": "Malmo FF",
    "slug": "malmo-ff",
    "div": "top",
-   "elo": 1538,
-   "change30": 27,
+   "elo": 1537,
+   "change30": 26,
    "played": 20,
    "form": [
     {
@@ -622,8 +622,8 @@
    "name": "Elfsborg",
    "slug": "elfsborg",
    "div": "top",
-   "elo": 1517,
-   "change30": -10,
+   "elo": 1516,
+   "change30": -11,
    "played": 19,
    "form": [
     {
@@ -735,8 +735,8 @@
    "name": "GAIS",
    "slug": "gais",
    "div": "top",
-   "elo": 1467,
-   "change30": -28,
+   "elo": 1466,
+   "change30": -29,
    "played": 21,
    "form": [
     {
@@ -848,8 +848,8 @@
    "name": "Goteborg",
    "slug": "goteborg",
    "div": "top",
-   "elo": 1442,
-   "change30": -67,
+   "elo": 1441,
+   "change30": -68,
    "played": 24,
    "form": [
     {
@@ -961,8 +961,8 @@
    "name": "Kalmar",
    "slug": "kalmar",
    "div": "top",
-   "elo": 1441,
-   "change30": -43,
+   "elo": 1440,
+   "change30": -44,
    "played": 20,
    "form": [
     {
@@ -1074,8 +1074,8 @@
    "name": "Vasteras SK",
    "slug": "vasteras-sk",
    "div": "top",
-   "elo": 1437,
-   "change30": 26,
+   "elo": 1435,
+   "change30": 24,
    "played": 20,
    "form": [
     {
@@ -1187,8 +1187,8 @@
    "name": "Halmstad",
    "slug": "halmstad",
    "div": "top",
-   "elo": 1403,
-   "change30": 128,
+   "elo": 1402,
+   "change30": 127,
    "played": 20,
    "form": [
     {
@@ -1300,8 +1300,8 @@
    "name": "AIK",
    "slug": "aik",
    "div": "top",
-   "elo": 1370,
-   "change30": -27,
+   "elo": 1369,
+   "change30": -28,
    "played": 20,
    "form": [
     {
@@ -1413,8 +1413,8 @@
    "name": "Brommapojkarna",
    "slug": "brommapojkarna",
    "div": "top",
-   "elo": 1354,
-   "change30": -19,
+   "elo": 1353,
+   "change30": -20,
    "played": 20,
    "form": [
     {
@@ -1526,8 +1526,8 @@
    "name": "Degerfors",
    "slug": "degerfors",
    "div": "top",
-   "elo": 1350,
-   "change30": 16,
+   "elo": 1349,
+   "change30": 15,
    "played": 20,
    "form": [
     {
@@ -1639,9 +1639,9 @@
    "name": "Mjallby",
    "slug": "mjallby",
    "div": "top",
-   "elo": 1318,
-   "change30": -91,
-   "played": 30,
+   "elo": 1312,
+   "change30": -97,
+   "played": 31,
    "form": [
     {
      "r": "W",
@@ -1690,7 +1690,6 @@
     }
    ],
    "spark": [
-    1464,
     1458,
     1440,
     1423,
@@ -1709,7 +1708,8 @@
     1399,
     1406,
     1399,
-    1318
+    1318,
+    1312
    ],
    "rank": 15,
    "table": {
@@ -1752,8 +1752,8 @@
    "name": "Orgryte",
    "slug": "orgryte",
    "div": "top",
-   "elo": 1310,
-   "change30": 25,
+   "elo": 1309,
+   "change30": 24,
    "played": 20,
    "form": [
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:12.490Z",
+ "updated": "2026-12-11T07:01:11.899Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-11-29",
@@ -139,9 +139,9 @@
    "name": "Union Saint-Gilloise",
    "slug": "st-gilloise",
    "div": "top",
-   "elo": 1883,
-   "change30": 38,
-   "played": 20,
+   "elo": 1884,
+   "change30": 39,
+   "played": 21,
    "form": [
     {
      "r": "W",
@@ -190,7 +190,6 @@
     }
    ],
    "spark": [
-    1804,
     1837,
     1840,
     1826,
@@ -209,7 +208,8 @@
     1874,
     1882,
     1876,
-    1884
+    1884,
+    1879
    ],
    "rank": 2,
    "table": {
@@ -228,9 +228,9 @@
    "name": "Anderlecht",
    "slug": "anderlecht",
    "div": "top",
-   "elo": 1782,
-   "change30": 59,
-   "played": 24,
+   "elo": 1762,
+   "change30": 39,
+   "played": 25,
    "form": [
     {
      "r": "L",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1712,
     1669,
     1681,
     1687,
@@ -298,7 +297,8 @@
     1780,
     1758,
     1763,
-    1783
+    1783,
+    1757
    ],
    "rank": 3,
    "table": {
@@ -317,8 +317,8 @@
    "name": "Genk",
    "slug": "genk",
    "div": "top",
-   "elo": 1739,
-   "change30": -5,
+   "elo": 1740,
+   "change30": -4,
    "played": 13,
    "form": [
     {
@@ -406,9 +406,9 @@
    "name": "Sint-Truiden",
    "slug": "st-truiden",
    "div": "top",
-   "elo": 1693,
-   "change30": 26,
-   "played": 19,
+   "elo": 1708,
+   "change30": 41,
+   "played": 20,
    "form": [
     {
      "r": "L",
@@ -457,7 +457,6 @@
     }
    ],
    "spark": [
-    1619,
     1637,
     1651,
     1657,
@@ -476,7 +475,8 @@
     1687,
     1685,
     1695,
-    1694
+    1694,
+    1707
    ],
    "rank": 5,
    "table": {
@@ -491,12 +491,101 @@
    }
   },
   {
+   "club": "Gent",
+   "name": "Gent",
+   "slug": "gent",
+   "div": "top",
+   "elo": 1693,
+   "change30": -41,
+   "played": 24,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Anderlecht",
+     "oppSlug": "anderlecht",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-10-25"
+    },
+    {
+     "r": "L",
+     "opp": "Lommel SK",
+     "oppSlug": "lommel-sk",
+     "gf": 0,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-01"
+    },
+    {
+     "r": "W",
+     "opp": "Kortrijk",
+     "oppSlug": "kortrijk",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "L",
+     "opp": "Beveren",
+     "oppSlug": "beveren",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Union Saint-Gilloise",
+     "oppSlug": "st-gilloise",
+     "gf": 1,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-29"
+    }
+   ],
+   "spark": [
+    1681,
+    1698,
+    1691,
+    1702,
+    1698,
+    1694,
+    1706,
+    1717,
+    1723,
+    1718,
+    1728,
+    1723,
+    1734,
+    1711,
+    1712,
+    1704,
+    1700,
+    1693,
+    1688,
+    1693
+   ],
+   "rank": 6,
+   "table": {
+    "pos": 4,
+    "p": 13,
+    "w": 9,
+    "d": 1,
+    "l": 3,
+    "gf": 21,
+    "ga": 10,
+    "pts": 28
+   }
+  },
+  {
    "club": "Charleroi",
    "name": "Charleroi",
    "slug": "charleroi",
    "div": "top",
-   "elo": 1691,
-   "change30": -3,
+   "elo": 1692,
+   "change30": -2,
    "played": 13,
    "form": [
     {
@@ -567,7 +656,7 @@
     1714,
     1693
    ],
-   "rank": 6,
+   "rank": 7,
    "table": {
     "pos": 3,
     "p": 13,
@@ -577,95 +666,6 @@
     "gf": 28,
     "ga": 15,
     "pts": 29
-   }
-  },
-  {
-   "club": "Gent",
-   "name": "Gent",
-   "slug": "gent",
-   "div": "top",
-   "elo": 1687,
-   "change30": -47,
-   "played": 23,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Anderlecht",
-     "oppSlug": "anderlecht",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-10-25"
-    },
-    {
-     "r": "L",
-     "opp": "Lommel SK",
-     "oppSlug": "lommel-sk",
-     "gf": 0,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Kortrijk",
-     "oppSlug": "kortrijk",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "L",
-     "opp": "Beveren",
-     "oppSlug": "beveren",
-     "gf": 0,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Union Saint-Gilloise",
-     "oppSlug": "st-gilloise",
-     "gf": 1,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-29"
-    }
-   ],
-   "spark": [
-    1686,
-    1681,
-    1698,
-    1691,
-    1702,
-    1698,
-    1694,
-    1706,
-    1717,
-    1723,
-    1718,
-    1728,
-    1723,
-    1734,
-    1711,
-    1712,
-    1704,
-    1700,
-    1693,
-    1688
-   ],
-   "rank": 7,
-   "table": {
-    "pos": 4,
-    "p": 13,
-    "w": 9,
-    "d": 1,
-    "l": 3,
-    "gf": 21,
-    "ga": 10,
-    "pts": 28
    }
   },
   {
@@ -762,8 +762,8 @@
    "name": "Cercle Brugge",
    "slug": "cercle-brugge",
    "div": "top",
-   "elo": 1628,
-   "change30": 33,
+   "elo": 1629,
+   "change30": 34,
    "played": 13,
    "form": [
     {
@@ -851,8 +851,8 @@
    "name": "Waregem",
    "slug": "waregem",
    "div": "top",
-   "elo": 1614,
-   "change30": 3,
+   "elo": 1615,
+   "change30": 4,
    "played": 13,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "Beveren",
    "slug": "beveren",
    "div": "top",
-   "elo": 1582,
-   "change30": 9,
+   "elo": 1583,
+   "change30": 10,
    "played": 13,
    "form": [
     {
@@ -1207,8 +1207,8 @@
    "name": "Antwerp",
    "slug": "antwerp",
    "div": "top",
-   "elo": 1565,
-   "change30": -23,
+   "elo": 1566,
+   "change30": -22,
    "played": 13,
    "form": [
     {
@@ -1296,8 +1296,8 @@
    "name": "Mechelen",
    "slug": "mechelen",
    "div": "top",
-   "elo": 1559,
-   "change30": 13,
+   "elo": 1560,
+   "change30": 14,
    "played": 13,
    "form": [
     {
@@ -1385,8 +1385,8 @@
    "name": "RAAL La Louviere",
    "slug": "raal-la-louviere",
    "div": "top",
-   "elo": 1540,
-   "change30": -3,
+   "elo": 1541,
+   "change30": -2,
    "played": 13,
    "form": [
     {
@@ -1563,8 +1563,8 @@
    "name": "Lommel SK",
    "slug": "lommel-sk",
    "div": "top",
-   "elo": 1491,
-   "change30": -33,
+   "elo": 1492,
+   "change30": -32,
    "played": 13,
    "form": [
     {

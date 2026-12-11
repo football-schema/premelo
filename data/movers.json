@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.542Z",
+ "updated": "2026-12-11T07:01:12.953Z",
  "up": [
   {
    "league": "ireland",
@@ -14,72 +14,72 @@
    "leagueName": "Allsvenskan",
    "slug": "halmstad",
    "name": "Halmstad",
-   "elo": 1403,
-   "change": 79
+   "elo": 1402,
+   "change": 78
   },
   {
    "league": "sweden",
    "leagueName": "Allsvenskan",
    "slug": "hammarby",
    "name": "Hammarby",
-   "elo": 1802,
-   "change": 54
-  },
-  {
-   "league": "finland",
-   "leagueName": "Veikkausliiga",
-   "slug": "inter-turku",
-   "name": "Inter Turku",
-   "elo": 1542,
-   "change": 48
+   "elo": 1801,
+   "change": 53
   },
   {
    "league": "norway",
    "leagueName": "Eliteserien",
    "slug": "viking",
    "name": "Viking",
-   "elo": 1781,
-   "change": 44
+   "elo": 1785,
+   "change": 48
+  },
+  {
+   "league": "finland",
+   "leagueName": "Veikkausliiga",
+   "slug": "inter-turku",
+   "name": "Inter Turku",
+   "elo": 1540,
+   "change": 46
   },
   {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "hjk",
    "name": "HJK",
-   "elo": 1552,
-   "change": 43
-  },
-  {
-   "league": "ligue1",
-   "leagueName": "Ligue 1",
-   "slug": "lens",
-   "name": "Lens",
-   "elo": 1832,
-   "change": 37
+   "elo": 1550,
+   "change": 41
   },
   {
    "league": "poland",
    "leagueName": "Ekstraklasa",
    "slug": "pogon-szczecin",
    "name": "Pogon Szczecin",
-   "elo": 1574,
-   "change": 36
+   "elo": 1577,
+   "change": 39
   },
   {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "fenerbahce",
-   "name": "Fenerbahçe",
-   "elo": 1850,
-   "change": 33
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "paderborn",
+   "name": "Paderborn",
+   "elo": 1710,
+   "change": 38
+  },
+  {
+   "league": "ligue1",
+   "leagueName": "Ligue 1",
+   "slug": "lens",
+   "name": "Lens",
+   "elo": 1833,
+   "change": 38
   },
   {
    "league": "laliga",
    "leagueName": "La Liga",
    "slug": "real-madrid",
    "name": "Real Madrid",
-   "elo": 2158,
-   "change": 31
+   "elo": 2160,
+   "change": 33
   }
  ],
  "down": [
@@ -88,40 +88,32 @@
    "leagueName": "Allsvenskan",
    "slug": "mjallby",
    "name": "Mjallby",
-   "elo": 1318,
-   "change": -88
+   "elo": 1312,
+   "change": -94
   },
   {
    "league": "bundesliga",
    "leagueName": "Bundesliga",
    "slug": "bayern-munich",
    "name": "Bayern Munich",
-   "elo": 2029,
-   "change": -67
-  },
-  {
-   "league": "sweden",
-   "leagueName": "Allsvenskan",
-   "slug": "goteborg",
-   "name": "Goteborg",
-   "elo": 1442,
-   "change": -49
+   "elo": 2038,
+   "change": -58
   },
   {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "kups",
    "name": "KuPS",
-   "elo": 1387,
-   "change": -45
+   "elo": 1377,
+   "change": -55
   },
   {
-   "league": "norway",
-   "leagueName": "Eliteserien",
-   "slug": "molde",
-   "name": "Molde",
-   "elo": 1586,
-   "change": -44
+   "league": "sweden",
+   "leagueName": "Allsvenskan",
+   "slug": "goteborg",
+   "name": "Goteborg",
+   "elo": 1441,
+   "change": -50
   },
   {
    "league": "proleague",
@@ -132,36 +124,44 @@
    "change": -42
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "stuttgart",
-   "name": "VfB Stuttgart",
-   "elo": 1822,
-   "change": -42
-  },
-  {
    "league": "norway",
    "leagueName": "Eliteserien",
-   "slug": "lillestrom",
-   "name": "Lillestrom",
-   "elo": 1494,
-   "change": -38
+   "slug": "molde",
+   "name": "Molde",
+   "elo": 1590,
+   "change": -40
   },
   {
-   "league": "poland",
-   "leagueName": "Ekstraklasa",
-   "slug": "gornik-zabrze",
-   "name": "Gornik Zabrze",
-   "elo": 1668,
-   "change": -36
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "bournemouth",
+   "name": "AFC Bournemouth",
+   "elo": 1948,
+   "change": -38
   },
   {
    "league": "superlig",
    "leagueName": "Süper Lig",
    "slug": "buyuksehyr",
    "name": "İstanbul Başakşehir",
-   "elo": 1631,
-   "change": -34
+   "elo": 1629,
+   "change": -36
+  },
+  {
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "liverpool",
+   "name": "Liverpool",
+   "elo": 2066,
+   "change": -35
+  },
+  {
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "arsenal",
+   "name": "Arsenal",
+   "elo": 2116,
+   "change": -35
   }
  ]
 }

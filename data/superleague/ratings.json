@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.014Z",
+ "updated": "2026-12-11T07:01:12.429Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-07",
@@ -50,9 +50,9 @@
    "name": "Panathinaikos",
    "slug": "panathinaikos",
    "div": "top",
-   "elo": 1794,
-   "change30": 11,
-   "played": 23,
+   "elo": 1787,
+   "change30": 4,
+   "played": 24,
    "form": [
     {
      "r": "W",
@@ -101,7 +101,6 @@
     }
    ],
    "spark": [
-    1565,
     1562,
     1565,
     1635,
@@ -120,7 +119,8 @@
     1801,
     1791,
     1788,
-    1794
+    1794,
+    1787
    ],
    "rank": 1,
    "table": {
@@ -139,8 +139,8 @@
    "name": "AEK Athens",
    "slug": "aek",
    "div": "top",
-   "elo": 1770,
-   "change30": 10,
+   "elo": 1767,
+   "change30": 7,
    "played": 19,
    "form": [
     {
@@ -228,9 +228,9 @@
    "name": "Olympiacos",
    "slug": "olympiakos",
    "div": "top",
-   "elo": 1768,
-   "change30": -7,
-   "played": 19,
+   "elo": 1762,
+   "change30": -13,
+   "played": 20,
    "form": [
     {
      "r": "W",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1821,
     1820,
     1815,
     1813,
@@ -298,7 +297,8 @@
     1794,
     1783,
     1764,
-    1768
+    1768,
+    1764
    ],
    "rank": 3,
    "table": {
@@ -317,8 +317,8 @@
    "name": "PAOK",
    "slug": "paok",
    "div": "top",
-   "elo": 1660,
-   "change30": -8,
+   "elo": 1657,
+   "change30": -11,
    "played": 19,
    "form": [
     {
@@ -406,8 +406,8 @@
    "name": "Aris Thessaloniki",
    "slug": "aris",
    "div": "top",
-   "elo": 1529,
-   "change30": -10,
+   "elo": 1527,
+   "change30": -12,
    "played": 13,
    "form": [
     {
@@ -495,8 +495,8 @@
    "name": "Atromitos",
    "slug": "atromitos",
    "div": "top",
-   "elo": 1437,
-   "change30": 11,
+   "elo": 1435,
+   "change30": 9,
    "played": 12,
    "form": [
     {
@@ -584,8 +584,8 @@
    "name": "Kifisia",
    "slug": "kifisia",
    "div": "top",
-   "elo": 1435,
-   "change30": -4,
+   "elo": 1432,
+   "change30": -7,
    "played": 13,
    "form": [
     {
@@ -673,9 +673,9 @@
    "name": "OFI",
    "slug": "ofi-crete",
    "div": "top",
-   "elo": 1419,
-   "change30": -51,
-   "played": 20,
+   "elo": 1416,
+   "change30": -54,
+   "played": 21,
    "form": [
     {
      "r": "W",
@@ -724,7 +724,6 @@
     }
    ],
    "spark": [
-    1397,
     1381,
     1407,
     1407,
@@ -743,7 +742,8 @@
     1443,
     1433,
     1422,
-    1420
+    1420,
+    1418
    ],
    "rank": 8,
    "table": {
@@ -762,8 +762,8 @@
    "name": "Levadiakos",
    "slug": "levadiakos",
    "div": "top",
-   "elo": 1402,
-   "change30": 23,
+   "elo": 1400,
+   "change30": 21,
    "played": 13,
    "form": [
     {
@@ -851,8 +851,8 @@
    "name": "Asteras Tripolis",
    "slug": "asteras-tripolis",
    "div": "top",
-   "elo": 1383,
-   "change30": -21,
+   "elo": 1381,
+   "change30": -23,
    "played": 13,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "Iraklis",
    "slug": "iraklis",
    "div": "top",
-   "elo": 1366,
-   "change30": 7,
+   "elo": 1364,
+   "change30": 5,
    "played": 13,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "Kalamata",
    "slug": "kalamata",
    "div": "top",
-   "elo": 1345,
-   "change30": -22,
+   "elo": 1343,
+   "change30": -24,
    "played": 13,
    "form": [
     {
@@ -1118,8 +1118,8 @@
    "name": "Volos NFC",
    "slug": "volos-nfc",
    "div": "top",
-   "elo": 1311,
-   "change30": -6,
+   "elo": 1309,
+   "change30": -8,
    "played": 13,
    "form": [
     {
@@ -1207,8 +1207,8 @@
    "name": "Panetolikos",
    "slug": "panetolikos",
    "div": "top",
-   "elo": 1303,
-   "change30": -14,
+   "elo": 1301,
+   "change30": -16,
    "played": 13,
    "form": [
     {

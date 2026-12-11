@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.021Z",
+ "updated": "2026-12-11T07:01:12.436Z",
  "league": "switzerland",
  "name": "Swiss Super League",
  "through": "2026-12-06",
@@ -50,8 +50,8 @@
    "name": "Young Boys",
    "slug": "young-boys",
    "div": "top",
-   "elo": 1708,
-   "change30": 7,
+   "elo": 1707,
+   "change30": 6,
    "played": 16,
    "form": [
     {
@@ -228,9 +228,9 @@
    "name": "Lugano",
    "slug": "lugano",
    "div": "top",
-   "elo": 1628,
-   "change30": -53,
-   "played": 26,
+   "elo": 1632,
+   "change30": -49,
+   "played": 27,
    "form": [
     {
      "r": "W",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1645,
     1650,
     1645,
     1649,
@@ -298,7 +297,8 @@
     1671,
     1653,
     1634,
-    1628
+    1628,
+    1633
    ],
    "rank": 3,
    "table": {
@@ -584,9 +584,9 @@
    "name": "Thun",
    "slug": "thun",
    "div": "top",
-   "elo": 1520,
-   "change30": 4,
-   "played": 26,
+   "elo": 1514,
+   "change30": -2,
+   "played": 27,
    "form": [
     {
      "r": "W",
@@ -635,7 +635,6 @@
     }
    ],
    "spark": [
-    1531,
     1521,
     1518,
     1527,
@@ -654,7 +653,8 @@
     1507,
     1502,
     1516,
-    1520
+    1520,
+    1514
    ],
    "rank": 7,
    "table": {
@@ -673,8 +673,8 @@
    "name": "Basel",
    "slug": "basel",
    "div": "top",
-   "elo": 1513,
-   "change30": -1,
+   "elo": 1512,
+   "change30": -2,
    "played": 16,
    "form": [
     {
@@ -762,8 +762,8 @@
    "name": "Zurich",
    "slug": "zurich",
    "div": "top",
-   "elo": 1502,
-   "change30": 9,
+   "elo": 1501,
+   "change30": 8,
    "played": 16,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "Vaduz",
    "slug": "vaduz",
    "div": "top",
-   "elo": 1455,
-   "change30": -38,
+   "elo": 1454,
+   "change30": -39,
    "played": 16,
    "form": [
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.485Z",
+ "updated": "2026-12-11T07:01:12.894Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-12-07",
@@ -50,9 +50,9 @@
    "name": "Univ. Craiova",
    "slug": "univ-craiova",
    "div": "top",
-   "elo": 1708,
-   "change30": -14,
-   "played": 30,
+   "elo": 1719,
+   "change30": -3,
+   "played": 31,
    "form": [
     {
      "r": "W",
@@ -101,7 +101,6 @@
     }
    ],
    "spark": [
-    1607,
     1601,
     1602,
     1590,
@@ -120,7 +119,8 @@
     1731,
     1726,
     1723,
-    1708
+    1708,
+    1719
    ],
    "rank": 1,
    "table": {
@@ -139,8 +139,8 @@
    "name": "Dinamo Bucuresti",
    "slug": "dinamo-bucuresti",
    "div": "top",
-   "elo": 1618,
-   "change30": -18,
+   "elo": 1620,
+   "change30": -16,
    "played": 18,
    "form": [
     {
@@ -228,8 +228,8 @@
    "name": "FCSB",
    "slug": "fcsb",
    "div": "top",
-   "elo": 1610,
-   "change30": 28,
+   "elo": 1612,
+   "change30": 30,
    "played": 20,
    "form": [
     {
@@ -317,8 +317,8 @@
    "name": "FC Rapid Bucuresti",
    "slug": "fc-rapid-bucuresti",
    "div": "top",
-   "elo": 1566,
-   "change30": -8,
+   "elo": 1568,
+   "change30": -6,
    "played": 18,
    "form": [
     {
@@ -406,8 +406,8 @@
    "name": "U. Cluj",
    "slug": "u-cluj",
    "div": "top",
-   "elo": 1520,
-   "change30": -12,
+   "elo": 1522,
+   "change30": -10,
    "played": 22,
    "form": [
     {
@@ -495,8 +495,8 @@
    "name": "Corvinul",
    "slug": "corvinul",
    "div": "top",
-   "elo": 1492,
-   "change30": 47,
+   "elo": 1494,
+   "change30": 49,
    "played": 18,
    "form": [
     {
@@ -584,8 +584,8 @@
    "name": "Otelul",
    "slug": "otelul",
    "div": "top",
-   "elo": 1428,
-   "change30": 60,
+   "elo": 1430,
+   "change30": 62,
    "played": 18,
    "form": [
     {
@@ -673,8 +673,8 @@
    "name": "Petrolul",
    "slug": "petrolul",
    "div": "top",
-   "elo": 1422,
-   "change30": -2,
+   "elo": 1424,
+   "change30": 0,
    "played": 18,
    "form": [
     {
@@ -762,8 +762,8 @@
    "name": "UTA Arad",
    "slug": "uta-arad",
    "div": "top",
-   "elo": 1420,
-   "change30": -41,
+   "elo": 1422,
+   "change30": -39,
    "played": 18,
    "form": [
     {
@@ -851,8 +851,8 @@
    "name": "Farul Constanta",
    "slug": "farul-constanta",
    "div": "top",
-   "elo": 1414,
-   "change30": -46,
+   "elo": 1416,
+   "change30": -44,
    "played": 18,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "FC Arges",
    "slug": "fc-arges",
    "div": "top",
-   "elo": 1406,
-   "change30": 15,
+   "elo": 1409,
+   "change30": 18,
    "played": 18,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "CFR Cluj",
    "slug": "cfr-cluj",
    "div": "top",
-   "elo": 1400,
-   "change30": -20,
+   "elo": 1402,
+   "change30": -18,
    "played": 22,
    "form": [
     {
@@ -1118,8 +1118,8 @@
    "name": "FC Botosani",
    "slug": "fc-botosani",
    "div": "top",
-   "elo": 1365,
-   "change30": -38,
+   "elo": 1367,
+   "change30": -36,
    "played": 18,
    "form": [
     {
@@ -1207,8 +1207,8 @@
    "name": "Sepsi Sf. Gheorghe",
    "slug": "sepsi-sf-gheorghe",
    "div": "top",
-   "elo": 1353,
-   "change30": 1,
+   "elo": 1355,
+   "change30": 3,
    "played": 18,
    "form": [
     {
@@ -1296,8 +1296,8 @@
    "name": "FC Voluntari",
    "slug": "fc-voluntari",
    "div": "top",
-   "elo": 1338,
-   "change30": 47,
+   "elo": 1340,
+   "change30": 49,
    "played": 18,
    "form": [
     {
@@ -1385,8 +1385,8 @@
    "name": "Csikszereda M. Ciuc",
    "slug": "csikszereda-m-ciuc",
    "div": "top",
-   "elo": 1223,
-   "change30": -14,
+   "elo": 1225,
+   "change30": -12,
    "played": 18,
    "form": [
     {

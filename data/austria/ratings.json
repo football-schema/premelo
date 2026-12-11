@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:13.017Z",
+ "updated": "2026-12-11T07:01:12.432Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
  "through": "2026-12-06",
@@ -50,8 +50,8 @@
    "name": "SK Rapid",
    "slug": "sk-rapid",
    "div": "top",
-   "elo": 1731,
-   "change30": 19,
+   "elo": 1732,
+   "change30": 20,
    "played": 21,
    "form": [
     {
@@ -139,8 +139,8 @@
    "name": "LASK",
    "slug": "lask",
    "div": "top",
-   "elo": 1710,
-   "change30": -8,
+   "elo": 1711,
+   "change30": -7,
    "played": 23,
    "form": [
     {
@@ -228,9 +228,9 @@
    "name": "Salzburg",
    "slug": "salzburg",
    "div": "top",
-   "elo": 1702,
-   "change30": -22,
-   "played": 24,
+   "elo": 1708,
+   "change30": -16,
+   "played": 25,
    "form": [
     {
      "r": "W",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1672,
     1676,
     1685,
     1699,
@@ -298,7 +297,8 @@
     1697,
     1699,
     1702,
-    1702
+    1702,
+    1708
    ],
    "rank": 3,
    "table": {
@@ -317,9 +317,9 @@
    "name": "Sturm Graz",
    "slug": "sturm-graz",
    "div": "top",
-   "elo": 1597,
-   "change30": -2,
-   "played": 24,
+   "elo": 1594,
+   "change30": -5,
+   "played": 25,
    "form": [
     {
      "r": "D",
@@ -368,7 +368,6 @@
     }
    ],
    "spark": [
-    1600,
     1591,
     1600,
     1613,
@@ -387,7 +386,8 @@
     1599,
     1594,
     1585,
-    1596
+    1596,
+    1593
    ],
    "rank": 4,
    "table": {
@@ -406,8 +406,8 @@
    "name": "Austria Vienna",
    "slug": "austria-vienna",
    "div": "top",
-   "elo": 1495,
-   "change30": 8,
+   "elo": 1496,
+   "change30": 9,
    "played": 21,
    "form": [
     {
@@ -495,8 +495,8 @@
    "name": "Altach",
    "slug": "altach",
    "div": "top",
-   "elo": 1490,
-   "change30": -3,
+   "elo": 1491,
+   "change30": -2,
    "played": 15,
    "form": [
     {
@@ -673,8 +673,8 @@
    "name": "Hartberg",
    "slug": "hartberg",
    "div": "top",
-   "elo": 1453,
-   "change30": 23,
+   "elo": 1454,
+   "change30": 24,
    "played": 15,
    "form": [
     {
@@ -762,8 +762,8 @@
    "name": "Tirol",
    "slug": "tirol",
    "div": "top",
-   "elo": 1446,
-   "change30": -9,
+   "elo": 1447,
+   "change30": -8,
    "played": 15,
    "form": [
     {
@@ -851,8 +851,8 @@
    "name": "Grazer AK",
    "slug": "grazer-ak",
    "div": "top",
-   "elo": 1400,
-   "change30": -29,
+   "elo": 1401,
+   "change30": -28,
    "played": 15,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "Wolfsberger AC",
    "slug": "wolfsberger-ac",
    "div": "top",
-   "elo": 1379,
-   "change30": -6,
+   "elo": 1380,
+   "change30": -5,
    "played": 15,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "A. Lustenau",
    "slug": "a-lustenau",
    "div": "top",
-   "elo": 1361,
-   "change30": -7,
+   "elo": 1362,
+   "change30": -6,
    "played": 15,
    "form": [
     {
