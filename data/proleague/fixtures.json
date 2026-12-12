@@ -1,57 +1,8 @@
 {
- "updated": "2026-12-11T16:45:02.639Z",
+ "updated": "2026-12-12T07:01:13.702Z",
  "league": "proleague",
  "season": "2026-27",
  "fixtures": [
-  {
-   "kickoff": "2026-12-11T19:45:00.000Z",
-   "home": "Genk",
-   "away": "Oud-Heverlee Leuven",
-   "homeSlug": "genk",
-   "awaySlug": "oud-heverlee-leuven",
-   "homeName": "Genk",
-   "awayName": "OH Leuven",
-   "elo": [
-    1740,
-    1568
-   ],
-   "dr": 233,
-   "H": 0.64,
-   "D": 0.217,
-   "A": 0.143,
-   "xg": [
-    2.2,
-    0.9
-   ],
-   "O25": 0.573,
-   "btts": 0.531,
-   "scores": [
-    [
-     "1-1",
-     0.108
-    ],
-    [
-     "2-0",
-     0.105
-    ],
-    [
-     "1-0",
-     0.098
-    ],
-    [
-     "2-1",
-     0.096
-    ],
-    [
-     "3-0",
-     0.076
-    ],
-    [
-     "3-1",
-     0.069
-    ]
-   ]
-  },
   {
    "kickoff": "2026-12-12T15:00:00.000Z",
    "home": "Kortrijk",

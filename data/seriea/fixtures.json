@@ -1,57 +1,8 @@
 {
- "updated": "2026-12-11T16:45:00.555Z",
+ "updated": "2026-12-12T07:01:11.601Z",
  "league": "seriea",
  "season": "2026-27",
  "fixtures": [
-  {
-   "kickoff": "2026-12-11T19:45:00.000Z",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "homeSlug": "udinese",
-   "awaySlug": "frosinone",
-   "homeName": "Udinese",
-   "awayName": "Frosinone",
-   "elo": [
-    1697,
-    1754
-   ],
-   "dr": -19,
-   "H": 0.312,
-   "D": 0.294,
-   "A": 0.394,
-   "xg": [
-    1.3,
-    1.5
-   ],
-   "O25": 0.495,
-   "btts": 0.564,
-   "scores": [
-    [
-     "1-1",
-     0.149
-    ],
-    [
-     "0-1",
-     0.087
-    ],
-    [
-     "1-2",
-     0.083
-    ],
-    [
-     "0-0",
-     0.079
-    ],
-    [
-     "1-0",
-     0.077
-    ],
-    [
-     "2-1",
-     0.073
-    ]
-   ]
-  },
   {
    "kickoff": "2026-12-12T14:00:00.000Z",
    "home": "Cagliari",

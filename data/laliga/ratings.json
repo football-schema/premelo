@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:44:58.012Z",
+ "updated": "2026-12-12T07:01:09.017Z",
  "league": "laliga",
  "name": "La Liga",
  "through": "2026-12-09",
@@ -886,14 +886,6 @@
     1808
    ],
    "rank": 7,
-   "next": {
-    "opp": "Elche",
-    "oppSlug": "elche",
-    "ha": "a",
-    "kickoff": "2026-12-11T20:00:00.000Z",
-    "win": 0.429,
-    "draw": 0.276
-   },
    "table": {
     "pos": 5,
     "p": 15,
@@ -2975,14 +2967,6 @@
     1664
    ],
    "rank": 18,
-   "next": {
-    "opp": "Sevilla",
-    "oppSlug": "sevilla",
-    "ha": "h",
-    "kickoff": "2026-12-11T20:00:00.000Z",
-    "win": 0.295,
-    "draw": 0.276
-   },
    "table": {
     "pos": 19,
     "p": 15,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:03.658Z",
+ "updated": "2026-12-12T07:01:14.741Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-12-07",
@@ -503,14 +503,6 @@
     1520
    ],
    "rank": 5,
-   "next": {
-    "opp": "CFR Cluj",
-    "oppSlug": "cfr-cluj",
-    "ha": "h",
-    "kickoff": "2026-12-11T18:00:00.000Z",
-    "win": 0.564,
-    "draw": 0.265
-   },
    "table": {
     "pos": 4,
     "p": 18,
@@ -1174,14 +1166,6 @@
     1400
    ],
    "rank": 12,
-   "next": {
-    "opp": "U. Cluj",
-    "oppSlug": "u-cluj",
-    "ha": "a",
-    "kickoff": "2026-12-11T18:00:00.000Z",
-    "win": 0.171,
-    "draw": 0.265
-   },
    "table": {
     "pos": 9,
     "p": 18,

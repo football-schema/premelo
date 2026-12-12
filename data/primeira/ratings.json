@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:02.123Z",
+ "updated": "2026-12-12T07:01:13.173Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-07",
@@ -1114,14 +1114,6 @@
     1611
    ],
    "rank": 9,
-   "next": {
-    "opp": "Academico Viseu",
-    "oppSlug": "academico-viseu",
-    "ha": "a",
-    "kickoff": "2026-12-11T20:15:00.000Z",
-    "win": 0.357,
-    "draw": 0.292
-   },
    "table": {
     "pos": 5,
     "p": 13,
@@ -1353,14 +1345,6 @@
     1565
    ],
    "rank": 11,
-   "next": {
-    "opp": "Arouca",
-    "oppSlug": "arouca",
-    "ha": "h",
-    "kickoff": "2026-12-11T20:15:00.000Z",
-    "win": 0.351,
-    "draw": 0.292
-   },
    "table": {
     "pos": 8,
     "p": 13,

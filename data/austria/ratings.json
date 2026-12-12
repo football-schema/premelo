@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:03.184Z",
+ "updated": "2026-12-12T07:01:14.260Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
  "through": "2026-12-06",
@@ -802,14 +802,6 @@
     1453
    ],
    "rank": 8,
-   "next": {
-    "opp": "A. Lustenau",
-    "oppSlug": "a-lustenau",
-    "ha": "a",
-    "kickoff": "2026-12-11T18:30:00.000Z",
-    "win": 0.407,
-    "draw": 0.281
-   },
    "table": {
     "pos": 6,
     "p": 15,
@@ -1190,14 +1182,6 @@
     1361
    ],
    "rank": 12,
-   "next": {
-    "opp": "Hartberg",
-    "oppSlug": "hartberg",
-    "ha": "h",
-    "kickoff": "2026-12-11T18:30:00.000Z",
-    "win": 0.312,
-    "draw": 0.281
-   },
    "table": {
     "pos": 10,
     "p": 15,

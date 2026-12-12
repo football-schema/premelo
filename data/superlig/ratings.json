@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:03.159Z",
+ "updated": "2026-12-12T07:01:14.232Z",
  "league": "superlig",
  "name": "Süper Lig",
  "through": "2026-12-07",
@@ -862,14 +862,6 @@
     1615
    ],
    "rank": 7,
-   "next": {
-    "opp": "Corum",
-    "oppSlug": "corum",
-    "ha": "a",
-    "kickoff": "2026-12-11T17:00:00.000Z",
-    "win": 0.352,
-    "draw": 0.276
-   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -1348,14 +1340,6 @@
     1561
    ],
    "rank": 11,
-   "next": {
-    "opp": "Amedspor",
-    "oppSlug": "amedspor",
-    "ha": "h",
-    "kickoff": "2026-12-11T17:00:00.000Z",
-    "win": 0.371,
-    "draw": 0.276
-   },
    "table": {
     "pos": 11,
     "p": 14,

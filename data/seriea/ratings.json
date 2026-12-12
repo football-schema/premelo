@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:00.555Z",
+ "updated": "2026-12-12T07:01:11.601Z",
  "league": "seriea",
  "name": "Serie A",
  "through": "2026-12-09",
@@ -1386,14 +1386,6 @@
     1750
    ],
    "rank": 11,
-   "next": {
-    "opp": "Udinese",
-    "oppSlug": "udinese",
-    "ha": "a",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.394,
-    "draw": 0.294
-   },
    "table": {
     "pos": 6,
     "p": 14,
@@ -1886,14 +1878,6 @@
     1693
    ],
    "rank": 15,
-   "next": {
-    "opp": "Frosinone",
-    "oppSlug": "frosinone",
-    "ha": "h",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.312,
-    "draw": 0.294
-   },
    "table": {
     "pos": 19,
     "p": 14,

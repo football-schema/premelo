@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:02.639Z",
+ "updated": "2026-12-12T07:01:13.702Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-11-29",
@@ -414,14 +414,6 @@
     1741
    ],
    "rank": 4,
-   "next": {
-    "opp": "OH Leuven",
-    "oppSlug": "oud-heverlee-leuven",
-    "ha": "h",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.64,
-    "draw": 0.217
-   },
    "table": {
     "pos": 7,
     "p": 13,
@@ -1287,14 +1279,6 @@
     1569
    ],
    "rank": 13,
-   "next": {
-    "opp": "Genk",
-    "oppSlug": "genk",
-    "ha": "a",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.143,
-    "draw": 0.217
-   },
    "table": {
     "pos": 14,
     "p": 13,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:03.652Z",
+ "updated": "2026-12-12T07:01:14.735Z",
  "league": "poland",
  "name": "Ekstraklasa",
  "through": "2026-12-07",
@@ -375,14 +375,6 @@
     1663
    ],
    "rank": 3,
-   "next": {
-    "opp": "Pogon Szczecin",
-    "oppSlug": "pogon-szczecin",
-    "ha": "h",
-    "kickoff": "2026-12-11T19:30:00.000Z",
-    "win": 0.537,
-    "draw": 0.257
-   },
    "table": {
     "pos": 3,
     "p": 17,
@@ -498,14 +490,6 @@
     1621
    ],
    "rank": 4,
-   "next": {
-    "opp": "Wisla Plock",
-    "oppSlug": "wisla-plock",
-    "ha": "a",
-    "kickoff": "2026-12-11T17:00:00.000Z",
-    "win": 0.419,
-    "draw": 0.282
-   },
    "table": {
     "pos": 13,
     "p": 17,
@@ -990,14 +974,6 @@
     1574
    ],
    "rank": 8,
-   "next": {
-    "opp": "Legia",
-    "oppSlug": "legia",
-    "ha": "a",
-    "kickoff": "2026-12-11T19:30:00.000Z",
-    "win": 0.206,
-    "draw": 0.257
-   },
    "table": {
     "pos": 6,
     "p": 16,
@@ -1971,14 +1947,6 @@
     1488
    ],
    "rank": 16,
-   "next": {
-    "opp": "Rakow",
-    "oppSlug": "rakow",
-    "ha": "h",
-    "kickoff": "2026-12-11T17:00:00.000Z",
-    "win": 0.3,
-    "draw": 0.282
-   },
    "table": {
     "pos": 14,
     "p": 16,

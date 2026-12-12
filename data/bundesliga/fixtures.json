@@ -1,57 +1,8 @@
 {
- "updated": "2026-12-11T16:44:59.063Z",
+ "updated": "2026-12-12T07:01:10.087Z",
  "league": "bundesliga",
  "season": "2026-27",
  "fixtures": [
-  {
-   "kickoff": "2026-12-11T19:30:00.000Z",
-   "home": "Hamburg",
-   "away": "Schalke 04",
-   "homeSlug": "hamburg",
-   "awaySlug": "schalke-04",
-   "homeName": "Hamburger SV",
-   "awayName": "Schalke 04",
-   "elo": [
-    1711,
-    1707
-   ],
-   "dr": 57,
-   "H": 0.42,
-   "D": 0.279,
-   "A": 0.302,
-   "xg": [
-    1.6,
-    1.3
-   ],
-   "O25": 0.52,
-   "btts": 0.576,
-   "scores": [
-    [
-     "1-1",
-     0.139
-    ],
-    [
-     "2-1",
-     0.087
-    ],
-    [
-     "1-0",
-     0.087
-    ],
-    [
-     "1-2",
-     0.072
-    ],
-    [
-     "0-1",
-     0.071
-    ],
-    [
-     "0-0",
-     0.069
-    ]
-   ]
-  },
   {
    "kickoff": "2026-12-12T14:30:00.000Z",
    "home": "Dortmund",

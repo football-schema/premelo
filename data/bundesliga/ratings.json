@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:44:59.063Z",
+ "updated": "2026-12-12T07:01:10.087Z",
  "league": "bundesliga",
  "name": "Bundesliga",
  "through": "2026-12-06",
@@ -1850,14 +1850,6 @@
     1709
    ],
    "rank": 14,
-   "next": {
-    "opp": "Schalke 04",
-    "oppSlug": "schalke-04",
-    "ha": "h",
-    "kickoff": "2026-12-11T19:30:00.000Z",
-    "win": 0.42,
-    "draw": 0.279
-   },
    "table": {
     "pos": 11,
     "p": 12,
@@ -2096,14 +2088,6 @@
     1705
    ],
    "rank": 16,
-   "next": {
-    "opp": "Hamburger SV",
-    "oppSlug": "hamburg",
-    "ha": "a",
-    "kickoff": "2026-12-11T19:30:00.000Z",
-    "win": 0.302,
-    "draw": 0.279
-   },
    "table": {
     "pos": 16,
     "p": 12,

@@ -1,57 +1,8 @@
 {
- "updated": "2026-12-11T16:45:03.159Z",
+ "updated": "2026-12-12T07:01:14.232Z",
  "league": "superlig",
  "season": "2026-27",
  "fixtures": [
-  {
-   "kickoff": "2026-12-11T17:00:00.000Z",
-   "home": "Corum",
-   "away": "Amedspor",
-   "homeSlug": "corum",
-   "awaySlug": "amedspor",
-   "homeName": "Corum",
-   "awayName": "Amedspor",
-   "elo": [
-    1560,
-    1613
-   ],
-   "dr": 11,
-   "H": 0.371,
-   "D": 0.276,
-   "A": 0.352,
-   "xg": [
-    1.5,
-    1.4
-   ],
-   "O25": 0.526,
-   "btts": 0.581,
-   "scores": [
-    [
-     "1-1",
-     0.136
-    ],
-    [
-     "2-1",
-     0.082
-    ],
-    [
-     "1-0",
-     0.08
-    ],
-    [
-     "1-2",
-     0.079
-    ],
-    [
-     "0-1",
-     0.078
-    ],
-    [
-     "0-0",
-     0.067
-    ]
-   ]
-  },
   {
    "kickoff": "2026-12-12T10:30:00.000Z",
    "home": "Erzurumspor",

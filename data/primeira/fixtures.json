@@ -1,57 +1,8 @@
 {
- "updated": "2026-12-11T16:45:02.123Z",
+ "updated": "2026-12-12T07:01:13.173Z",
  "league": "primeira",
  "season": "2026-27",
  "fixtures": [
-  {
-   "kickoff": "2026-12-11T20:15:00.000Z",
-   "home": "Academico Viseu",
-   "away": "Arouca",
-   "homeSlug": "academico-viseu",
-   "awaySlug": "arouca",
-   "homeName": "Academico Viseu",
-   "awayName": "Arouca",
-   "elo": [
-    1566,
-    1612
-   ],
-   "dr": 6,
-   "H": 0.351,
-   "D": 0.292,
-   "A": 0.357,
-   "xg": [
-    1.2,
-    1.3
-   ],
-   "O25": 0.444,
-   "btts": 0.513,
-   "scores": [
-    [
-     "1-1",
-     0.143
-    ],
-    [
-     "0-1",
-     0.1
-    ],
-    [
-     "1-0",
-     0.099
-    ],
-    [
-     "0-0",
-     0.091
-    ],
-    [
-     "1-2",
-     0.078
-    ],
-    [
-     "2-1",
-     0.077
-    ]
-   ]
-  },
   {
    "kickoff": "2026-12-12T15:30:00.000Z",
    "home": "Estoril",

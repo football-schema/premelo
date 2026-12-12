@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:01.584Z",
+ "updated": "2026-12-12T07:01:12.635Z",
  "league": "ligue1",
  "name": "Ligue 1",
  "through": "2026-12-07",
@@ -1119,14 +1119,6 @@
     1768
    ],
    "rank": 9,
-   "next": {
-    "opp": "Auxerre",
-    "oppSlug": "auxerre",
-    "ha": "a",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.461,
-    "draw": 0.287
-   },
    "table": {
     "pos": 12,
     "p": 13,
@@ -2095,14 +2087,6 @@
     1599
    ],
    "rank": 16,
-   "next": {
-    "opp": "Toulouse",
-    "oppSlug": "toulouse",
-    "ha": "h",
-    "kickoff": "2026-12-11T19:45:00.000Z",
-    "win": 0.253,
-    "draw": 0.287
-   },
    "table": {
     "pos": 15,
     "p": 13,
