@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:13.173Z",
+ "updated": "2026-12-13T07:01:15.406Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-07",
@@ -376,14 +376,6 @@
     1909
    ],
    "rank": 3,
-   "next": {
-    "opp": "Gil Vicente",
-    "oppSlug": "gil-vicente",
-    "ha": "a",
-    "kickoff": "2026-12-12T20:30:00.000Z",
-    "win": 0.619,
-    "draw": 0.234
-   },
    "table": {
     "pos": 3,
     "p": 13,
@@ -622,14 +614,6 @@
     1633
    ],
    "rank": 5,
-   "next": {
-    "opp": "Sporting CP",
-    "oppSlug": "sp-lisbon",
-    "ha": "h",
-    "kickoff": "2026-12-12T20:30:00.000Z",
-    "win": 0.146,
-    "draw": 0.234
-   },
    "table": {
     "pos": 6,
     "p": 13,
@@ -868,14 +852,6 @@
     1621
    ],
    "rank": 7,
-   "next": {
-    "opp": "Estoril",
-    "oppSlug": "estoril",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.398,
-    "draw": 0.292
-   },
    "table": {
     "pos": 4,
     "p": 13,
@@ -1583,14 +1559,6 @@
     1531
    ],
    "rank": 13,
-   "next": {
-    "opp": "Santa Clara",
-    "oppSlug": "santa-clara",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.31,
-    "draw": 0.292
-   },
    "table": {
     "pos": 18,
     "p": 12,
@@ -1952,14 +1920,6 @@
     1494
    ],
    "rank": 16,
-   "next": {
-    "opp": "Rio Ave",
-    "oppSlug": "rio-ave",
-    "ha": "h",
-    "kickoff": "2026-12-12T18:00:00.000Z",
-    "win": 0.451,
-    "draw": 0.281
-   },
    "table": {
     "pos": 17,
     "p": 12,
@@ -2198,14 +2158,6 @@
     1481
    ],
    "rank": 18,
-   "next": {
-    "opp": "Marítimo",
-    "oppSlug": "maritimo",
-    "ha": "a",
-    "kickoff": "2026-12-12T18:00:00.000Z",
-    "win": 0.267,
-    "draw": 0.281
-   },
    "table": {
     "pos": 16,
     "p": 13,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:14.260Z",
+ "updated": "2026-12-13T07:01:16.470Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
  "through": "2026-12-06",
@@ -123,14 +123,6 @@
     1731
    ],
    "rank": 1,
-   "next": {
-    "opp": "Ried",
-    "oppSlug": "ried",
-    "ha": "h",
-    "kickoff": "2026-12-12T18:30:00.000Z",
-    "win": 0.709,
-    "draw": 0.187
-   },
    "table": {
     "pos": 1,
     "p": 15,
@@ -608,14 +600,6 @@
     1490
    ],
    "rank": 6,
-   "next": {
-    "opp": "Tirol",
-    "oppSlug": "tirol",
-    "ha": "a",
-    "kickoff": "2026-12-12T16:00:00.000Z",
-    "win": 0.356,
-    "draw": 0.284
-   },
    "table": {
     "pos": 8,
     "p": 15,
@@ -705,14 +689,6 @@
     1466
    ],
    "rank": 7,
-   "next": {
-    "opp": "SK Rapid",
-    "oppSlug": "sk-rapid",
-    "ha": "a",
-    "kickoff": "2026-12-12T18:30:00.000Z",
-    "win": 0.104,
-    "draw": 0.187
-   },
    "table": {
     "pos": 4,
     "p": 15,
@@ -891,14 +867,6 @@
     1446
    ],
    "rank": 9,
-   "next": {
-    "opp": "Altach",
-    "oppSlug": "altach",
-    "ha": "h",
-    "kickoff": "2026-12-12T16:00:00.000Z",
-    "win": 0.36,
-    "draw": 0.284
-   },
    "table": {
     "pos": 7,
     "p": 15,

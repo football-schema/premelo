@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:14.248Z",
+ "updated": "2026-12-13T07:01:16.456Z",
  "league": "scotland",
  "name": "Scottish Premiership",
  "through": "2026-12-07",
@@ -486,14 +486,6 @@
     1452
    ],
    "rank": 5,
-   "next": {
-    "opp": "St Mirren",
-    "oppSlug": "st-mirren",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.569,
-    "draw": 0.239
-   },
    "table": {
     "pos": 5,
     "p": 16,
@@ -680,14 +672,6 @@
     1390
    ],
    "rank": 7,
-   "next": {
-    "opp": "Falkirk",
-    "oppSlug": "falkirk",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.323,
-    "draw": 0.272
-   },
    "table": {
     "pos": 9,
     "p": 17,
@@ -777,14 +761,6 @@
     1378
    ],
    "rank": 8,
-   "next": {
-    "opp": "Aberdeen",
-    "oppSlug": "aberdeen",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.405,
-    "draw": 0.272
-   },
    "table": {
     "pos": 4,
     "p": 17,
@@ -874,14 +850,6 @@
     1363
    ],
    "rank": 9,
-   "next": {
-    "opp": "Kilmarnock",
-    "oppSlug": "kilmarnock",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.293,
-    "draw": 0.261
-   },
    "table": {
     "pos": 7,
     "p": 17,
@@ -971,14 +939,6 @@
     1357
    ],
    "rank": 10,
-   "next": {
-    "opp": "Dundee",
-    "oppSlug": "dundee",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.446,
-    "draw": 0.261
-   },
    "table": {
     "pos": 12,
     "p": 17,
@@ -1335,14 +1295,6 @@
     1315
    ],
    "rank": 12,
-   "next": {
-    "opp": "Dundee United",
-    "oppSlug": "dundee-united",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.191,
-    "draw": 0.239
-   },
    "table": {
     "pos": 11,
     "p": 17,

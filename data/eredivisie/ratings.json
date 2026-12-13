@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:13.690Z",
+ "updated": "2026-12-13T07:01:15.912Z",
  "league": "eredivisie",
  "name": "Eredivisie",
  "through": "2026-12-06",
@@ -737,14 +737,6 @@
     1689
    ],
    "rank": 6,
-   "next": {
-    "opp": "Go Ahead Eagles",
-    "oppSlug": "go-ahead-eagles",
-    "ha": "h",
-    "kickoff": "2026-12-12T17:45:00.000Z",
-    "win": 0.553,
-    "draw": 0.239
-   },
    "table": {
     "pos": 4,
     "p": 15,
@@ -1106,14 +1098,6 @@
     1582
    ],
    "rank": 9,
-   "next": {
-    "opp": "Heerenveen",
-    "oppSlug": "heerenveen",
-    "ha": "a",
-    "kickoff": "2026-12-12T17:45:00.000Z",
-    "win": 0.208,
-    "draw": 0.239
-   },
    "table": {
     "pos": 8,
     "p": 15,
@@ -1352,14 +1336,6 @@
     1558
    ],
    "rank": 11,
-   "next": {
-    "opp": "Fortuna Sittard",
-    "oppSlug": "for-sittard",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.561,
-    "draw": 0.238
-   },
    "table": {
     "pos": 14,
     "p": 15,
@@ -1590,14 +1566,6 @@
     1525
    ],
    "rank": 13,
-   "next": {
-    "opp": "Zwolle",
-    "oppSlug": "zwolle",
-    "ha": "a",
-    "kickoff": "2026-12-12T20:00:00.000Z",
-    "win": 0.324,
-    "draw": 0.275
-   },
    "table": {
     "pos": 13,
     "p": 14,
@@ -1713,14 +1681,6 @@
     1512
    ],
    "rank": 14,
-   "next": {
-    "opp": "Excelsior",
-    "oppSlug": "excelsior",
-    "ha": "h",
-    "kickoff": "2026-12-12T20:00:00.000Z",
-    "win": 0.401,
-    "draw": 0.275
-   },
    "table": {
     "pos": 12,
     "p": 15,
@@ -2082,14 +2042,6 @@
     1481
    ],
    "rank": 17,
-   "next": {
-    "opp": "Utrecht",
-    "oppSlug": "utrecht",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.202,
-    "draw": 0.238
-   },
    "table": {
     "pos": 7,
     "p": 15,

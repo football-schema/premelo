@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:14.257Z",
+ "updated": "2026-12-13T07:01:16.467Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-07",
@@ -511,14 +511,6 @@
     1529
    ],
    "rank": 5,
-   "next": {
-    "opp": "Iraklis",
-    "oppSlug": "iraklis",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.452,
-    "draw": 0.29
-   },
    "table": {
     "pos": 6,
     "p": 13,
@@ -899,14 +891,6 @@
     1403
    ],
    "rank": 9,
-   "next": {
-    "opp": "Asteras Tripolis",
-    "oppSlug": "asteras-tripolis",
-    "ha": "h",
-    "kickoff": "2026-12-12T16:30:00.000Z",
-    "win": 0.442,
-    "draw": 0.294
-   },
    "table": {
     "pos": 13,
     "p": 13,
@@ -996,14 +980,6 @@
     1383
    ],
    "rank": 10,
-   "next": {
-    "opp": "Levadiakos",
-    "oppSlug": "levadiakos",
-    "ha": "a",
-    "kickoff": "2026-12-12T16:30:00.000Z",
-    "win": 0.264,
-    "draw": 0.294
-   },
    "table": {
     "pos": 11,
     "p": 13,
@@ -1093,14 +1069,6 @@
     1367
    ],
    "rank": 11,
-   "next": {
-    "opp": "Aris Thessaloniki",
-    "oppSlug": "aris",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:30:00.000Z",
-    "win": 0.258,
-    "draw": 0.29
-   },
    "table": {
     "pos": 10,
     "p": 13,
@@ -1190,14 +1158,6 @@
     1345
    ],
    "rank": 12,
-   "next": {
-    "opp": "Panetolikos",
-    "oppSlug": "panetolikos",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.488,
-    "draw": 0.284
-   },
    "table": {
     "pos": 8,
     "p": 13,
@@ -1384,14 +1344,6 @@
     1303
    ],
    "rank": 14,
-   "next": {
-    "opp": "Kalamata",
-    "oppSlug": "kalamata",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.228,
-    "draw": 0.284
-   },
    "table": {
     "pos": 9,
     "p": 13,

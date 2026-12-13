@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:13.702Z",
+ "updated": "2026-12-13T07:01:15.924Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-11-29",
@@ -794,14 +794,6 @@
     1674
    ],
    "rank": 8,
-   "next": {
-    "opp": "Waregem",
-    "oppSlug": "waregem",
-    "ha": "a",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.366,
-    "draw": 0.282
-   },
    "table": {
     "pos": 6,
     "p": 13,
@@ -891,14 +883,6 @@
     1629
    ],
    "rank": 9,
-   "next": {
-    "opp": "Beveren",
-    "oppSlug": "beveren",
-    "ha": "a",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.35,
-    "draw": 0.274
-   },
    "table": {
     "pos": 9,
     "p": 13,
@@ -988,14 +972,6 @@
     1616
    ],
    "rank": 10,
-   "next": {
-    "opp": "Standard Liège",
-    "oppSlug": "standard",
-    "ha": "h",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.353,
-    "draw": 0.282
-   },
    "table": {
     "pos": 10,
     "p": 13,
@@ -1182,14 +1158,6 @@
     1584
    ],
    "rank": 12,
-   "next": {
-    "opp": "Cercle Brugge",
-    "oppSlug": "cercle-brugge",
-    "ha": "h",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.376,
-    "draw": 0.274
-   },
    "table": {
     "pos": 12,
     "p": 13,
@@ -1368,14 +1336,6 @@
     1567
    ],
    "rank": 14,
-   "next": {
-    "opp": "RAAL La Louviere",
-    "oppSlug": "raal-la-louviere",
-    "ha": "a",
-    "kickoff": "2026-12-12T17:15:00.000Z",
-    "win": 0.326,
-    "draw": 0.278
-   },
    "table": {
     "pos": 15,
     "p": 13,
@@ -1562,14 +1522,6 @@
     1541
    ],
    "rank": 16,
-   "next": {
-    "opp": "Antwerp",
-    "oppSlug": "antwerp",
-    "ha": "h",
-    "kickoff": "2026-12-12T17:15:00.000Z",
-    "win": 0.396,
-    "draw": 0.278
-   },
    "table": {
     "pos": 17,
     "p": 13,
@@ -1659,14 +1611,6 @@
     1528
    ],
    "rank": 17,
-   "next": {
-    "opp": "Lommel SK",
-    "oppSlug": "lommel-sk",
-    "ha": "h",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.469,
-    "draw": 0.268
-   },
    "table": {
     "pos": 18,
     "p": 13,
@@ -1749,14 +1693,6 @@
     1492
    ],
    "rank": 18,
-   "next": {
-    "opp": "Kortrijk",
-    "oppSlug": "kortrijk",
-    "ha": "a",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "win": 0.263,
-    "draw": 0.268
-   },
    "table": {
     "pos": 8,
     "p": 13,

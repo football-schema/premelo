@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:11.601Z",
+ "updated": "2026-12-13T07:01:13.894Z",
  "league": "seriea",
  "name": "Serie A",
  "through": "2026-12-09",
@@ -261,14 +261,6 @@
     1983
    ],
    "rank": 2,
-   "next": {
-    "opp": "Bologna",
-    "oppSlug": "bologna",
-    "ha": "h",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.624,
-    "draw": 0.239
-   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -1261,14 +1253,6 @@
     1798
    ],
    "rank": 10,
-   "next": {
-    "opp": "Como",
-    "oppSlug": "como",
-    "ha": "a",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "win": 0.138,
-    "draw": 0.239
-   },
    "table": {
     "pos": 8,
     "p": 14,
@@ -1753,14 +1737,6 @@
     1699
    ],
    "rank": 14,
-   "next": {
-    "opp": "Cagliari",
-    "oppSlug": "cagliari",
-    "ha": "a",
-    "kickoff": "2026-12-12T14:00:00.000Z",
-    "win": 0.318,
-    "draw": 0.305
-   },
    "table": {
     "pos": 17,
     "p": 14,
@@ -1995,14 +1971,6 @@
     1683
    ],
    "rank": 16,
-   "next": {
-    "opp": "Lecce",
-    "oppSlug": "lecce",
-    "ha": "a",
-    "kickoff": "2026-12-12T17:00:00.000Z",
-    "win": 0.364,
-    "draw": 0.303
-   },
    "table": {
     "pos": 18,
     "p": 14,
@@ -2479,14 +2447,6 @@
     1661
    ],
    "rank": 18,
-   "next": {
-    "opp": "Venezia",
-    "oppSlug": "venezia",
-    "ha": "h",
-    "kickoff": "2026-12-12T14:00:00.000Z",
-    "win": 0.377,
-    "draw": 0.305
-   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -2838,14 +2798,6 @@
     1629
    ],
    "rank": 19,
-   "next": {
-    "opp": "Sassuolo",
-    "oppSlug": "sassuolo",
-    "ha": "h",
-    "kickoff": "2026-12-12T17:00:00.000Z",
-    "win": 0.333,
-    "draw": 0.303
-   },
    "table": {
     "pos": 15,
     "p": 14,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:14.803Z",
+ "updated": "2026-12-13T07:01:17.029Z",
  "up": [
   {
    "league": "ireland",
@@ -132,14 +132,6 @@
    "change": -40
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "bournemouth",
-   "name": "AFC Bournemouth",
-   "elo": 1948,
-   "change": -38
-  },
-  {
    "league": "superlig",
    "leagueName": "Süper Lig",
    "slug": "buyuksehyr",
@@ -150,18 +142,26 @@
   {
    "league": "pl",
    "leagueName": "Premier League",
-   "slug": "liverpool",
-   "name": "Liverpool",
-   "elo": 2066,
-   "change": -35
-  },
-  {
-   "league": "pl",
-   "leagueName": "Premier League",
    "slug": "arsenal",
    "name": "Arsenal",
    "elo": 2116,
    "change": -35
+  },
+  {
+   "league": "finland",
+   "leagueName": "Veikkausliiga",
+   "slug": "vps",
+   "name": "VPS",
+   "elo": 1251,
+   "change": -34
+  },
+  {
+   "league": "poland",
+   "leagueName": "Ekstraklasa",
+   "slug": "gornik-zabrze",
+   "name": "Gornik Zabrze",
+   "elo": 1670,
+   "change": -34
   }
  ]
 }
