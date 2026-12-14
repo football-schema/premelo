@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:16.456Z",
+ "updated": "2026-12-14T07:01:14.051Z",
  "league": "scotland",
  "name": "Scottish Premiership",
  "through": "2026-12-07",
@@ -300,14 +300,6 @@
     1537
    ],
    "rank": 3,
-   "next": {
-    "opp": "Motherwell",
-    "oppSlug": "motherwell",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:00:00.000Z",
-    "win": 0.61,
-    "draw": 0.223
-   },
    "table": {
     "pos": 3,
     "p": 16,
@@ -575,14 +567,6 @@
     1411
    ],
    "rank": 6,
-   "next": {
-    "opp": "Hearts",
-    "oppSlug": "hearts",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:00:00.000Z",
-    "win": 0.167,
-    "draw": 0.223
-   },
    "table": {
     "pos": 8,
     "p": 17,

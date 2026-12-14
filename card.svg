@@ -21,9 +21,9 @@
   <polyline points="820.0,341.0 835.3,337.6 850.5,336.0 865.8,333.9 881.1,330.9 896.3,331.8 911.6,333.0 926.8,329.1 942.1,329.9 957.4,329.1 972.6,330.1 987.9,327.8 1003.2,328.2 1018.4,327.0 1033.7,326.5 1048.9,325.5 1064.2,327.2 1079.5,325.5 1094.7,323.8 1110.0,319.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="319.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="363" y2="363" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="394" fill="#617067">3</text><text x="122" y="394" fill="#17251e" font-weight="600">Arsenal <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
-  <text x="640" y="394" fill="#17251e" font-weight="bold" text-anchor="end">2116</text>
-  <text x="760" y="394" fill="#b54439" text-anchor="end">−38</text>
-  <polyline points="820.0,390.0 835.3,377.7 850.5,375.5 865.8,372.6 881.1,372.3 896.3,369.6 911.6,370.7 926.8,369.6 942.1,369.3 957.4,368.0 972.6,370.4 987.9,370.4 1003.2,370.4 1018.4,375.0 1033.7,372.3 1048.9,374.2 1064.2,375.2 1079.5,375.8 1094.7,376.0 1110.0,382.2" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="382.2" r="5" fill="#167451"/>
+  <text x="640" y="394" fill="#17251e" font-weight="bold" text-anchor="end">2119</text>
+  <text x="760" y="394" fill="#b54439" text-anchor="end">−35</text>
+  <polyline points="820.0,381.0 835.3,378.1 850.5,374.1 865.8,373.8 881.1,370.2 896.3,371.6 911.6,370.2 926.8,369.8 942.1,368.0 957.4,371.2 972.6,371.2 987.9,371.2 1003.2,377.4 1018.4,373.8 1033.7,376.3 1048.9,377.7 1064.2,378.5 1079.5,378.8 1094.7,387.1 1110.0,390.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="390.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="412" y2="412" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="443" fill="#617067">4</text><text x="122" y="443" fill="#17251e" font-weight="600">Manchester City <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
   <text x="640" y="443" fill="#17251e" font-weight="bold" text-anchor="end">2113</text>
@@ -41,5 +41,5 @@
   <polyline points="820.0,537.0 835.3,535.1 850.5,532.0 865.8,534.7 881.1,526.2 896.3,534.7 911.6,531.6 926.8,529.3 942.1,528.1 957.4,527.7 972.6,527.7 987.9,533.5 1003.2,530.1 1018.4,528.9 1033.7,523.5 1048.9,516.2 1064.2,515.0 1079.5,517.3 1094.7,525.8 1110.0,528.9" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="528.9" r="5" fill="#167451"/>
   
   </g>
-  <text x="80" y="606" font-size="19" fill="#617067">Through 12 December 2026 · chances for every coming match · tested against the bookmakers</text>
+  <text x="80" y="606" font-size="19" fill="#617067">Through 13 December 2026 · chances for every coming match · tested against the bookmakers</text>
 </svg>

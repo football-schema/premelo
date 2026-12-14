@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:16.474Z",
+ "updated": "2026-12-14T07:01:14.069Z",
  "league": "switzerland",
  "name": "Swiss Super League",
  "through": "2026-12-06",
@@ -212,14 +212,6 @@
     1650
    ],
    "rank": 2,
-   "next": {
-    "opp": "Basel",
-    "oppSlug": "basel",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.589,
-    "draw": 0.234
-   },
    "table": {
     "pos": 3,
     "p": 16,
@@ -309,14 +301,6 @@
     1633
    ],
    "rank": 3,
-   "next": {
-    "opp": "Thun",
-    "oppSlug": "thun",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.587,
-    "draw": 0.229
-   },
    "table": {
     "pos": 1,
     "p": 16,
@@ -495,14 +479,6 @@
     1568
    ],
    "rank": 5,
-   "next": {
-    "opp": "Servette",
-    "oppSlug": "servette",
-    "ha": "h",
-    "kickoff": "2026-12-13T13:00:00.000Z",
-    "win": 0.43,
-    "draw": 0.268
-   },
    "table": {
     "pos": 7,
     "p": 16,
@@ -592,14 +568,6 @@
     1549
    ],
    "rank": 6,
-   "next": {
-    "opp": "Luzern",
-    "oppSlug": "luzern",
-    "ha": "a",
-    "kickoff": "2026-12-13T13:00:00.000Z",
-    "win": 0.302,
-    "draw": 0.268
-   },
    "table": {
     "pos": 6,
     "p": 16,
@@ -689,14 +657,6 @@
     1514
    ],
    "rank": 7,
-   "next": {
-    "opp": "Lugano",
-    "oppSlug": "lugano",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.184,
-    "draw": 0.229
-   },
    "table": {
     "pos": 8,
     "p": 16,
@@ -786,14 +746,6 @@
     1513
    ],
    "rank": 8,
-   "next": {
-    "opp": "Sion",
-    "oppSlug": "sion",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.177,
-    "draw": 0.234
-   },
    "table": {
     "pos": 9,
     "p": 16,

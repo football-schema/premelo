@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:16.467Z",
+ "updated": "2026-12-14T07:01:14.061Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-07",
@@ -123,14 +123,6 @@
     1787
    ],
    "rank": 1,
-   "next": {
-    "opp": "PAOK",
-    "oppSlug": "paok",
-    "ha": "a",
-    "kickoff": "2026-12-13T17:30:00.000Z",
-    "win": 0.416,
-    "draw": 0.297
-   },
    "table": {
     "pos": 1,
     "p": 13,
@@ -220,14 +212,6 @@
     1770
    ],
    "rank": 2,
-   "next": {
-    "opp": "Volos NFC",
-    "oppSlug": "volos-nfc",
-    "ha": "h",
-    "kickoff": "2026-12-13T17:00:00.000Z",
-    "win": 0.886,
-    "draw": 0.089
-   },
    "table": {
     "pos": 3,
     "p": 11,
@@ -317,14 +301,6 @@
     1764
    ],
    "rank": 3,
-   "next": {
-    "opp": "Atromitos",
-    "oppSlug": "atromitos",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:00:00.000Z",
-    "win": 0.673,
-    "draw": 0.218
-   },
    "table": {
     "pos": 2,
     "p": 12,
@@ -414,14 +390,6 @@
     1660
    ],
    "rank": 4,
-   "next": {
-    "opp": "Panathinaikos",
-    "oppSlug": "panathinaikos",
-    "ha": "h",
-    "kickoff": "2026-12-13T17:30:00.000Z",
-    "win": 0.287,
-    "draw": 0.297
-   },
    "table": {
     "pos": 4,
     "p": 13,
@@ -600,14 +568,6 @@
     1437
    ],
    "rank": 6,
-   "next": {
-    "opp": "Olympiacos",
-    "oppSlug": "olympiakos",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:00:00.000Z",
-    "win": 0.109,
-    "draw": 0.218
-   },
    "table": {
     "pos": 12,
     "p": 12,
@@ -1247,14 +1207,6 @@
     1311
    ],
    "rank": 13,
-   "next": {
-    "opp": "AEK Athens",
-    "oppSlug": "aek",
-    "ha": "a",
-    "kickoff": "2026-12-13T17:00:00.000Z",
-    "win": 0.025,
-    "draw": 0.089
-   },
    "table": {
     "pos": 14,
     "p": 13,

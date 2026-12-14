@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-13T07:01:16.456Z",
+ "updated": "2026-12-14T07:01:14.051Z",
  "league": "scotland",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-13T15:00:00.000Z",
-   "home": "Hearts",
-   "away": "Motherwell",
-   "homeSlug": "hearts",
-   "awaySlug": "motherwell",
-   "homeName": "Hearts",
-   "awayName": "Motherwell",
-   "elo": [
-    1539,
-    1414
-   ],
-   "dr": 213,
-   "H": 0.61,
-   "D": 0.223,
-   "A": 0.167,
-   "xg": [
-    2,
-    0.9
-   ],
-   "O25": 0.559,
-   "btts": 0.534,
-   "scores": [
-    [
-     "1-1",
-     0.109
-    ],
-    [
-     "2-0",
-     0.103
-    ],
-    [
-     "1-0",
-     0.102
-    ],
-    [
-     "2-1",
-     0.097
-    ],
-    [
-     "3-0",
-     0.069
-    ],
-    [
-     "3-1",
-     0.066
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }

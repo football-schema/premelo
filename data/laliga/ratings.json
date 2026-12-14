@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:11.597Z",
+ "updated": "2026-12-14T07:01:09.114Z",
  "league": "laliga",
  "name": "La Liga",
  "through": "2026-12-09",
@@ -253,14 +253,6 @@
     2158
    ],
    "rank": 2,
-   "next": {
-    "opp": "Osasuna",
-    "oppSlug": "osasuna",
-    "ha": "h",
-    "kickoff": "2026-12-13T20:00:00.000Z",
-    "win": 0.891,
-    "draw": 0.08
-   },
    "table": {
     "pos": 2,
     "p": 16,
@@ -378,14 +370,6 @@
     1993
    ],
    "rank": 3,
-   "next": {
-    "opp": "Valencia",
-    "oppSlug": "valencia",
-    "ha": "h",
-    "kickoff": "2026-12-13T13:00:00.000Z",
-    "win": 0.752,
-    "draw": 0.165
-   },
    "table": {
     "pos": 3,
     "p": 16,
@@ -620,14 +604,6 @@
     1867
    ],
    "rank": 5,
-   "next": {
-    "opp": "Deportivo La Coruña",
-    "oppSlug": "la-coruna",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:15:00.000Z",
-    "win": 0.444,
-    "draw": 0.278
-   },
    "table": {
     "pos": 6,
     "p": 15,
@@ -979,14 +955,6 @@
     1813
    ],
    "rank": 8,
-   "next": {
-    "opp": "Getafe",
-    "oppSlug": "getafe",
-    "ha": "h",
-    "kickoff": "2026-12-13T17:30:00.000Z",
-    "win": 0.598,
-    "draw": 0.24
-   },
    "table": {
     "pos": 7,
     "p": 16,
@@ -1582,14 +1550,6 @@
     1732
    ],
    "rank": 12,
-   "next": {
-    "opp": "Athletic Club",
-    "oppSlug": "ath-bilbao",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:15:00.000Z",
-    "win": 0.278,
-    "draw": 0.278
-   },
    "table": {
     "pos": 12,
     "p": 15,
@@ -1707,14 +1667,6 @@
     1718
    ],
    "rank": 13,
-   "next": {
-    "opp": "Atlético Madrid",
-    "oppSlug": "ath-madrid",
-    "ha": "a",
-    "kickoff": "2026-12-13T13:00:00.000Z",
-    "win": 0.083,
-    "draw": 0.165
-   },
    "table": {
     "pos": 15,
     "p": 15,
@@ -1951,14 +1903,6 @@
     1705
    ],
    "rank": 14,
-   "next": {
-    "opp": "Real Madrid",
-    "oppSlug": "real-madrid",
-    "ha": "a",
-    "kickoff": "2026-12-13T20:00:00.000Z",
-    "win": 0.029,
-    "draw": 0.08
-   },
    "table": {
     "pos": 11,
     "p": 15,
@@ -3028,14 +2972,6 @@
     1664
    ],
    "rank": 19,
-   "next": {
-    "opp": "Real Sociedad",
-    "oppSlug": "sociedad",
-    "ha": "a",
-    "kickoff": "2026-12-13T17:30:00.000Z",
-    "win": 0.162,
-    "draw": 0.24
-   },
    "table": {
     "pos": 17,
     "p": 15,

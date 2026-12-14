@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:15.406Z",
+ "updated": "2026-12-14T07:01:13.005Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-07",
@@ -253,14 +253,6 @@
     1971
    ],
    "rank": 2,
-   "next": {
-    "opp": "Estrela da Amadora",
-    "oppSlug": "estrela",
-    "ha": "h",
-    "kickoff": "2026-12-13T20:30:00.000Z",
-    "win": 0.853,
-    "draw": 0.11
-   },
    "table": {
     "pos": 1,
     "p": 13,
@@ -729,14 +721,6 @@
     1632
    ],
    "rank": 6,
-   "next": {
-    "opp": "Alverca",
-    "oppSlug": "alverca",
-    "ha": "h",
-    "kickoff": "2026-12-13T18:00:00.000Z",
-    "win": 0.461,
-    "draw": 0.286
-   },
    "table": {
     "pos": 14,
     "p": 13,
@@ -967,14 +951,6 @@
     1620
    ],
    "rank": 8,
-   "next": {
-    "opp": "Moreirense",
-    "oppSlug": "moreirense",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.439,
-    "draw": 0.291
-   },
    "table": {
     "pos": 10,
     "p": 13,
@@ -1205,14 +1181,6 @@
     1597
    ],
    "rank": 10,
-   "next": {
-    "opp": "Vitória SC",
-    "oppSlug": "guimaraes",
-    "ha": "a",
-    "kickoff": "2026-12-13T18:00:00.000Z",
-    "win": 0.252,
-    "draw": 0.286
-   },
    "table": {
     "pos": 9,
     "p": 13,
@@ -1436,14 +1404,6 @@
     1559
    ],
    "rank": 12,
-   "next": {
-    "opp": "Porto",
-    "oppSlug": "porto",
-    "ha": "a",
-    "kickoff": "2026-12-13T20:30:00.000Z",
-    "win": 0.036,
-    "draw": 0.11
-   },
    "table": {
     "pos": 11,
     "p": 13,
@@ -1674,14 +1634,6 @@
     1502
    ],
    "rank": 14,
-   "next": {
-    "opp": "Famalicão",
-    "oppSlug": "famalicao",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.27,
-    "draw": 0.291
-   },
    "table": {
     "pos": 12,
     "p": 13,
@@ -1797,14 +1749,6 @@
     1497
    ],
    "rank": 15,
-   "next": {
-    "opp": "Nacional",
-    "oppSlug": "nacional",
-    "ha": "h",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.408,
-    "draw": 0.294
-   },
    "table": {
     "pos": 15,
     "p": 13,
@@ -2035,14 +1979,6 @@
     1483
    ],
    "rank": 17,
-   "next": {
-    "opp": "Casa Pia",
-    "oppSlug": "casa-pia",
-    "ha": "a",
-    "kickoff": "2026-12-13T15:30:00.000Z",
-    "win": 0.298,
-    "draw": 0.294
-   },
    "table": {
     "pos": 13,
     "p": 13,

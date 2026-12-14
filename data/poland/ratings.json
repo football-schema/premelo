@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:16.960Z",
+ "updated": "2026-12-14T07:01:14.532Z",
  "league": "poland",
  "name": "Ekstraklasa",
  "through": "2026-12-07",
@@ -129,14 +129,6 @@
     1686
    ],
    "rank": 1,
-   "next": {
-    "opp": "Cracovia",
-    "oppSlug": "cracovia",
-    "ha": "a",
-    "kickoff": "2026-12-13T13:45:00.000Z",
-    "win": 0.433,
-    "draw": 0.273
-   },
    "table": {
     "pos": 2,
     "p": 16,
@@ -597,14 +589,6 @@
     1619
    ],
    "rank": 5,
-   "next": {
-    "opp": "GKS Katowice",
-    "oppSlug": "gks-katowice",
-    "ha": "a",
-    "kickoff": "2026-12-13T16:30:00.000Z",
-    "win": 0.336,
-    "draw": 0.278
-   },
    "table": {
     "pos": 8,
     "p": 17,
@@ -720,14 +704,6 @@
     1585
    ],
    "rank": 6,
-   "next": {
-    "opp": "Korona Kielce",
-    "oppSlug": "korona-kielce",
-    "ha": "a",
-    "kickoff": "2026-12-13T11:15:00.000Z",
-    "win": 0.313,
-    "draw": 0.284
-   },
    "table": {
     "pos": 7,
     "p": 16,
@@ -1188,14 +1164,6 @@
     1558
    ],
    "rank": 10,
-   "next": {
-    "opp": "Wisla",
-    "oppSlug": "wisla",
-    "ha": "h",
-    "kickoff": "2026-12-13T16:30:00.000Z",
-    "win": 0.386,
-    "draw": 0.278
-   },
    "table": {
     "pos": 9,
     "p": 17,
@@ -1311,14 +1279,6 @@
     1545
    ],
    "rank": 11,
-   "next": {
-    "opp": "Jagiellonia",
-    "oppSlug": "jagiellonia",
-    "ha": "h",
-    "kickoff": "2026-12-13T11:15:00.000Z",
-    "win": 0.404,
-    "draw": 0.284
-   },
    "table": {
     "pos": 12,
     "p": 17,
@@ -1434,14 +1394,6 @@
     1543
    ],
    "rank": 12,
-   "next": {
-    "opp": "Lech Poznan",
-    "oppSlug": "lech-poznan",
-    "ha": "h",
-    "kickoff": "2026-12-13T13:45:00.000Z",
-    "win": 0.294,
-    "draw": 0.273
-   },
    "table": {
     "pos": 10,
     "p": 17,

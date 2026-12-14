@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:01:17.029Z",
+ "updated": "2026-12-14T07:01:14.592Z",
  "up": [
   {
    "league": "ireland",
@@ -140,14 +140,6 @@
    "change": -36
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "arsenal",
-   "name": "Arsenal",
-   "elo": 2116,
-   "change": -35
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "vps",
@@ -162,6 +154,14 @@
    "name": "Gornik Zabrze",
    "elo": 1670,
    "change": -34
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "stuttgart",
+   "name": "VfB Stuttgart",
+   "elo": 1831,
+   "change": -33
   }
  ]
 }
