@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "league": "Pro League",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 3882,
+  "matches": 3891,
   "model": {
-   "logloss": 0.9901,
+   "logloss": 0.9902,
    "rps": 0.2036,
    "brier": 0.5901
   },
@@ -22,7 +22,7 @@
   }
  },
  "all": {
-  "matches": 7273,
+  "matches": 7282,
   "model": {
    "logloss": 0.9778,
    "rps": 0.1993,
@@ -611,22 +611,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 117,
-   "withOdds": 117,
+   "matches": 126,
+   "withOdds": 126,
    "model": {
-    "logloss": 0.9079,
-    "rps": 0.1872,
-    "brier": 0.5323
+    "logloss": 0.9151,
+    "rps": 0.1875,
+    "brier": 0.5368
    },
    "market": {
-    "logloss": 0.9122,
-    "rps": 0.1887,
-    "brier": 0.5349
+    "logloss": 0.9169,
+    "rps": 0.1882,
+    "brier": 0.5379
    },
    "baseline": {
-    "logloss": 1.0373,
-    "rps": 0.2322,
-    "brier": 0.6248
+    "logloss": 1.0407,
+    "rps": 0.2308,
+    "brier": 0.6269
    }
   }
  ],
@@ -639,7 +639,7 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 484,
+   "matches": 485,
    "predicted": 0.164,
    "actual": 0.159
   },
@@ -651,27 +651,27 @@
   },
   {
    "bucket": "30-40%",
-   "matches": 1373,
+   "matches": 1376,
    "predicted": 0.353,
-   "actual": 0.333
+   "actual": 0.334
   },
   {
    "bucket": "40-50%",
-   "matches": 1548,
+   "matches": 1550,
    "predicted": 0.451,
    "actual": 0.457
   },
   {
    "bucket": "50-60%",
-   "matches": 1252,
+   "matches": 1253,
    "predicted": 0.547,
    "actual": 0.557
   },
   {
    "bucket": "60-70%",
-   "matches": 840,
+   "matches": 841,
    "predicted": 0.645,
-   "actual": 0.657
+   "actual": 0.656
   },
   {
    "bucket": "70-80%",
@@ -681,7 +681,7 @@
   },
   {
    "bucket": "80-90%",
-   "matches": 187,
+   "matches": 188,
    "predicted": 0.833,
    "actual": 0.84
   },

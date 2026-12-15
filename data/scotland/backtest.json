@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "league": "Scottish Premiership",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 3244,
+  "matches": 3248,
   "model": {
-   "logloss": 0.9609,
-   "rps": 0.1958,
-   "brier": 0.5706
+   "logloss": 0.961,
+   "rps": 0.1959,
+   "brier": 0.5707
   },
   "elo": {
-   "logloss": 0.9602,
-   "rps": 0.1955,
+   "logloss": 0.9603,
+   "rps": 0.1956,
    "brier": 0.5703
   },
   "market": {
-   "logloss": 0.9538,
+   "logloss": 0.9539,
    "rps": 0.1937,
    "brier": 0.566
   }
  },
  "all": {
-  "matches": 5979,
+  "matches": 5983,
   "model": {
-   "logloss": 0.9532,
+   "logloss": 0.9533,
    "rps": 0.1941,
-   "brier": 0.5652
+   "brier": 0.5653
   },
   "elo": {
-   "logloss": 0.954,
+   "logloss": 0.9541,
    "rps": 0.1943,
    "brier": 0.5658
   },
   "market": {
    "logloss": 0.9513,
-   "rps": 0.1932,
-   "brier": 0.5638
+   "rps": 0.1933,
+   "brier": 0.5639
   }
  },
  "params": {
@@ -610,22 +610,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 101,
-   "withOdds": 101,
+   "matches": 105,
+   "withOdds": 105,
    "model": {
-    "logloss": 0.938,
-    "rps": 0.2043,
-    "brier": 0.5541
+    "logloss": 0.9428,
+    "rps": 0.2051,
+    "brier": 0.557
    },
    "market": {
-    "logloss": 0.9451,
+    "logloss": 0.9471,
     "rps": 0.2073,
-    "brier": 0.5589
+    "brier": 0.56
    },
    "baseline": {
     "logloss": 1.0531,
-    "rps": 0.2444,
-    "brier": 0.6387
+    "rps": 0.2436,
+    "brier": 0.6386
    }
   }
  ],
@@ -656,21 +656,21 @@
   },
   {
    "bucket": "40-50%",
-   "matches": 1489,
+   "matches": 1491,
    "predicted": 0.447,
    "actual": 0.439
   },
   {
    "bucket": "50-60%",
-   "matches": 845,
+   "matches": 846,
    "predicted": 0.543,
    "actual": 0.564
   },
   {
    "bucket": "60-70%",
-   "matches": 313,
-   "predicted": 0.643,
-   "actual": 0.655
+   "matches": 314,
+   "predicted": 0.642,
+   "actual": 0.656
   },
   {
    "bucket": "70-80%",

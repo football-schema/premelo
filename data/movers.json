@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:01:14.592Z",
+ "updated": "2026-12-15T07:01:15.721Z",
  "up": [
   {
    "league": "ireland",
@@ -24,6 +24,14 @@
    "name": "Hammarby",
    "elo": 1801,
    "change": 53
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "hoffenheim",
+   "name": "Hoffenheim",
+   "elo": 1863,
+   "change": 52
   },
   {
    "league": "norway",
@@ -60,26 +68,18 @@
   {
    "league": "bundesliga",
    "leagueName": "Bundesliga",
-   "slug": "paderborn",
-   "name": "Paderborn",
-   "elo": 1710,
-   "change": 38
+   "slug": "freiburg",
+   "name": "SC Freiburg",
+   "elo": 1869,
+   "change": 34
   },
   {
-   "league": "ligue1",
-   "leagueName": "Ligue 1",
-   "slug": "lens",
-   "name": "Lens",
-   "elo": 1833,
-   "change": 38
-  },
-  {
-   "league": "laliga",
-   "leagueName": "La Liga",
-   "slug": "real-madrid",
-   "name": "Real Madrid",
-   "elo": 2160,
-   "change": 33
+   "league": "ireland",
+   "leagueName": "League of Ireland",
+   "slug": "drogheda",
+   "name": "Drogheda",
+   "elo": 1271,
+   "change": 31
   }
  ],
  "down": [
@@ -92,20 +92,20 @@
    "change": -94
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "bayern-munich",
-   "name": "Bayern Munich",
-   "elo": 2038,
-   "change": -58
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "kups",
    "name": "KuPS",
    "elo": 1377,
    "change": -55
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "bayern-munich",
+   "name": "Bayern Munich",
+   "elo": 2009,
+   "change": -52
   },
   {
    "league": "sweden",
@@ -116,12 +116,20 @@
    "change": -50
   },
   {
-   "league": "proleague",
-   "leagueName": "Pro League",
-   "slug": "club-brugge",
-   "name": "Club Brugge",
-   "elo": 1890,
-   "change": -42
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "liverpool",
+   "name": "Liverpool",
+   "elo": 2051,
+   "change": -44
+  },
+  {
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "arsenal",
+   "name": "Arsenal",
+   "elo": 2109,
+   "change": -41
   },
   {
    "league": "norway",
@@ -132,12 +140,20 @@
    "change": -40
   },
   {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "buyuksehyr",
-   "name": "İstanbul Başakşehir",
-   "elo": 1629,
-   "change": -36
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "ipswich",
+   "name": "Ipswich Town",
+   "elo": 1747,
+   "change": -35
+  },
+  {
+   "league": "pl",
+   "leagueName": "Premier League",
+   "slug": "sunderland",
+   "name": "Sunderland",
+   "elo": 1803,
+   "change": -35
   },
   {
    "league": "finland",
@@ -146,22 +162,6 @@
    "name": "VPS",
    "elo": 1251,
    "change": -34
-  },
-  {
-   "league": "poland",
-   "leagueName": "Ekstraklasa",
-   "slug": "gornik-zabrze",
-   "name": "Gornik Zabrze",
-   "elo": 1670,
-   "change": -34
-  },
-  {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "stuttgart",
-   "name": "VfB Stuttgart",
-   "elo": 1831,
-   "change": -33
   }
  ]
 }

@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "league": "Bundesliga",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 4392,
+  "matches": 4401,
   "model": {
-   "logloss": 0.9833,
-   "rps": 0.2011,
-   "brier": 0.5855
+   "logloss": 0.9835,
+   "rps": 0.2012,
+   "brier": 0.5857
   },
   "elo": {
-   "logloss": 0.9837,
-   "rps": 0.2013,
-   "brier": 0.5857
+   "logloss": 0.9838,
+   "rps": 0.2014,
+   "brier": 0.5858
   },
   "market": {
    "logloss": 0.9772,
-   "rps": 0.1993,
+   "rps": 0.1994,
    "brier": 0.5814
   }
  },
  "all": {
-  "matches": 8064,
+  "matches": 8073,
   "model": {
-   "logloss": 0.9926,
-   "rps": 0.2041,
+   "logloss": 0.9927,
+   "rps": 0.2042,
    "brier": 0.5922
   },
   "elo": {
    "logloss": 0.9933,
    "rps": 0.2043,
-   "brier": 0.5925
+   "brier": 0.5926
   },
   "market": {
    "logloss": 0.9899,
@@ -611,22 +611,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 108,
-   "withOdds": 108,
+   "matches": 117,
+   "withOdds": 117,
    "model": {
-    "logloss": 1.0002,
-    "rps": 0.2096,
-    "brier": 0.5974
+    "logloss": 1.0053,
+    "rps": 0.2137,
+    "brier": 0.6006
    },
    "market": {
-    "logloss": 0.9803,
-    "rps": 0.2047,
-    "brier": 0.5852
+    "logloss": 0.9815,
+    "rps": 0.2075,
+    "brier": 0.5859
    },
    "baseline": {
     "logloss": 1.0444,
-    "rps": 0.2279,
-    "brier": 0.6292
+    "rps": 0.2302,
+    "brier": 0.6295
    }
   }
  ],
@@ -639,27 +639,27 @@
   },
   {
    "bucket": "10-20%",
-   "matches": 413,
+   "matches": 414,
    "predicted": 0.157,
-   "actual": 0.196
+   "actual": 0.198
   },
   {
    "bucket": "20-30%",
-   "matches": 955,
+   "matches": 957,
    "predicted": 0.254,
-   "actual": 0.27
+   "actual": 0.271
   },
   {
    "bucket": "30-40%",
-   "matches": 1615,
+   "matches": 1616,
    "predicted": 0.355,
    "actual": 0.355
   },
   {
    "bucket": "40-50%",
-   "matches": 1943,
+   "matches": 1946,
    "predicted": 0.449,
-   "actual": 0.454
+   "actual": 0.453
   },
   {
    "bucket": "50-60%",
@@ -669,9 +669,9 @@
   },
   {
    "bucket": "60-70%",
-   "matches": 915,
+   "matches": 917,
    "predicted": 0.644,
-   "actual": 0.67
+   "actual": 0.671
   },
   {
    "bucket": "70-80%",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:01:14.538Z",
+ "updated": "2026-12-15T07:01:15.667Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-12-07",
@@ -657,14 +657,6 @@
     1428
    ],
    "rank": 7,
-   "next": {
-    "opp": "Petrolul",
-    "oppSlug": "petrolul",
-    "ha": "h",
-    "kickoff": "2026-12-14T17:30:00.000Z",
-    "win": 0.426,
-    "draw": 0.305
-   },
    "table": {
     "pos": 14,
     "p": 18,
@@ -754,14 +746,6 @@
     1422
    ],
    "rank": 8,
-   "next": {
-    "opp": "Otelul",
-    "oppSlug": "otelul",
-    "ha": "a",
-    "kickoff": "2026-12-14T17:30:00.000Z",
-    "win": 0.269,
-    "draw": 0.305
-   },
    "table": {
     "pos": 6,
     "p": 18,
