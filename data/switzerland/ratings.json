@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T07:01:15.208Z",
+ "updated": "2026-12-16T07:01:15.653Z",
  "league": "switzerland",
  "name": "Swiss Super League",
- "through": "2026-12-06",
+ "through": "2026-12-13",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -51,18 +51,9 @@
    "slug": "young-boys",
    "div": "top",
    "elo": 1707,
-   "change30": 6,
-   "played": 16,
+   "change30": 5,
+   "played": 17,
    "form": [
-    {
-     "r": "L",
-     "opp": "Zurich",
-     "oppSlug": "zurich",
-     "gf": 3,
-     "ga": 5,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "W",
      "opp": "Luzern",
@@ -98,10 +89,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Lausanne",
+     "oppSlug": "lausanne",
+     "gf": 5,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1580,
     1588,
     1595,
     1594,
@@ -120,18 +119,19 @@
     1702,
     1707,
     1704,
-    1708
+    1708,
+    1707
    ],
    "rank": 1,
    "table": {
     "pos": 2,
-    "p": 16,
-    "w": 11,
+    "p": 17,
+    "w": 12,
     "d": 4,
     "l": 1,
-    "gf": 46,
-    "ga": 27,
-    "pts": 37
+    "gf": 51,
+    "ga": 28,
+    "pts": 40
    }
   },
   {
@@ -139,19 +139,10 @@
    "name": "Sion",
    "slug": "sion",
    "div": "top",
-   "elo": 1650,
-   "change30": 18,
-   "played": 22,
+   "elo": 1660,
+   "change30": 6,
+   "played": 23,
    "form": [
-    {
-     "r": "D",
-     "opp": "Luzern",
-     "oppSlug": "luzern",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "W",
      "opp": "Vaduz",
@@ -187,10 +178,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "W",
+     "opp": "Basel",
+     "oppSlug": "basel",
+     "gf": 3,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1613,
     1651,
     1648,
     1646,
@@ -209,18 +208,19 @@
     1654,
     1672,
     1667,
-    1650
+    1650,
+    1660
    ],
    "rank": 2,
    "table": {
     "pos": 3,
-    "p": 16,
-    "w": 9,
+    "p": 17,
+    "w": 10,
     "d": 3,
     "l": 4,
-    "gf": 33,
-    "ga": 21,
-    "pts": 30
+    "gf": 36,
+    "ga": 23,
+    "pts": 33
    }
   },
   {
@@ -228,19 +228,10 @@
    "name": "Lugano",
    "slug": "lugano",
    "div": "top",
-   "elo": 1632,
-   "change30": -49,
-   "played": 27,
+   "elo": 1633,
+   "change30": -38,
+   "played": 28,
    "form": [
-    {
-     "r": "W",
-     "opp": "Basel",
-     "oppSlug": "basel",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "L",
      "opp": "St. Gallen",
@@ -276,10 +267,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Thun",
+     "oppSlug": "thun",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1650,
     1645,
     1649,
     1630,
@@ -298,18 +297,19 @@
     1653,
     1634,
     1628,
+    1633,
     1633
    ],
    "rank": 3,
    "table": {
     "pos": 1,
-    "p": 16,
-    "w": 12,
+    "p": 17,
+    "w": 13,
     "d": 3,
     "l": 1,
-    "gf": 41,
-    "ga": 19,
-    "pts": 39
+    "gf": 43,
+    "ga": 20,
+    "pts": 42
    }
   },
   {
@@ -317,19 +317,10 @@
    "name": "St. Gallen",
    "slug": "st-gallen",
    "div": "top",
-   "elo": 1622,
-   "change30": -12,
-   "played": 22,
+   "elo": 1616,
+   "change30": -33,
+   "played": 23,
    "form": [
-    {
-     "r": "W",
-     "opp": "Servette",
-     "oppSlug": "servette",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "W",
      "opp": "Lugano",
@@ -365,10 +356,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Vaduz",
+     "oppSlug": "vaduz",
+     "gf": 1,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1606,
     1607,
     1619,
     1620,
@@ -387,17 +386,18 @@
     1649,
     1641,
     1620,
-    1622
+    1622,
+    1616
    ],
    "rank": 4,
    "table": {
     "pos": 4,
-    "p": 16,
+    "p": 17,
     "w": 8,
     "d": 2,
-    "l": 6,
-    "gf": 29,
-    "ga": 27,
+    "l": 7,
+    "gf": 30,
+    "ga": 29,
     "pts": 26
    }
   },
@@ -406,19 +406,10 @@
    "name": "Luzern",
    "slug": "luzern",
    "div": "top",
-   "elo": 1568,
-   "change30": 16,
-   "played": 16,
+   "elo": 1583,
+   "change30": 25,
+   "played": 17,
    "form": [
-    {
-     "r": "D",
-     "opp": "Sion",
-     "oppSlug": "sion",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "L",
      "opp": "Young Boys",
@@ -454,10 +445,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Servette",
+     "oppSlug": "servette",
+     "gf": 4,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1605,
     1602,
     1608,
     1637,
@@ -476,18 +475,19 @@
     1558,
     1559,
     1573,
-    1568
+    1568,
+    1583
    ],
    "rank": 5,
    "table": {
-    "pos": 7,
-    "p": 16,
-    "w": 4,
+    "pos": 6,
+    "p": 17,
+    "w": 5,
     "d": 6,
     "l": 6,
-    "gf": 28,
-    "ga": 33,
-    "pts": 18
+    "gf": 32,
+    "ga": 35,
+    "pts": 21
    }
   },
   {
@@ -495,19 +495,10 @@
    "name": "Servette",
    "slug": "servette",
    "div": "top",
-   "elo": 1549,
-   "change30": -16,
-   "played": 16,
+   "elo": 1534,
+   "change30": -25,
+   "played": 17,
    "form": [
-    {
-     "r": "L",
-     "opp": "St. Gallen",
-     "oppSlug": "st-gallen",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "D",
      "opp": "Zurich",
@@ -543,10 +534,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Luzern",
+     "oppSlug": "luzern",
+     "gf": 2,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1580,
     1584,
     1586,
     1574,
@@ -565,17 +564,18 @@
     1559,
     1541,
     1545,
-    1549
+    1549,
+    1534
    ],
    "rank": 6,
    "table": {
-    "pos": 6,
-    "p": 16,
+    "pos": 7,
+    "p": 17,
     "w": 5,
     "d": 4,
-    "l": 7,
-    "gf": 18,
-    "ga": 19,
+    "l": 8,
+    "gf": 20,
+    "ga": 23,
     "pts": 19
    }
   },
@@ -584,19 +584,10 @@
    "name": "Thun",
    "slug": "thun",
    "div": "top",
-   "elo": 1514,
-   "change30": -2,
-   "played": 27,
+   "elo": 1513,
+   "change30": 0,
+   "played": 28,
    "form": [
-    {
-     "r": "W",
-     "opp": "Lausanne",
-     "oppSlug": "lausanne",
-     "gf": 5,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Basel",
@@ -632,10 +623,18 @@
      "ga": 3,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "L",
+     "opp": "Lugano",
+     "oppSlug": "lugano",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1521,
     1518,
     1527,
     1531,
@@ -654,17 +653,18 @@
     1502,
     1516,
     1520,
-    1514
+    1514,
+    1513
    ],
    "rank": 7,
    "table": {
     "pos": 8,
-    "p": 16,
+    "p": 17,
     "w": 5,
     "d": 3,
-    "l": 8,
-    "gf": 34,
-    "ga": 43,
+    "l": 9,
+    "gf": 35,
+    "ga": 45,
     "pts": 18
    }
   },
@@ -673,19 +673,10 @@
    "name": "Basel",
    "slug": "basel",
    "div": "top",
-   "elo": 1512,
-   "change30": -2,
-   "played": 16,
+   "elo": 1501,
+   "change30": -19,
+   "played": 17,
    "form": [
-    {
-     "r": "L",
-     "opp": "Lugano",
-     "oppSlug": "lugano",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Thun",
@@ -721,10 +712,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Sion",
+     "oppSlug": "sion",
+     "gf": 2,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1555,
     1546,
     1555,
     1520,
@@ -743,17 +742,18 @@
     1520,
     1520,
     1517,
-    1513
+    1513,
+    1501
    ],
    "rank": 8,
    "table": {
     "pos": 9,
-    "p": 16,
+    "p": 17,
     "w": 4,
     "d": 4,
-    "l": 8,
-    "gf": 23,
-    "ga": 30,
+    "l": 9,
+    "gf": 25,
+    "ga": 33,
     "pts": 16
    }
   },
@@ -762,19 +762,10 @@
    "name": "Zurich",
    "slug": "zurich",
    "div": "top",
-   "elo": 1501,
-   "change30": 8,
-   "played": 16,
+   "elo": 1499,
+   "change30": -6,
+   "played": 17,
    "form": [
-    {
-     "r": "W",
-     "opp": "Young Boys",
-     "oppSlug": "young-boys",
-     "gf": 5,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Servette",
@@ -810,10 +801,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "D",
+     "opp": "Grasshoppers",
+     "oppSlug": "grasshoppers",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1402,
     1416,
     1410,
     1423,
@@ -832,18 +831,19 @@
     1505,
     1514,
     1496,
-    1502
+    1502,
+    1499
    ],
    "rank": 9,
    "table": {
     "pos": 5,
-    "p": 16,
+    "p": 17,
     "w": 6,
-    "d": 6,
+    "d": 7,
     "l": 4,
-    "gf": 30,
-    "ga": 31,
-    "pts": 24
+    "gf": 32,
+    "ga": 33,
+    "pts": 25
    }
   },
   {
@@ -852,18 +852,9 @@
    "slug": "lausanne",
    "div": "top",
    "elo": 1496,
-   "change30": 34,
-   "played": 16,
+   "change30": 33,
+   "played": 17,
    "form": [
-    {
-     "r": "L",
-     "opp": "Thun",
-     "oppSlug": "thun",
-     "gf": 4,
-     "ga": 5,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Grasshoppers",
@@ -899,10 +890,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Young Boys",
+     "oppSlug": "young-boys",
+     "gf": 1,
+     "ga": 5,
+     "ha": "a",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1535,
     1498,
     1495,
     1550,
@@ -921,17 +920,18 @@
     1463,
     1491,
     1479,
+    1496,
     1496
    ],
    "rank": 10,
    "table": {
     "pos": 12,
-    "p": 16,
+    "p": 17,
     "w": 1,
     "d": 7,
-    "l": 8,
-    "gf": 16,
-    "ga": 27,
+    "l": 9,
+    "gf": 17,
+    "ga": 32,
     "pts": 10
    }
   },
@@ -940,19 +940,10 @@
    "name": "Vaduz",
    "slug": "vaduz",
    "div": "top",
-   "elo": 1454,
-   "change30": -39,
-   "played": 16,
+   "elo": 1460,
+   "change30": -18,
+   "played": 17,
    "form": [
-    {
-     "r": "D",
-     "opp": "Grasshoppers",
-     "oppSlug": "grasshoppers",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "L",
      "opp": "Sion",
@@ -988,10 +979,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "St. Gallen",
+     "oppSlug": "st-gallen",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1496,
     1510,
     1501,
     1515,
@@ -1010,18 +1009,19 @@
     1478,
     1449,
     1459,
-    1455
+    1455,
+    1460
    ],
    "rank": 11,
    "table": {
-    "pos": 11,
-    "p": 16,
-    "w": 3,
+    "pos": 10,
+    "p": 17,
+    "w": 4,
     "d": 3,
     "l": 10,
-    "gf": 28,
-    "ga": 34,
-    "pts": 12
+    "gf": 30,
+    "ga": 35,
+    "pts": 15
    }
   },
   {
@@ -1029,19 +1029,10 @@
    "name": "Grasshoppers",
    "slug": "grasshoppers",
    "div": "top",
-   "elo": 1421,
-   "change30": -2,
-   "played": 16,
+   "elo": 1423,
+   "change30": -6,
+   "played": 17,
    "form": [
-    {
-     "r": "D",
-     "opp": "Vaduz",
-     "oppSlug": "vaduz",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "D",
      "opp": "Lausanne",
@@ -1077,10 +1068,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "D",
+     "opp": "Zurich",
+     "oppSlug": "zurich",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1464,
     1451,
     1439,
     1384,
@@ -1099,18 +1098,19 @@
     1429,
     1430,
     1424,
-    1421
+    1421,
+    1423
    ],
    "rank": 12,
    "table": {
-    "pos": 10,
-    "p": 16,
+    "pos": 11,
+    "p": 17,
     "w": 3,
-    "d": 5,
+    "d": 6,
     "l": 8,
-    "gf": 20,
-    "ga": 35,
-    "pts": 14
+    "gf": 22,
+    "ga": 37,
+    "pts": 15
    }
   }
  ]

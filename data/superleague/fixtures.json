@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-15T07:01:15.201Z",
+ "updated": "2026-12-16T07:01:15.645Z",
  "league": "superleague",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-16T17:00:00.000Z",
+   "home": "Atromitos",
+   "away": "AEK",
+   "homeSlug": "atromitos",
+   "awaySlug": "aek",
+   "homeName": "Atromitos",
+   "awayName": "AEK Athens",
+   "elo": [
+    1429,
+    1759
+   ],
+   "dr": -272,
+   "H": 0.109,
+   "D": 0.217,
+   "A": 0.674,
+   "xg": [
+    0.7,
+    2
+   ],
+   "O25": 0.482,
+   "btts": 0.418,
+   "scores": [
+    [
+     "0-1",
+     0.138
+    ],
+    [
+     "0-2",
+     0.137
+    ],
+    [
+     "1-1",
+     0.103
+    ],
+    [
+     "0-3",
+     0.091
+    ],
+    [
+     "1-2",
+     0.09
+    ],
+    [
+     "0-0",
+     0.079
+    ]
+   ]
+  }
+ ]
 }

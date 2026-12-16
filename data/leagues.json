@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:01:15.763Z",
+ "updated": "2026-12-16T07:01:16.258Z",
  "leagues": [
   {
    "id": "pl",
@@ -255,19 +255,19 @@
    "short": "Austria",
    "country": "Austria",
    "extra": true,
-   "through": "2026-12-06",
+   "through": "2026-12-13",
    "top": [
     [
      "SK Rapid",
-     1732
+     1747
     ],
     [
      "LASK",
-     1711
+     1716
     ],
     [
      "Salzburg",
-     1708
+     1710
     ]
    ]
   },
@@ -277,7 +277,7 @@
    "short": "Switzerland",
    "country": "Switzerland",
    "extra": true,
-   "through": "2026-12-06",
+   "through": "2026-12-13",
    "top": [
     [
      "Young Boys",
@@ -285,11 +285,11 @@
     ],
     [
      "Sion",
-     1650
+     1660
     ],
     [
      "Lugano",
-     1632
+     1633
     ]
    ]
   },
@@ -321,19 +321,19 @@
    "short": "Norway",
    "country": "Norway",
    "extra": true,
-   "through": "2026-12-06",
+   "through": "2026-12-13",
    "top": [
     [
      "Bodo/Glimt",
-     1878
+     1881
     ],
     [
      "Viking",
-     1785
+     1760
     ],
     [
      "Rosenborg",
-     1710
+     1718
     ]
    ]
   },
@@ -365,19 +365,19 @@
    "short": "Poland",
    "country": "Poland",
    "extra": true,
-   "through": "2026-12-07",
+   "through": "2026-12-14",
    "top": [
     [
      "Lech Poznan",
-     1686
+     1685
     ],
     [
      "Gornik Zabrze",
-     1670
+     1667
     ],
     [
      "Legia",
-     1666
+     1663
     ]
    ]
   },
@@ -387,7 +387,7 @@
    "short": "Romania",
    "country": "Romania",
    "extra": true,
-   "through": "2026-12-07",
+   "through": "2026-12-14",
    "top": [
     [
      "Univ. Craiova",
@@ -395,11 +395,11 @@
     ],
     [
      "Dinamo Bucuresti",
-     1620
+     1632
     ],
     [
      "FCSB",
-     1612
+     1618
     ]
    ]
   },

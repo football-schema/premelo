@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T07:01:15.205Z",
+ "updated": "2026-12-16T07:01:15.649Z",
  "league": "austria",
  "name": "Austrian Bundesliga",
- "through": "2026-12-06",
+ "through": "2026-12-13",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -50,19 +50,10 @@
    "name": "SK Rapid",
    "slug": "sk-rapid",
    "div": "top",
-   "elo": 1732,
-   "change30": 20,
-   "played": 21,
+   "elo": 1747,
+   "change30": 35,
+   "played": 22,
    "form": [
-    {
-     "r": "W",
-     "opp": "Austria Vienna",
-     "oppSlug": "austria-vienna",
-     "gf": 2,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "W",
      "opp": "Wolfsberger AC",
@@ -98,10 +89,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Ried",
+     "oppSlug": "ried",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1543,
     1578,
     1592,
     1608,
@@ -120,18 +119,19 @@
     1712,
     1721,
     1725,
-    1731
+    1731,
+    1747
    ],
    "rank": 1,
    "table": {
     "pos": 1,
-    "p": 15,
-    "w": 13,
+    "p": 16,
+    "w": 14,
     "d": 0,
     "l": 2,
-    "gf": 45,
+    "gf": 49,
     "ga": 12,
-    "pts": 39
+    "pts": 42
    }
   },
   {
@@ -139,19 +139,10 @@
    "name": "LASK",
    "slug": "lask",
    "div": "top",
-   "elo": 1711,
+   "elo": 1716,
    "change30": -7,
-   "played": 23,
+   "played": 24,
    "form": [
-    {
-     "r": "W",
-     "opp": "Tirol",
-     "oppSlug": "tirol",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "W",
      "opp": "Ried",
@@ -187,10 +178,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Austria Vienna",
+     "oppSlug": "austria-vienna",
+     "gf": 4,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1668,
     1690,
     1700,
     1732,
@@ -209,18 +208,19 @@
     1717,
     1714,
     1709,
-    1710
+    1710,
+    1716
    ],
    "rank": 2,
    "table": {
     "pos": 3,
-    "p": 15,
-    "w": 10,
+    "p": 16,
+    "w": 11,
     "d": 2,
     "l": 3,
-    "gf": 34,
-    "ga": 17,
-    "pts": 32
+    "gf": 38,
+    "ga": 18,
+    "pts": 35
    }
   },
   {
@@ -228,19 +228,10 @@
    "name": "Salzburg",
    "slug": "salzburg",
    "div": "top",
-   "elo": 1708,
-   "change30": -16,
-   "played": 25,
+   "elo": 1710,
+   "change30": -2,
+   "played": 26,
    "form": [
-    {
-     "r": "W",
-     "opp": "A. Lustenau",
-     "oppSlug": "a-lustenau",
-     "gf": 5,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "W",
      "opp": "Sturm Graz",
@@ -276,10 +267,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-04"
+    },
+    {
+     "r": "D",
+     "opp": "Wolfsberger AC",
+     "oppSlug": "wolfsberger-ac",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1676,
     1685,
     1699,
     1716,
@@ -298,18 +297,19 @@
     1699,
     1702,
     1702,
-    1708
+    1708,
+    1710
    ],
    "rank": 3,
    "table": {
     "pos": 2,
-    "p": 15,
+    "p": 16,
     "w": 10,
-    "d": 4,
+    "d": 5,
     "l": 1,
-    "gf": 40,
-    "ga": 12,
-    "pts": 34
+    "gf": 42,
+    "ga": 14,
+    "pts": 35
    }
   },
   {
@@ -317,19 +317,10 @@
    "name": "Sturm Graz",
    "slug": "sturm-graz",
    "div": "top",
-   "elo": 1594,
+   "elo": 1603,
    "change30": -5,
-   "played": 25,
+   "played": 26,
    "form": [
-    {
-     "r": "D",
-     "opp": "Wolfsberger AC",
-     "oppSlug": "wolfsberger-ac",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "L",
      "opp": "Salzburg",
@@ -365,10 +356,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "W",
+     "opp": "Grazer AK",
+     "oppSlug": "grazer-ak",
+     "gf": 3,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1591,
     1600,
     1613,
     1602,
@@ -387,107 +386,19 @@
     1594,
     1585,
     1596,
-    1593
+    1593,
+    1603
    ],
    "rank": 4,
    "table": {
-    "pos": 5,
-    "p": 15,
-    "w": 6,
+    "pos": 4,
+    "p": 16,
+    "w": 7,
     "d": 4,
     "l": 5,
-    "gf": 24,
-    "ga": 20,
-    "pts": 22
-   }
-  },
-  {
-   "club": "Austria Vienna",
-   "name": "Austria Vienna",
-   "slug": "austria-vienna",
-   "div": "top",
-   "elo": 1496,
-   "change30": 9,
-   "played": 21,
-   "form": [
-    {
-     "r": "L",
-     "opp": "SK Rapid",
-     "oppSlug": "sk-rapid",
-     "gf": 0,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "D",
-     "opp": "Tirol",
-     "oppSlug": "tirol",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "W",
-     "opp": "Salzburg",
-     "oppSlug": "salzburg",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "W",
-     "opp": "Wolfsberger AC",
-     "oppSlug": "wolfsberger-ac",
-     "gf": 4,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-28"
-    },
-    {
-     "r": "L",
-     "opp": "Sturm Graz",
-     "oppSlug": "sturm-graz",
-     "gf": 0,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1537,
-    1493,
-    1504,
-    1493,
-    1479,
-    1484,
-    1478,
-    1485,
-    1473,
-    1472,
-    1488,
-    1497,
-    1487,
-    1481,
-    1486,
-    1487,
-    1485,
-    1499,
-    1506,
-    1495
-   ],
-   "rank": 5,
-   "table": {
-    "pos": 9,
-    "p": 15,
-    "w": 4,
-    "d": 2,
-    "l": 9,
-    "gf": 16,
-    "ga": 25,
-    "pts": 14
+    "gf": 27,
+    "ga": 21,
+    "pts": 25
    }
   },
   {
@@ -495,19 +406,10 @@
    "name": "Altach",
    "slug": "altach",
    "div": "top",
-   "elo": 1491,
-   "change30": -2,
-   "played": 15,
+   "elo": 1494,
+   "change30": 19,
+   "played": 16,
    "form": [
-    {
-     "r": "D",
-     "opp": "Ried",
-     "oppSlug": "ried",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "L",
      "opp": "Hartberg",
@@ -543,10 +445,18 @@
      "ga": 6,
      "ha": "h",
      "date": "2026-12-04"
+    },
+    {
+     "r": "W",
+     "opp": "Tirol",
+     "oppSlug": "tirol",
+     "gf": 3,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1458,
     1448,
     1433,
     1436,
@@ -565,107 +475,108 @@
     1475,
     1483,
     1490,
-    1490
+    1490,
+    1494
    ],
-   "rank": 6,
+   "rank": 5,
    "table": {
-    "pos": 8,
-    "p": 15,
-    "w": 5,
+    "pos": 7,
+    "p": 16,
+    "w": 6,
     "d": 1,
     "l": 9,
-    "gf": 16,
+    "gf": 19,
     "ga": 28,
-    "pts": 16
+    "pts": 19
    }
   },
   {
-   "club": "Ried",
-   "name": "Ried",
-   "slug": "ried",
+   "club": "Austria Vienna",
+   "name": "Austria Vienna",
+   "slug": "austria-vienna",
    "div": "top",
-   "elo": 1467,
-   "change30": -12,
-   "played": 15,
+   "elo": 1490,
+   "change30": 5,
+   "played": 22,
    "form": [
     {
      "r": "D",
-     "opp": "Altach",
-     "oppSlug": "altach",
+     "opp": "Tirol",
+     "oppSlug": "tirol",
      "gf": 1,
      "ga": 1,
      "ha": "a",
-     "date": "2026-10-31"
+     "date": "2026-11-08"
     },
     {
-     "r": "L",
-     "opp": "LASK",
-     "oppSlug": "lask",
-     "gf": 2,
-     "ga": 4,
+     "r": "W",
+     "opp": "Salzburg",
+     "oppSlug": "salzburg",
+     "gf": 1,
+     "ga": 0,
      "ha": "h",
-     "date": "2026-11-07"
+     "date": "2026-11-22"
     },
     {
      "r": "W",
      "opp": "Wolfsberger AC",
      "oppSlug": "wolfsberger-ac",
-     "gf": 2,
+     "gf": 4,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-28"
+    },
+    {
+     "r": "L",
+     "opp": "Sturm Graz",
+     "oppSlug": "sturm-graz",
+     "gf": 0,
      "ga": 1,
      "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "D",
-     "opp": "Hartberg",
-     "oppSlug": "hartberg",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "W",
-     "opp": "Tirol",
-     "oppSlug": "tirol",
-     "gf": 4,
-     "ga": 2,
-     "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "LASK",
+     "oppSlug": "lask",
+     "gf": 1,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1498,
-    1496,
-    1494,
-    1489,
-    1451,
-    1503,
     1493,
-    1477,
+    1504,
+    1493,
+    1479,
     1484,
-    1479,
+    1478,
+    1485,
     1473,
-    1492,
-    1493,
+    1472,
     1488,
-    1488,
-    1479,
-    1464,
-    1474,
-    1463,
-    1466
+    1497,
+    1487,
+    1481,
+    1486,
+    1487,
+    1485,
+    1499,
+    1506,
+    1495,
+    1490
    ],
-   "rank": 7,
+   "rank": 6,
    "table": {
-    "pos": 4,
-    "p": 15,
-    "w": 6,
-    "d": 5,
-    "l": 4,
-    "gf": 27,
-    "ga": 25,
-    "pts": 23
+    "pos": 9,
+    "p": 16,
+    "w": 4,
+    "d": 2,
+    "l": 10,
+    "gf": 17,
+    "ga": 29,
+    "pts": 14
    }
   },
   {
@@ -673,19 +584,10 @@
    "name": "Hartberg",
    "slug": "hartberg",
    "div": "top",
-   "elo": 1454,
-   "change30": 24,
-   "played": 15,
+   "elo": 1469,
+   "change30": 28,
+   "played": 16,
    "form": [
-    {
-     "r": "W",
-     "opp": "Grazer AK",
-     "oppSlug": "grazer-ak",
-     "gf": 4,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-30"
-    },
     {
      "r": "W",
      "opp": "Altach",
@@ -721,10 +623,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "A. Lustenau",
+     "oppSlug": "a-lustenau",
+     "gf": 5,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-11"
     }
    ],
    "spark": [
-    1406,
     1389,
     1383,
     1364,
@@ -743,18 +653,108 @@
     1441,
     1443,
     1452,
-    1453
+    1453,
+    1469
+   ],
+   "rank": 7,
+   "table": {
+    "pos": 5,
+    "p": 16,
+    "w": 7,
+    "d": 3,
+    "l": 6,
+    "gf": 30,
+    "ga": 23,
+    "pts": 24
+   }
+  },
+  {
+   "club": "Ried",
+   "name": "Ried",
+   "slug": "ried",
+   "div": "top",
+   "elo": 1452,
+   "change30": -12,
+   "played": 16,
+   "form": [
+    {
+     "r": "L",
+     "opp": "LASK",
+     "oppSlug": "lask",
+     "gf": 2,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-11-07"
+    },
+    {
+     "r": "W",
+     "opp": "Wolfsberger AC",
+     "oppSlug": "wolfsberger-ac",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "Hartberg",
+     "oppSlug": "hartberg",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "Tirol",
+     "oppSlug": "tirol",
+     "gf": 4,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "SK Rapid",
+     "oppSlug": "sk-rapid",
+     "gf": 0,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-12-12"
+    }
+   ],
+   "spark": [
+    1496,
+    1494,
+    1489,
+    1451,
+    1503,
+    1493,
+    1477,
+    1484,
+    1479,
+    1473,
+    1492,
+    1493,
+    1488,
+    1488,
+    1479,
+    1464,
+    1474,
+    1463,
+    1466,
+    1452
    ],
    "rank": 8,
    "table": {
     "pos": 6,
-    "p": 15,
+    "p": 16,
     "w": 6,
-    "d": 3,
-    "l": 6,
-    "gf": 25,
-    "ga": 23,
-    "pts": 21
+    "d": 5,
+    "l": 5,
+    "gf": 27,
+    "ga": 29,
+    "pts": 23
    }
   },
   {
@@ -762,19 +762,10 @@
    "name": "Tirol",
    "slug": "tirol",
    "div": "top",
-   "elo": 1447,
-   "change30": -8,
-   "played": 15,
+   "elo": 1443,
+   "change30": -6,
+   "played": 16,
    "form": [
-    {
-     "r": "L",
-     "opp": "LASK",
-     "oppSlug": "lask",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "D",
      "opp": "Austria Vienna",
@@ -810,10 +801,18 @@
      "ga": 4,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Altach",
+     "oppSlug": "altach",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-12"
     }
    ],
    "spark": [
-    1426,
     1428,
     1422,
     1422,
@@ -832,17 +831,18 @@
     1449,
     1441,
     1449,
-    1446
+    1446,
+    1443
    ],
    "rank": 9,
    "table": {
-    "pos": 7,
-    "p": 15,
+    "pos": 8,
+    "p": 16,
     "w": 4,
     "d": 4,
-    "l": 7,
+    "l": 8,
     "gf": 19,
-    "ga": 24,
+    "ga": 27,
     "pts": 16
    }
   },
@@ -851,19 +851,10 @@
    "name": "Grazer AK",
    "slug": "grazer-ak",
    "div": "top",
-   "elo": 1401,
-   "change30": -28,
-   "played": 15,
+   "elo": 1393,
+   "change30": -26,
+   "played": 16,
    "form": [
-    {
-     "r": "L",
-     "opp": "Hartberg",
-     "oppSlug": "hartberg",
-     "gf": 0,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-10-30"
-    },
     {
      "r": "L",
      "opp": "A. Lustenau",
@@ -899,10 +890,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "L",
+     "opp": "Sturm Graz",
+     "oppSlug": "sturm-graz",
+     "gf": 1,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1453,
     1445,
     1452,
     1449,
@@ -921,17 +920,18 @@
     1419,
     1409,
     1401,
-    1400
+    1400,
+    1393
    ],
    "rank": 10,
    "table": {
     "pos": 11,
-    "p": 15,
+    "p": 16,
     "w": 3,
     "d": 4,
-    "l": 8,
-    "gf": 13,
-    "ga": 36,
+    "l": 9,
+    "gf": 14,
+    "ga": 39,
     "pts": 13
    }
   },
@@ -940,19 +940,10 @@
    "name": "Wolfsberger AC",
    "slug": "wolfsberger-ac",
    "div": "top",
-   "elo": 1380,
-   "change30": -5,
-   "played": 15,
+   "elo": 1378,
+   "change30": -7,
+   "played": 16,
    "form": [
-    {
-     "r": "D",
-     "opp": "Sturm Graz",
-     "oppSlug": "sturm-graz",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "L",
      "opp": "SK Rapid",
@@ -988,10 +979,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "D",
+     "opp": "Salzburg",
+     "oppSlug": "salzburg",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1435,
     1442,
     1458,
     1463,
@@ -1010,18 +1009,19 @@
     1385,
     1376,
     1367,
-    1379
+    1379,
+    1378
    ],
    "rank": 11,
    "table": {
     "pos": 12,
-    "p": 15,
+    "p": 16,
     "w": 2,
-    "d": 3,
+    "d": 4,
     "l": 10,
-    "gf": 15,
-    "ga": 33,
-    "pts": 9
+    "gf": 17,
+    "ga": 35,
+    "pts": 10
    }
   },
   {
@@ -1029,19 +1029,10 @@
    "name": "A. Lustenau",
    "slug": "a-lustenau",
    "div": "top",
-   "elo": 1362,
-   "change30": -6,
-   "played": 15,
+   "elo": 1347,
+   "change30": -24,
+   "played": 16,
    "form": [
-    {
-     "r": "L",
-     "opp": "Salzburg",
-     "oppSlug": "salzburg",
-     "gf": 1,
-     "ga": 5,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "W",
      "opp": "Grazer AK",
@@ -1077,10 +1068,18 @@
      "ga": 5,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Hartberg",
+     "oppSlug": "hartberg",
+     "gf": 0,
+     "ga": 5,
+     "ha": "h",
+     "date": "2026-12-11"
     }
    ],
    "spark": [
-    1307,
     1304,
     1320,
     1330,
@@ -1099,17 +1098,18 @@
     1371,
     1378,
     1373,
-    1361
+    1361,
+    1347
    ],
    "rank": 12,
    "table": {
     "pos": 10,
-    "p": 15,
+    "p": 16,
     "w": 4,
     "d": 2,
-    "l": 9,
+    "l": 10,
     "gf": 19,
-    "ga": 38,
+    "ga": 43,
     "pts": 14
    }
   }

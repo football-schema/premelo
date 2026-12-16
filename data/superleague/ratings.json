@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:01:15.201Z",
+ "updated": "2026-12-16T07:01:15.645Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-14",
@@ -301,6 +301,14 @@
     1759
    ],
    "rank": 3,
+   "next": {
+    "opp": "Atromitos",
+    "oppSlug": "atromitos",
+    "ha": "a",
+    "kickoff": "2026-12-16T17:00:00.000Z",
+    "win": 0.674,
+    "draw": 0.217
+   },
    "table": {
     "pos": 3,
     "p": 12,
@@ -657,6 +665,14 @@
     1429
    ],
    "rank": 7,
+   "next": {
+    "opp": "AEK Athens",
+    "oppSlug": "aek",
+    "ha": "h",
+    "kickoff": "2026-12-16T17:00:00.000Z",
+    "win": 0.109,
+    "draw": 0.217
+   },
    "table": {
     "pos": 13,
     "p": 13,

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T07:01:15.245Z",
+ "updated": "2026-12-16T07:01:15.669Z",
  "league": "norway",
  "name": "Eliteserien",
- "through": "2026-12-06",
+ "through": "2026-12-13",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -47,7 +47,7 @@
   "top": {
    "top": 4,
    "down": 2,
-   "left": 8,
+   "left": 0,
    "clubs": 16
   }
  },
@@ -57,19 +57,10 @@
    "name": "Bodo/Glimt",
    "slug": "bodo-glimt",
    "div": "top",
-   "elo": 1878,
-   "change30": 22,
-   "played": 28,
+   "elo": 1881,
+   "change30": 17,
+   "played": 29,
    "form": [
-    {
-     "r": "W",
-     "opp": "Viking",
-     "oppSlug": "viking",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-10-30"
-    },
     {
      "r": "W",
      "opp": "Tromso",
@@ -105,10 +96,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Sarpsborg 08",
+     "oppSlug": "sarpsborg-08",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1855,
     1866,
     1870,
     1868,
@@ -127,27 +126,28 @@
     1878,
     1881,
     1896,
-    1874
+    1874,
+    1881
    ],
    "rank": 1,
    "table": {
     "pos": 1,
-    "p": 29,
-    "w": 23,
+    "p": 30,
+    "w": 24,
     "d": 2,
     "l": 4,
-    "gf": 77,
+    "gf": 78,
     "ga": 26,
-    "pts": 71
+    "pts": 74
    },
    "proj": {
-    "pts": 73.7,
-    "first": 0.969,
+    "pts": 74,
+    "first": 1,
     "top": 1,
     "down": 0,
     "pos": [
-     0.969,
-     0.031,
+     1,
+     0,
      0,
      0,
      0,
@@ -170,19 +170,10 @@
    "name": "Viking",
    "slug": "viking",
    "div": "top",
-   "elo": 1785,
-   "change30": 69,
-   "played": 27,
+   "elo": 1760,
+   "change30": 47,
+   "played": 28,
    "form": [
-    {
-     "r": "L",
-     "opp": "Bodo/Glimt",
-     "oppSlug": "bodo-glimt",
-     "gf": 2,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-10-30"
-    },
     {
      "r": "W",
      "opp": "KFUM Oslo",
@@ -218,10 +209,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-12-04"
+    },
+    {
+     "r": "W",
+     "opp": "HamKam",
+     "oppSlug": "hamkam",
+     "gf": 3,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1685,
     1706,
     1695,
     1679,
@@ -240,27 +239,28 @@
     1714,
     1737,
     1778,
-    1786
+    1786,
+    1760
    ],
    "rank": 2,
    "table": {
     "pos": 2,
-    "p": 29,
-    "w": 22,
+    "p": 30,
+    "w": 23,
     "d": 2,
     "l": 5,
-    "gf": 83,
+    "gf": 86,
     "ga": 35,
-    "pts": 68
+    "pts": 71
    },
    "proj": {
-    "pts": 70.8,
-    "first": 0.031,
+    "pts": 71,
+    "first": 0,
     "top": 1,
     "down": 0,
     "pos": [
-     0.031,
-     0.969,
+     0,
+     1,
      0,
      0,
      0,
@@ -283,19 +283,10 @@
    "name": "Rosenborg",
    "slug": "rosenborg",
    "div": "top",
-   "elo": 1710,
-   "change30": 19,
-   "played": 18,
+   "elo": 1718,
+   "change30": 14,
+   "played": 19,
    "form": [
-    {
-     "r": "W",
-     "opp": "Fredrikstad",
-     "oppSlug": "fredrikstad",
-     "gf": 3,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "W",
      "opp": "Start",
@@ -331,10 +322,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "KFUM Oslo",
+     "oppSlug": "kfum-oslo",
+     "gf": 5,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1520,
     1534,
     1534,
     1548,
@@ -353,29 +352,30 @@
     1704,
     1707,
     1715,
-    1709
+    1709,
+    1718
    ],
    "rank": 3,
    "table": {
     "pos": 3,
-    "p": 29,
-    "w": 15,
+    "p": 30,
+    "w": 16,
     "d": 6,
     "l": 8,
-    "gf": 60,
-    "ga": 38,
-    "pts": 51
+    "gf": 65,
+    "ga": 39,
+    "pts": 54
    },
    "proj": {
-    "pts": 53.6,
+    "pts": 54,
     "first": 0,
     "top": 1,
     "down": 0,
     "pos": [
      0,
      0,
-     0.921,
-     0.079,
+     1,
+     0,
      0,
      0,
      0,
@@ -396,19 +396,10 @@
    "name": "Molde",
    "slug": "molde",
    "div": "top",
-   "elo": 1590,
-   "change30": -70,
-   "played": 18,
+   "elo": 1593,
+   "change30": -61,
+   "played": 19,
    "form": [
-    {
-     "r": "L",
-     "opp": "Brann",
-     "oppSlug": "brann",
-     "gf": 2,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Sandefjord",
@@ -444,10 +435,18 @@
      "ga": 5,
      "ha": "h",
      "date": "2026-12-04"
+    },
+    {
+     "r": "D",
+     "opp": "Fredrikstad",
+     "oppSlug": "fredrikstad",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1567,
     1572,
     1581,
     1569,
@@ -466,21 +465,22 @@
     1654,
     1644,
     1630,
-    1589
+    1589,
+    1593
    ],
    "rank": 4,
    "table": {
     "pos": 6,
-    "p": 29,
+    "p": 30,
     "w": 13,
-    "d": 5,
+    "d": 6,
     "l": 11,
-    "gf": 70,
-    "ga": 55,
-    "pts": 44
+    "gf": 72,
+    "ga": 57,
+    "pts": 45
    },
    "proj": {
-    "pts": 45.5,
+    "pts": 45,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -489,8 +489,8 @@
      0,
      0,
      0,
-     0.155,
-     0.845,
+     0,
+     1,
      0,
      0,
      0,
@@ -509,19 +509,10 @@
    "name": "Tromso",
    "slug": "tromso",
    "div": "top",
-   "elo": 1565,
-   "change30": 6,
-   "played": 22,
+   "elo": 1587,
+   "change30": 35,
+   "played": 23,
    "form": [
-    {
-     "r": "L",
-     "opp": "Valerenga",
-     "oppSlug": "valerenga",
-     "gf": 0,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "L",
      "opp": "Bodo/Glimt",
@@ -557,10 +548,18 @@
      "ga": 0,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "W",
+     "opp": "Lillestrom",
+     "oppSlug": "lillestrom",
+     "gf": 3,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1624,
     1604,
     1619,
     1641,
@@ -579,21 +578,22 @@
     1552,
     1548,
     1559,
-    1564
+    1564,
+    1587
    ],
    "rank": 5,
    "table": {
     "pos": 5,
-    "p": 29,
-    "w": 13,
+    "p": 30,
+    "w": 14,
     "d": 8,
     "l": 8,
-    "gf": 53,
+    "gf": 56,
     "ga": 44,
-    "pts": 47
+    "pts": 50
    },
    "proj": {
-    "pts": 48.4,
+    "pts": 50,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -602,8 +602,8 @@
      0,
      0,
      0,
-     0.845,
-     0.155,
+     1,
+     0,
      0,
      0,
      0,
@@ -622,19 +622,10 @@
    "name": "Brann",
    "slug": "brann",
    "div": "top",
-   "elo": 1537,
-   "change30": -44,
-   "played": 28,
+   "elo": 1543,
+   "change30": -41,
+   "played": 29,
    "form": [
-    {
-     "r": "W",
-     "opp": "Molde",
-     "oppSlug": "molde",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "D",
      "opp": "Fredrikstad",
@@ -670,10 +661,18 @@
      "ga": 3,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Aalesund",
+     "oppSlug": "aalesund",
+     "gf": 0,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1590,
     1600,
     1617,
     1630,
@@ -692,21 +691,22 @@
     1551,
     1521,
     1524,
-    1536
+    1536,
+    1543
    ],
    "rank": 6,
    "table": {
     "pos": 7,
-    "p": 29,
+    "p": 30,
     "w": 12,
     "d": 3,
-    "l": 14,
+    "l": 15,
     "gf": 55,
-    "ga": 50,
+    "ga": 52,
     "pts": 39
    },
    "proj": {
-    "pts": 41,
+    "pts": 39,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -731,23 +731,353 @@
    }
   },
   {
+   "club": "Sandefjord",
+   "name": "Sandefjord",
+   "slug": "sandefjord",
+   "div": "top",
+   "elo": 1519,
+   "change30": 25,
+   "played": 19,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Molde",
+     "oppSlug": "molde",
+     "gf": 5,
+     "ga": 5,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "D",
+     "opp": "Kristiansund",
+     "oppSlug": "kristiansund",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "D",
+     "opp": "Tromso",
+     "oppSlug": "tromso",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "D",
+     "opp": "HamKam",
+     "oppSlug": "hamkam",
+     "gf": 3,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "W",
+     "opp": "Valerenga",
+     "oppSlug": "valerenga",
+     "gf": 3,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1474,
+    1465,
+    1471,
+    1459,
+    1454,
+    1439,
+    1455,
+    1452,
+    1468,
+    1470,
+    1461,
+    1465,
+    1468,
+    1468,
+    1488,
+    1494,
+    1501,
+    1485,
+    1500,
+    1519
+   ],
+   "rank": 7,
+   "table": {
+    "pos": 9,
+    "p": 30,
+    "w": 8,
+    "d": 10,
+    "l": 12,
+    "gf": 41,
+    "ga": 46,
+    "pts": 34
+   },
+   "proj": {
+    "pts": 34,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Sarpsborg 08",
+   "name": "Sarpsborg 08",
+   "slug": "sarpsborg-08",
+   "div": "top",
+   "elo": 1514,
+   "change30": 0,
+   "played": 19,
+   "form": [
+    {
+     "r": "L",
+     "opp": "HamKam",
+     "oppSlug": "hamkam",
+     "gf": 0,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "L",
+     "opp": "Lillestrom",
+     "oppSlug": "lillestrom",
+     "gf": 0,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Start",
+     "oppSlug": "start",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "Brann",
+     "oppSlug": "brann",
+     "gf": 3,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Bodo/Glimt",
+     "oppSlug": "bodo-glimt",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1517,
+    1513,
+    1524,
+    1522,
+    1513,
+    1520,
+    1510,
+    1542,
+    1551,
+    1550,
+    1531,
+    1535,
+    1560,
+    1548,
+    1525,
+    1514,
+    1517,
+    1520,
+    1516,
+    1514
+   ],
+   "rank": 8,
+   "table": {
+    "pos": 10,
+    "p": 30,
+    "w": 9,
+    "d": 7,
+    "l": 14,
+    "gf": 36,
+    "ga": 49,
+    "pts": 34
+   },
+   "proj": {
+    "pts": 34,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Kristiansund",
+   "name": "Kristiansund",
+   "slug": "kristiansund",
+   "div": "top",
+   "elo": 1507,
+   "change30": 117,
+   "played": 19,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Valerenga",
+     "oppSlug": "valerenga",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-09"
+    },
+    {
+     "r": "D",
+     "opp": "Sandefjord",
+     "oppSlug": "sandefjord",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Brann",
+     "oppSlug": "brann",
+     "gf": 0,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "Lillestrom",
+     "oppSlug": "lillestrom",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "W",
+     "opp": "Start",
+     "oppSlug": "start",
+     "gf": 3,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1398,
+    1398,
+    1387,
+    1366,
+    1369,
+    1367,
+    1360,
+    1385,
+    1411,
+    1398,
+    1380,
+    1389,
+    1376,
+    1362,
+    1385,
+    1390,
+    1383,
+    1412,
+    1439,
+    1507
+   ],
+   "rank": 9,
+   "table": {
+    "pos": 13,
+    "p": 30,
+    "w": 9,
+    "d": 6,
+    "l": 15,
+    "gf": 39,
+    "ga": 56,
+    "pts": 33
+   },
+   "proj": {
+    "pts": 33,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
    "club": "Valerenga",
    "name": "Valerenga",
    "slug": "valerenga",
    "div": "top",
-   "elo": 1521,
-   "change30": -19,
-   "played": 18,
+   "elo": 1502,
+   "change30": -33,
+   "played": 19,
    "form": [
-    {
-     "r": "W",
-     "opp": "Tromso",
-     "oppSlug": "tromso",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
     {
      "r": "L",
      "opp": "Kristiansund",
@@ -783,10 +1113,18 @@
      "ga": 3,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "L",
+     "opp": "Sandefjord",
+     "oppSlug": "sandefjord",
+     "gf": 0,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1532,
     1535,
     1519,
     1537,
@@ -805,360 +1143,22 @@
     1535,
     1544,
     1515,
-    1520
-   ],
-   "rank": 7,
-   "table": {
-    "pos": 11,
-    "p": 29,
-    "w": 9,
-    "d": 6,
-    "l": 14,
-    "gf": 49,
-    "ga": 59,
-    "pts": 33
-   },
-   "proj": {
-    "pts": 34.1,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.257,
-     0.234,
-     0.051,
-     0.004,
-     0.441,
-     0.012,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Sarpsborg 08",
-   "name": "Sarpsborg 08",
-   "slug": "sarpsborg-08",
-   "div": "top",
-   "elo": 1517,
-   "change30": -8,
-   "played": 18,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Kristiansund",
-     "oppSlug": "kristiansund",
-     "gf": 2,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "L",
-     "opp": "HamKam",
-     "oppSlug": "hamkam",
-     "gf": 0,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "L",
-     "opp": "Lillestrom",
-     "oppSlug": "lillestrom",
-     "gf": 0,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Start",
-     "oppSlug": "start",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "W",
-     "opp": "Brann",
-     "oppSlug": "brann",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1505,
-    1517,
-    1513,
-    1524,
-    1522,
-    1513,
     1520,
-    1510,
-    1542,
-    1551,
-    1550,
-    1531,
-    1535,
-    1560,
-    1548,
-    1525,
-    1514,
-    1517,
-    1520,
-    1516
-   ],
-   "rank": 8,
-   "table": {
-    "pos": 8,
-    "p": 29,
-    "w": 9,
-    "d": 7,
-    "l": 13,
-    "gf": 36,
-    "ga": 48,
-    "pts": 34
-   },
-   "proj": {
-    "pts": 34.2,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.075,
-     0.268,
-     0.532,
-     0.123,
-     0.003,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Lillestrom",
-   "name": "Lillestrom",
-   "slug": "lillestrom",
-   "div": "top",
-   "elo": 1501,
-   "change30": -25,
-   "played": 26,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Start",
-     "oppSlug": "start",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Aalesund",
-     "oppSlug": "aalesund",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "W",
-     "opp": "Sarpsborg 08",
-     "oppSlug": "sarpsborg-08",
-     "gf": 2,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "W",
-     "opp": "HamKam",
-     "oppSlug": "hamkam",
-     "gf": 2,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-30"
-    },
-    {
-     "r": "L",
-     "opp": "Kristiansund",
-     "oppSlug": "kristiansund",
-     "gf": 0,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1580,
-    1583,
-    1549,
-    1569,
-    1575,
-    1559,
-    1518,
-    1551,
-    1560,
-    1561,
-    1545,
-    1541,
-    1533,
-    1526,
-    1531,
-    1528,
-    1532,
-    1524,
-    1497,
-    1501
-   ],
-   "rank": 9,
-   "table": {
-    "pos": 4,
-    "p": 29,
-    "w": 16,
-    "d": 3,
-    "l": 10,
-    "gf": 43,
-    "ga": 39,
-    "pts": 51
-   },
-   "proj": {
-    "pts": 52.3,
-    "first": 0,
-    "top": 1,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0.079,
-     0.921,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Sandefjord",
-   "name": "Sandefjord",
-   "slug": "sandefjord",
-   "div": "top",
-   "elo": 1500,
-   "change30": 12,
-   "played": 18,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Aalesund",
-     "oppSlug": "aalesund",
-     "gf": 4,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
-    {
-     "r": "D",
-     "opp": "Molde",
-     "oppSlug": "molde",
-     "gf": 5,
-     "ga": 5,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "D",
-     "opp": "Kristiansund",
-     "oppSlug": "kristiansund",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "D",
-     "opp": "Tromso",
-     "oppSlug": "tromso",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "D",
-     "opp": "HamKam",
-     "oppSlug": "hamkam",
-     "gf": 3,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1479,
-    1474,
-    1465,
-    1471,
-    1459,
-    1454,
-    1439,
-    1455,
-    1452,
-    1468,
-    1470,
-    1461,
-    1465,
-    1468,
-    1468,
-    1488,
-    1494,
-    1501,
-    1485,
-    1500
+    1502
    ],
    "rank": 10,
    "table": {
-    "pos": 13,
-    "p": 29,
-    "w": 7,
-    "d": 10,
-    "l": 12,
-    "gf": 38,
-    "ga": 46,
-    "pts": 31
+    "pos": 12,
+    "p": 30,
+    "w": 9,
+    "d": 6,
+    "l": 15,
+    "gf": 49,
+    "ga": 62,
+    "pts": 33
    },
    "proj": {
-    "pts": 32.6,
+    "pts": 33,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -1170,13 +1170,13 @@
      0,
      0,
      0,
-     0.136,
-     0.237,
-     0.075,
-     0.007,
-     0.153,
-     0.291,
-     0.103,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
      0,
      0
     ]
@@ -1187,19 +1187,10 @@
    "name": "Fredrikstad",
    "slug": "fredrikstad",
    "div": "top",
-   "elo": 1487,
-   "change30": 5,
-   "played": 18,
+   "elo": 1483,
+   "change30": 4,
+   "played": 19,
    "form": [
-    {
-     "r": "L",
-     "opp": "Rosenborg",
-     "oppSlug": "rosenborg",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "D",
      "opp": "Brann",
@@ -1235,10 +1226,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-12-06"
+    },
+    {
+     "r": "D",
+     "opp": "Molde",
+     "oppSlug": "molde",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1488,
     1485,
     1457,
     1450,
@@ -1257,21 +1256,22 @@
     1479,
     1480,
     1481,
-    1486
+    1486,
+    1483
    ],
    "rank": 11,
    "table": {
-    "pos": 9,
-    "p": 29,
+    "pos": 8,
+    "p": 30,
     "w": 9,
-    "d": 7,
+    "d": 8,
     "l": 13,
-    "gf": 36,
-    "ga": 51,
-    "pts": 34
+    "gf": 38,
+    "ga": 53,
+    "pts": 35
    },
    "proj": {
-    "pts": 35.2,
+    "pts": 35,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -1283,11 +1283,124 @@
      0,
      0,
      0,
-     0.456,
-     0.168,
-     0.301,
-     0.074,
-     0.002,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Lillestrom",
+   "name": "Lillestrom",
+   "slug": "lillestrom",
+   "div": "top",
+   "elo": 1479,
+   "change30": -52,
+   "played": 27,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Aalesund",
+     "oppSlug": "aalesund",
+     "gf": 3,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "W",
+     "opp": "Sarpsborg 08",
+     "oppSlug": "sarpsborg-08",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "HamKam",
+     "oppSlug": "hamkam",
+     "gf": 2,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-30"
+    },
+    {
+     "r": "L",
+     "opp": "Kristiansund",
+     "oppSlug": "kristiansund",
+     "gf": 0,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Tromso",
+     "oppSlug": "tromso",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1583,
+    1549,
+    1569,
+    1575,
+    1559,
+    1518,
+    1551,
+    1560,
+    1561,
+    1545,
+    1541,
+    1533,
+    1526,
+    1531,
+    1528,
+    1532,
+    1524,
+    1497,
+    1501,
+    1479
+   ],
+   "rank": 12,
+   "table": {
+    "pos": 4,
+    "p": 30,
+    "w": 16,
+    "d": 3,
+    "l": 11,
+    "gf": 43,
+    "ga": 42,
+    "pts": 51
+   },
+   "proj": {
+    "pts": 51,
+    "first": 0,
+    "top": 1,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -1300,19 +1413,10 @@
    "name": "Aalesund",
    "slug": "aalesund",
    "div": "top",
-   "elo": 1447,
-   "change30": -28,
-   "played": 18,
+   "elo": 1441,
+   "change30": -30,
+   "played": 19,
    "form": [
-    {
-     "r": "L",
-     "opp": "Sandefjord",
-     "oppSlug": "sandefjord",
-     "gf": 3,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
     {
      "r": "L",
      "opp": "Lillestrom",
@@ -1348,10 +1452,18 @@
      "ga": 4,
      "ha": "h",
      "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Brann",
+     "oppSlug": "brann",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1462,
     1446,
     1437,
     1418,
@@ -1370,360 +1482,22 @@
     1471,
     1468,
     1461,
-    1446
-   ],
-   "rank": 12,
-   "table": {
-    "pos": 15,
-    "p": 29,
-    "w": 5,
-    "d": 10,
-    "l": 14,
-    "gf": 51,
-    "ga": 70,
-    "pts": 25
-   },
-   "proj": {
-    "pts": 25.8,
-    "first": 0,
-    "top": 0,
-    "down": 1,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.509,
-     0.491
-    ]
-   }
-  },
-  {
-   "club": "Kristiansund",
-   "name": "Kristiansund",
-   "slug": "kristiansund",
-   "div": "top",
-   "elo": 1439,
-   "change30": 54,
-   "played": 18,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Sarpsborg 08",
-     "oppSlug": "sarpsborg-08",
-     "gf": 4,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Valerenga",
-     "oppSlug": "valerenga",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-09"
-    },
-    {
-     "r": "D",
-     "opp": "Sandefjord",
-     "oppSlug": "sandefjord",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Brann",
-     "oppSlug": "brann",
-     "gf": 0,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "W",
-     "opp": "Lillestrom",
-     "oppSlug": "lillestrom",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1401,
-    1398,
-    1398,
-    1387,
-    1366,
-    1369,
-    1367,
-    1360,
-    1385,
-    1411,
-    1398,
-    1380,
-    1389,
-    1376,
-    1362,
-    1385,
-    1390,
-    1383,
-    1412,
-    1439
+    1446,
+    1441
    ],
    "rank": 13,
    "table": {
-    "pos": 14,
-    "p": 29,
-    "w": 8,
-    "d": 6,
-    "l": 15,
-    "gf": 36,
-    "ga": 55,
-    "pts": 30
+    "pos": 15,
+    "p": 30,
+    "w": 6,
+    "d": 10,
+    "l": 14,
+    "gf": 53,
+    "ga": 70,
+    "pts": 28
    },
    "proj": {
-    "pts": 31.2,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.16,
-     0.153,
-     0.687,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "KFUM Oslo",
-   "name": "KFUM Oslo",
-   "slug": "kfum-oslo",
-   "div": "top",
-   "elo": 1430,
-   "change30": -4,
-   "played": 18,
-   "form": [
-    {
-     "r": "D",
-     "opp": "HamKam",
-     "oppSlug": "hamkam",
-     "gf": 2,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "L",
-     "opp": "Viking",
-     "oppSlug": "viking",
-     "gf": 1,
-     "ga": 5,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "L",
-     "opp": "Brann",
-     "oppSlug": "brann",
-     "gf": 3,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Bodo/Glimt",
-     "oppSlug": "bodo-glimt",
-     "gf": 0,
-     "ga": 6,
-     "ha": "a",
-     "date": "2026-11-28"
-    },
-    {
-     "r": "W",
-     "opp": "Fredrikstad",
-     "oppSlug": "fredrikstad",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1508,
-    1510,
-    1506,
-    1495,
-    1462,
-    1453,
-    1473,
-    1447,
-    1422,
-    1419,
-    1417,
-    1429,
-    1437,
-    1439,
-    1446,
-    1434,
-    1435,
-    1445,
-    1435,
-    1430
-   ],
-   "rank": 14,
-   "table": {
-    "pos": 10,
-    "p": 29,
-    "w": 9,
-    "d": 7,
-    "l": 13,
-    "gf": 38,
-    "ga": 57,
-    "pts": 34
-   },
-   "proj": {
-    "pts": 34.3,
-    "first": 0,
-    "top": 0,
-    "down": 0,
-    "pos": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.07,
-     0.08,
-     0.037,
-     0.792,
-     0.021,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "club": "Start",
-   "name": "Start",
-   "slug": "start",
-   "div": "top",
-   "elo": 1413,
-   "change30": -36,
-   "played": 17,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Lillestrom",
-     "oppSlug": "lillestrom",
-     "gf": 0,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "L",
-     "opp": "Rosenborg",
-     "oppSlug": "rosenborg",
-     "gf": 1,
-     "ga": 4,
-     "ha": "a",
-     "date": "2026-11-07"
-    },
-    {
-     "r": "W",
-     "opp": "Valerenga",
-     "oppSlug": "valerenga",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
-    {
-     "r": "W",
-     "opp": "Sarpsborg 08",
-     "oppSlug": "sarpsborg-08",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "L",
-     "opp": "Tromso",
-     "oppSlug": "tromso",
-     "gf": 0,
-     "ga": 5,
-     "ha": "a",
-     "date": "2026-12-06"
-    }
-   ],
-   "spark": [
-    1406,
-    1425,
-    1427,
-    1417,
-    1403,
-    1417,
-    1418,
-    1427,
-    1478,
-    1470,
-    1462,
-    1464,
-    1461,
-    1448,
-    1442,
-    1449,
-    1436,
-    1427,
-    1417,
-    1412
-   ],
-   "rank": 15,
-   "table": {
-    "pos": 16,
-    "p": 29,
-    "w": 7,
-    "d": 4,
-    "l": 18,
-    "gf": 31,
-    "ga": 66,
-    "pts": 25
-   },
-   "proj": {
-    "pts": 26.5,
+    "pts": 28,
     "first": 0,
     "top": 0,
     "down": 1,
@@ -1742,8 +1516,8 @@
      0,
      0,
      0,
-     0.491,
-     0.509
+     1,
+     0
     ]
    }
   },
@@ -1752,19 +1526,10 @@
    "name": "HamKam",
    "slug": "hamkam",
    "div": "top",
-   "elo": 1406,
-   "change30": 0,
-   "played": 19,
+   "elo": 1431,
+   "change30": 14,
+   "played": 20,
    "form": [
-    {
-     "r": "D",
-     "opp": "KFUM Oslo",
-     "oppSlug": "kfum-oslo",
-     "gf": 2,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
     {
      "r": "W",
      "opp": "Sarpsborg 08",
@@ -1800,10 +1565,18 @@
      "ga": 3,
      "ha": "h",
      "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Viking",
+     "oppSlug": "viking",
+     "gf": 0,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-13"
     }
    ],
    "spark": [
-    1448,
     1457,
     1437,
     1425,
@@ -1822,21 +1595,22 @@
     1417,
     1416,
     1421,
-    1406
+    1406,
+    1431
    ],
-   "rank": 16,
+   "rank": 14,
    "table": {
-    "pos": 12,
-    "p": 29,
+    "pos": 14,
+    "p": 30,
     "w": 8,
     "d": 8,
-    "l": 13,
+    "l": 14,
     "gf": 41,
-    "ga": 58,
+    "ga": 61,
     "pts": 32
    },
    "proj": {
-    "pts": 32.1,
+    "pts": 32,
     "first": 0,
     "top": 0,
     "down": 0,
@@ -1848,15 +1622,241 @@
      0,
      0,
      0,
-     0.007,
-     0.014,
-     0.005,
-     0.001,
-     0.22,
-     0.544,
-     0.21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
      0,
      0
+    ]
+   }
+  },
+  {
+   "club": "KFUM Oslo",
+   "name": "KFUM Oslo",
+   "slug": "kfum-oslo",
+   "div": "top",
+   "elo": 1423,
+   "change30": -12,
+   "played": 19,
+   "form": [
+    {
+     "r": "L",
+     "opp": "Viking",
+     "oppSlug": "viking",
+     "gf": 1,
+     "ga": 5,
+     "ha": "a",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "L",
+     "opp": "Brann",
+     "oppSlug": "brann",
+     "gf": 3,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Bodo/Glimt",
+     "oppSlug": "bodo-glimt",
+     "gf": 0,
+     "ga": 6,
+     "ha": "a",
+     "date": "2026-11-28"
+    },
+    {
+     "r": "W",
+     "opp": "Fredrikstad",
+     "oppSlug": "fredrikstad",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Rosenborg",
+     "oppSlug": "rosenborg",
+     "gf": 1,
+     "ga": 5,
+     "ha": "a",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1510,
+    1506,
+    1495,
+    1462,
+    1453,
+    1473,
+    1447,
+    1422,
+    1419,
+    1417,
+    1429,
+    1437,
+    1439,
+    1446,
+    1434,
+    1435,
+    1445,
+    1435,
+    1430,
+    1423
+   ],
+   "rank": 15,
+   "table": {
+    "pos": 11,
+    "p": 30,
+    "w": 9,
+    "d": 7,
+    "l": 14,
+    "gf": 39,
+    "ga": 62,
+    "pts": 34
+   },
+   "proj": {
+    "pts": 34,
+    "first": 0,
+    "top": 0,
+    "down": 0,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "club": "Start",
+   "name": "Start",
+   "slug": "start",
+   "div": "top",
+   "elo": 1345,
+   "change30": -91,
+   "played": 18,
+   "form": [
+    {
+     "r": "L",
+     "opp": "Rosenborg",
+     "oppSlug": "rosenborg",
+     "gf": 1,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-11-07"
+    },
+    {
+     "r": "W",
+     "opp": "Valerenga",
+     "oppSlug": "valerenga",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "W",
+     "opp": "Sarpsborg 08",
+     "oppSlug": "sarpsborg-08",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "L",
+     "opp": "Tromso",
+     "oppSlug": "tromso",
+     "gf": 0,
+     "ga": 5,
+     "ha": "a",
+     "date": "2026-12-06"
+    },
+    {
+     "r": "L",
+     "opp": "Kristiansund",
+     "oppSlug": "kristiansund",
+     "gf": 1,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1425,
+    1427,
+    1417,
+    1403,
+    1417,
+    1418,
+    1427,
+    1478,
+    1470,
+    1462,
+    1464,
+    1461,
+    1448,
+    1442,
+    1449,
+    1436,
+    1427,
+    1417,
+    1412,
+    1345
+   ],
+   "rank": 16,
+   "table": {
+    "pos": 16,
+    "p": 30,
+    "w": 7,
+    "d": 4,
+    "l": 19,
+    "gf": 32,
+    "ga": 69,
+    "pts": 25
+   },
+   "proj": {
+    "pts": 25,
+    "first": 0,
+    "top": 0,
+    "down": 1,
+    "pos": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
     ]
    }
   }

@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "league": "Austrian Bundesliga",
  "from": "2000-01",
  "test": null,
  "all": {
-  "matches": 2728,
+  "matches": 2734,
   "model": {
-   "logloss": 1.003,
+   "logloss": 1.0027,
    "rps": 0.2068,
-   "brier": 0.5992
+   "brier": 0.5991
   },
   "elo": {
-   "logloss": 1.003,
+   "logloss": 1.0027,
    "rps": 0.2068,
-   "brier": 0.5992
+   "brier": 0.5991
   },
   "market": {
-   "logloss": 0.9961,
-   "rps": 0.2049,
-   "brier": 0.595
+   "logloss": 0.9959,
+   "rps": 0.2048,
+   "brier": 0.5949
   }
  },
  "params": {
@@ -353,22 +353,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 90,
-   "withOdds": 90,
+   "matches": 96,
+   "withOdds": 96,
    "model": {
-    "logloss": 0.9354,
-    "rps": 0.1983,
-    "brier": 0.5528
+    "logloss": 0.9318,
+    "rps": 0.1969,
+    "brier": 0.5511
    },
    "market": {
-    "logloss": 0.9032,
-    "rps": 0.1886,
-    "brier": 0.5303
+    "logloss": 0.9017,
+    "rps": 0.1877,
+    "brier": 0.5295
    },
    "baseline": {
-    "logloss": 1.0458,
-    "rps": 0.2375,
-    "brier": 0.632
+    "logloss": 1.0476,
+    "rps": 0.2386,
+    "brier": 0.6334
    }
   }
  ],
@@ -387,15 +387,15 @@
   },
   {
    "bucket": "20-30%",
-   "matches": 425,
+   "matches": 426,
    "predicted": 0.252,
    "actual": 0.261
   },
   {
    "bucket": "30-40%",
-   "matches": 523,
+   "matches": 525,
    "predicted": 0.348,
-   "actual": 0.371
+   "actual": 0.37
   },
   {
    "bucket": "40-50%",
@@ -411,21 +411,21 @@
   },
   {
    "bucket": "60-70%",
-   "matches": 253,
+   "matches": 254,
    "predicted": 0.645,
-   "actual": 0.613
+   "actual": 0.614
   },
   {
    "bucket": "70-80%",
-   "matches": 143,
-   "predicted": 0.744,
-   "actual": 0.734
+   "matches": 144,
+   "predicted": 0.743,
+   "actual": 0.736
   },
   {
    "bucket": "80-90%",
-   "matches": 79,
-   "predicted": 0.848,
-   "actual": 0.81
+   "matches": 80,
+   "predicted": 0.847,
+   "actual": 0.8
   },
   {
    "bucket": "90-100%",
