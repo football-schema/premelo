@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T07:01:15.637Z",
+ "updated": "2026-12-17T07:01:13.922Z",
  "league": "scotland",
  "name": "Scottish Premiership",
- "through": "2026-12-13",
+ "through": "2026-12-15",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -1029,7 +1029,7 @@
    "slug": "partick",
    "div": "second",
    "elo": 1345,
-   "change30": 11,
+   "change30": 4,
    "played": 18,
    "form": [
     {
@@ -1110,6 +1110,95 @@
     "gf": 28,
     "ga": 11,
     "pts": 38
+   }
+  },
+  {
+   "club": "Dunfermline",
+   "name": "Dunfermline",
+   "slug": "dunfermline",
+   "div": "second",
+   "elo": 1326,
+   "change30": 27,
+   "played": 18,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Raith Rvs",
+     "oppSlug": "raith-rvs",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-06"
+    },
+    {
+     "r": "W",
+     "opp": "Arbroath",
+     "oppSlug": "arbroath",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-01"
+    },
+    {
+     "r": "D",
+     "opp": "Partick Thistle",
+     "oppSlug": "partick",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-05"
+    },
+    {
+     "r": "W",
+     "opp": "Stenhousemuir",
+     "oppSlug": "stenhousemuir",
+     "gf": 6,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-12"
+    },
+    {
+     "r": "W",
+     "opp": "Morton",
+     "oppSlug": "morton",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-15"
+    }
+   ],
+   "spark": [
+    1205,
+    1180,
+    1193,
+    1203,
+    1201,
+    1201,
+    1216,
+    1227,
+    1256,
+    1254,
+    1265,
+    1270,
+    1280,
+    1295,
+    1295,
+    1299,
+    1305,
+    1307,
+    1320,
+    1326
+   ],
+   "rank": 2,
+   "table": {
+    "pos": 2,
+    "p": 18,
+    "w": 9,
+    "d": 8,
+    "l": 1,
+    "gf": 24,
+    "ga": 8,
+    "pts": 35
    }
   },
   {
@@ -1202,101 +1291,12 @@
    }
   },
   {
-   "club": "Dunfermline",
-   "name": "Dunfermline",
-   "slug": "dunfermline",
-   "div": "second",
-   "elo": 1320,
-   "change30": 21,
-   "played": 17,
-   "form": [
-    {
-     "r": "W",
-     "opp": "Inverness CT",
-     "oppSlug": "inverness-c",
-     "gf": 5,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-10-31"
-    },
-    {
-     "r": "D",
-     "opp": "Raith Rvs",
-     "oppSlug": "raith-rvs",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-06"
-    },
-    {
-     "r": "W",
-     "opp": "Arbroath",
-     "oppSlug": "arbroath",
-     "gf": 1,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-12-01"
-    },
-    {
-     "r": "D",
-     "opp": "Partick Thistle",
-     "oppSlug": "partick",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-12-05"
-    },
-    {
-     "r": "W",
-     "opp": "Stenhousemuir",
-     "oppSlug": "stenhousemuir",
-     "gf": 6,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-12-12"
-    }
-   ],
-   "spark": [
-    1174,
-    1205,
-    1180,
-    1193,
-    1203,
-    1201,
-    1201,
-    1216,
-    1227,
-    1256,
-    1254,
-    1265,
-    1270,
-    1280,
-    1295,
-    1295,
-    1299,
-    1305,
-    1307,
-    1320
-   ],
-   "rank": 2,
-   "table": {
-    "pos": 2,
-    "p": 17,
-    "w": 8,
-    "d": 8,
-    "l": 1,
-    "gf": 23,
-    "ga": 8,
-    "pts": 32
-   }
-  },
-  {
    "club": "Livingston",
    "name": "Livingston",
    "slug": "livingston",
    "div": "second",
    "elo": 1313,
-   "change30": 3,
+   "change30": 6,
    "played": 18,
    "form": [
     {
@@ -1385,7 +1385,7 @@
    "slug": "inverness-c",
    "div": "second",
    "elo": 1266,
-   "change30": 5,
+   "change30": 13,
    "played": 18,
    "form": [
     {
@@ -1474,7 +1474,7 @@
    "slug": "raith-rvs",
    "div": "second",
    "elo": 1223,
-   "change30": -12,
+   "change30": -16,
    "played": 18,
    "form": [
     {
@@ -1563,7 +1563,7 @@
    "slug": "ayr",
    "div": "second",
    "elo": 1149,
-   "change30": 4,
+   "change30": 8,
    "played": 17,
    "form": [
     {
@@ -1652,7 +1652,7 @@
    "slug": "stenhousemuir",
    "div": "second",
    "elo": 1056,
-   "change30": -5,
+   "change30": -7,
    "played": 18,
    "form": [
     {
@@ -1827,19 +1827,10 @@
    "name": "Morton",
    "slug": "morton",
    "div": "second",
-   "elo": 1036,
-   "change30": 24,
-   "played": 16,
+   "elo": 1029,
+   "change30": 13,
+   "played": 17,
    "form": [
-    {
-     "r": "W",
-     "opp": "Partick Thistle",
-     "oppSlug": "partick",
-     "gf": 3,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "W",
      "opp": "Stenhousemuir",
@@ -1875,10 +1866,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-12-12"
+    },
+    {
+     "r": "L",
+     "opp": "Dunfermline",
+     "oppSlug": "dunfermline",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-15"
     }
    ],
    "spark": [
-    1107,
     1109,
     1113,
     1114,
@@ -1897,17 +1896,18 @@
     1012,
     1016,
     1019,
-    1036
+    1036,
+    1029
    ],
    "rank": 9,
    "table": {
     "pos": 9,
-    "p": 16,
+    "p": 17,
     "w": 5,
     "d": 1,
-    "l": 10,
+    "l": 11,
     "gf": 20,
-    "ga": 29,
+    "ga": 30,
     "pts": 16
    }
   },
@@ -1917,7 +1917,7 @@
    "slug": "queens-park",
    "div": "second",
    "elo": 985,
-   "change30": -17,
+   "change30": -15,
    "played": 18,
    "form": [
     {

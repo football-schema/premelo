@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T07:01:15.645Z",
+ "updated": "2026-12-17T07:01:13.931Z",
  "league": "superleague",
  "name": "Super League",
- "through": "2026-12-14",
+ "through": "2026-12-16",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -213,7 +213,7 @@
    ],
    "rank": 2,
    "table": {
-    "pos": 2,
+    "pos": 3,
     "p": 13,
     "w": 10,
     "d": 2,
@@ -221,103 +221,6 @@
     "gf": 26,
     "ga": 8,
     "pts": 32
-   }
-  },
-  {
-   "club": "AEK",
-   "name": "AEK Athens",
-   "slug": "aek",
-   "div": "top",
-   "elo": 1759,
-   "change30": 1,
-   "played": 20,
-   "form": [
-    {
-     "r": "L",
-     "opp": "Panathinaikos",
-     "oppSlug": "panathinaikos",
-     "gf": 0,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-01"
-    },
-    {
-     "r": "W",
-     "opp": "Levadiakos",
-     "oppSlug": "levadiakos",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "W",
-     "opp": "Kalamata",
-     "oppSlug": "kalamata",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
-    {
-     "r": "W",
-     "opp": "PAOK",
-     "oppSlug": "paok",
-     "gf": 3,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "W",
-     "opp": "Volos NFC",
-     "oppSlug": "volos-nfc",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-12-13"
-    }
-   ],
-   "spark": [
-    1741,
-    1738,
-    1747,
-    1750,
-    1768,
-    1775,
-    1762,
-    1779,
-    1777,
-    1763,
-    1763,
-    1776,
-    1764,
-    1760,
-    1758,
-    1766,
-    1763,
-    1771,
-    1770,
-    1759
-   ],
-   "rank": 3,
-   "next": {
-    "opp": "Atromitos",
-    "oppSlug": "atromitos",
-    "ha": "a",
-    "kickoff": "2026-12-16T17:00:00.000Z",
-    "win": 0.674,
-    "draw": 0.217
-   },
-   "table": {
-    "pos": 3,
-    "p": 12,
-    "w": 9,
-    "d": 2,
-    "l": 1,
-    "gf": 31,
-    "ga": 8,
-    "pts": 29
    }
   },
   {
@@ -397,7 +300,7 @@
     1660,
     1662
    ],
-   "rank": 4,
+   "rank": 3,
    "table": {
     "pos": 4,
     "p": 14,
@@ -407,6 +310,184 @@
     "gf": 28,
     "ga": 18,
     "pts": 25
+   }
+  },
+  {
+   "club": "AEK",
+   "name": "AEK Athens",
+   "slug": "aek",
+   "div": "top",
+   "elo": 1630,
+   "change30": -128,
+   "played": 21,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Levadiakos",
+     "oppSlug": "levadiakos",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "W",
+     "opp": "Kalamata",
+     "oppSlug": "kalamata",
+     "gf": 1,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "W",
+     "opp": "PAOK",
+     "oppSlug": "paok",
+     "gf": 3,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "Volos NFC",
+     "oppSlug": "volos-nfc",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-13"
+    },
+    {
+     "r": "W",
+     "opp": "Atromitos",
+     "oppSlug": "atromitos",
+     "gf": 3,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-16"
+    }
+   ],
+   "spark": [
+    1738,
+    1747,
+    1750,
+    1768,
+    1775,
+    1762,
+    1779,
+    1777,
+    1763,
+    1763,
+    1776,
+    1764,
+    1760,
+    1758,
+    1766,
+    1763,
+    1771,
+    1770,
+    1759,
+    1630
+   ],
+   "rank": 4,
+   "table": {
+    "pos": 2,
+    "p": 13,
+    "w": 10,
+    "d": 2,
+    "l": 1,
+    "gf": 34,
+    "ga": 8,
+    "pts": 32
+   }
+  },
+  {
+   "club": "Atromitos",
+   "name": "Atromitos",
+   "slug": "atromitos",
+   "div": "top",
+   "elo": 1558,
+   "change30": 104,
+   "played": 14,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Levadiakos",
+     "oppSlug": "levadiakos",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "L",
+     "opp": "Panathinaikos",
+     "oppSlug": "panathinaikos",
+     "gf": 0,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "L",
+     "opp": "Panetolikos",
+     "oppSlug": "panetolikos",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-07"
+    },
+    {
+     "r": "L",
+     "opp": "Olympiacos",
+     "oppSlug": "olympiakos",
+     "gf": 1,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
+    },
+    {
+     "r": "L",
+     "opp": "AEK Athens",
+     "oppSlug": "aek",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-16"
+    }
+   ],
+   "spark": [
+    1422,
+    1384,
+    1385,
+    1411,
+    1396,
+    1446,
+    1447,
+    1447,
+    1430,
+    1442,
+    1426,
+    1425,
+    1413,
+    1426,
+    1454,
+    1449,
+    1441,
+    1437,
+    1429,
+    1558
+   ],
+   "rank": 5,
+   "table": {
+    "pos": 13,
+    "p": 14,
+    "w": 1,
+    "d": 4,
+    "l": 9,
+    "gf": 12,
+    "ga": 24,
+    "pts": 7
    }
   },
   {
@@ -486,7 +567,7 @@
     1529,
     1522
    ],
-   "rank": 5,
+   "rank": 6,
    "table": {
     "pos": 5,
     "p": 14,
@@ -575,7 +656,7 @@
     1435,
     1440
    ],
-   "rank": 6,
+   "rank": 7,
    "table": {
     "pos": 7,
     "p": 14,
@@ -585,103 +666,6 @@
     "gf": 23,
     "ga": 24,
     "pts": 19
-   }
-  },
-  {
-   "club": "Atromitos",
-   "name": "Atromitos",
-   "slug": "atromitos",
-   "div": "top",
-   "elo": 1429,
-   "change30": -25,
-   "played": 13,
-   "form": [
-    {
-     "r": "D",
-     "opp": "OFI",
-     "oppSlug": "ofi-crete",
-     "gf": 0,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "D",
-     "opp": "Levadiakos",
-     "oppSlug": "levadiakos",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Panathinaikos",
-     "oppSlug": "panathinaikos",
-     "gf": 0,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "L",
-     "opp": "Panetolikos",
-     "oppSlug": "panetolikos",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-12-07"
-    },
-    {
-     "r": "L",
-     "opp": "Olympiacos",
-     "oppSlug": "olympiakos",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-12-13"
-    }
-   ],
-   "spark": [
-    1429,
-    1422,
-    1384,
-    1385,
-    1411,
-    1396,
-    1446,
-    1447,
-    1447,
-    1430,
-    1442,
-    1426,
-    1425,
-    1413,
-    1426,
-    1454,
-    1449,
-    1441,
-    1437,
-    1429
-   ],
-   "rank": 7,
-   "next": {
-    "opp": "AEK Athens",
-    "oppSlug": "aek",
-    "ha": "h",
-    "kickoff": "2026-12-16T17:00:00.000Z",
-    "win": 0.109,
-    "draw": 0.217
-   },
-   "table": {
-    "pos": 13,
-    "p": 13,
-    "w": 1,
-    "d": 4,
-    "l": 8,
-    "gf": 12,
-    "ga": 21,
-    "pts": 7
    }
   },
   {

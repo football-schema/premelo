@@ -6,7 +6,7 @@
    "@type": "Dataset",
    "name": "premelo: Premier League ratings and forecasts",
    "publisher": "premelo (https://github.com/football-schema/premelo)",
-   "updated": "2026-12-16T07:01:09.578Z",
+   "updated": "2026-12-17T07:01:07.734Z",
    "schemaVersion": "0.0.3",
    "includes": [
     "pl/forecasts.jsonld"

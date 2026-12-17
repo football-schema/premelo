@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:01:16.209Z",
+ "updated": "2026-12-17T07:01:14.505Z",
  "up": [
   {
    "league": "ireland",
@@ -8,6 +8,14 @@
    "name": "UC Dublin",
    "elo": 1130,
    "change": 255
+  },
+  {
+   "league": "superleague",
+   "leagueName": "Super League",
+   "slug": "atromitos",
+   "name": "Atromitos",
+   "elo": 1558,
+   "change": 121
   },
   {
    "league": "sweden",
@@ -72,17 +80,17 @@
    "name": "Drogheda",
    "elo": 1271,
    "change": 31
-  },
-  {
-   "league": "sweden",
-   "leagueName": "Allsvenskan",
-   "slug": "orgryte",
-   "name": "Orgryte",
-   "elo": 1309,
-   "change": 30
   }
  ],
  "down": [
+  {
+   "league": "superleague",
+   "leagueName": "Super League",
+   "slug": "aek",
+   "name": "AEK Athens",
+   "elo": 1630,
+   "change": -140
+  },
   {
    "league": "sweden",
    "leagueName": "Allsvenskan",
@@ -154,14 +162,6 @@
    "name": "Sunderland",
    "elo": 1803,
    "change": -35
-  },
-  {
-   "league": "finland",
-   "leagueName": "Veikkausliiga",
-   "slug": "vps",
-   "name": "VPS",
-   "elo": 1251,
-   "change": -34
   }
  ]
 }

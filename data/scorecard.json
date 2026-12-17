@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:00:56.667Z",
+ "updated": "2026-12-17T07:00:54.731Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -247,23 +247,23 @@
    "name": "Super League",
    "extra": false,
    "season": "2026-27",
-   "matches": 96,
-   "called": 63,
+   "matches": 97,
+   "called": 64,
    "model": {
-    "logloss": 0.8402,
-    "rps": 0.1615,
-    "brier": 0.4805
+    "logloss": 0.8359,
+    "rps": 0.1606,
+    "brier": 0.4774
    },
    "market": {
-    "logloss": 0.8264,
-    "rps": 0.159,
-    "brier": 0.4748
+    "logloss": 0.835,
+    "rps": 0.1632,
+    "brier": 0.4817
    },
-   "withOdds": 96,
+   "withOdds": 97,
    "modelOnOdds": {
-    "logloss": 0.8402,
-    "rps": 0.1615,
-    "brier": 0.4805
+    "logloss": 0.8359,
+    "rps": 0.1606,
+    "brier": 0.4774
    }
   },
   {
@@ -484,6 +484,25 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-16",
+   "league": "superleague",
+   "home": "Atromitos",
+   "away": "AEK",
+   "homeName": "Atromitos",
+   "awayName": "AEK Athens",
+   "homeSlug": "atromitos",
+   "awaySlug": "aek",
+   "hg": 0,
+   "ag": 3,
+   "p": [
+    0.125,
+    0.22,
+    0.656
+   ],
+   "result": "away win",
+   "chance": 0.656
+  },
   {
    "date": "2026-12-14",
    "league": "seriea",

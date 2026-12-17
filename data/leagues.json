@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:01:16.258Z",
+ "updated": "2026-12-17T07:01:14.558Z",
  "leagues": [
   {
    "id": "pl",
@@ -211,7 +211,7 @@
    "country": "Scotland",
    "second": "Championship",
    "extra": false,
-   "through": "2026-12-13",
+   "through": "2026-12-15",
    "top": [
     [
      "Rangers",
@@ -233,7 +233,7 @@
    "short": "Super League",
    "country": "Greece",
    "extra": false,
-   "through": "2026-12-14",
+   "through": "2026-12-16",
    "top": [
     [
      "Panathinaikos",
@@ -244,8 +244,8 @@
      1768
     ],
     [
-     "AEK Athens",
-     1759
+     "PAOK",
+     1662
     ]
    ]
   },
