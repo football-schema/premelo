@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:14.505Z",
+ "updated": "2026-12-18T07:01:13.308Z",
  "up": [
   {
    "league": "ireland",
@@ -14,8 +14,8 @@
    "leagueName": "Super League",
    "slug": "atromitos",
    "name": "Atromitos",
-   "elo": 1558,
-   "change": 121
+   "elo": 1559,
+   "change": 122
   },
   {
    "league": "sweden",
@@ -30,8 +30,16 @@
    "leagueName": "Eliteserien",
    "slug": "kristiansund",
    "name": "Kristiansund",
-   "elo": 1507,
-   "change": 68
+   "elo": 1505,
+   "change": 66
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "hoffenheim",
+   "name": "Hoffenheim",
+   "elo": 1864,
+   "change": 53
   },
   {
    "league": "sweden",
@@ -42,14 +50,6 @@
    "change": 53
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "hoffenheim",
-   "name": "Hoffenheim",
-   "elo": 1863,
-   "change": 52
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "inter-turku",
@@ -58,28 +58,28 @@
    "change": 46
   },
   {
+   "league": "scotland",
+   "leagueName": "Scottish Premiership",
+   "slug": "hearts",
+   "name": "Hearts",
+   "elo": 1575,
+   "change": 42
+  },
+  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "hjk",
    "name": "HJK",
-   "elo": 1550,
-   "change": 41
+   "elo": 1549,
+   "change": 40
   },
   {
    "league": "bundesliga",
    "leagueName": "Bundesliga",
    "slug": "freiburg",
    "name": "SC Freiburg",
-   "elo": 1869,
-   "change": 34
-  },
-  {
-   "league": "ireland",
-   "leagueName": "League of Ireland",
-   "slug": "drogheda",
-   "name": "Drogheda",
-   "elo": 1271,
-   "change": 31
+   "elo": 1871,
+   "change": 36
   }
  ],
  "down": [
@@ -96,24 +96,24 @@
    "leagueName": "Allsvenskan",
    "slug": "mjallby",
    "name": "Mjallby",
-   "elo": 1312,
-   "change": -94
+   "elo": 1311,
+   "change": -95
   },
   {
    "league": "norway",
    "leagueName": "Eliteserien",
    "slug": "start",
    "name": "Start",
-   "elo": 1345,
-   "change": -67
+   "elo": 1344,
+   "change": -68
   },
   {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "kups",
    "name": "KuPS",
-   "elo": 1377,
-   "change": -55
+   "elo": 1374,
+   "change": -58
   },
   {
    "league": "bundesliga",
@@ -136,8 +136,8 @@
    "leagueName": "Premier League",
    "slug": "liverpool",
    "name": "Liverpool",
-   "elo": 2051,
-   "change": -44
+   "elo": 2050,
+   "change": -45
   },
   {
    "league": "pl",
@@ -150,17 +150,17 @@
   {
    "league": "pl",
    "leagueName": "Premier League",
-   "slug": "ipswich",
-   "name": "Ipswich Town",
-   "elo": 1747,
-   "change": -35
+   "slug": "sunderland",
+   "name": "Sunderland",
+   "elo": 1802,
+   "change": -36
   },
   {
    "league": "pl",
    "leagueName": "Premier League",
-   "slug": "sunderland",
-   "name": "Sunderland",
-   "elo": 1803,
+   "slug": "ipswich",
+   "name": "Ipswich Town",
+   "elo": 1747,
    "change": -35
   }
  ]

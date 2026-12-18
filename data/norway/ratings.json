@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:13.957Z",
+ "updated": "2026-12-18T07:01:12.780Z",
  "league": "norway",
  "name": "Eliteserien",
  "through": "2026-12-13",
@@ -57,8 +57,8 @@
    "name": "Bodo/Glimt",
    "slug": "bodo-glimt",
    "div": "top",
-   "elo": 1881,
-   "change30": 17,
+   "elo": 1880,
+   "change30": 16,
    "played": 29,
    "form": [
     {
@@ -170,8 +170,8 @@
    "name": "Viking",
    "slug": "viking",
    "div": "top",
-   "elo": 1760,
-   "change30": 47,
+   "elo": 1759,
+   "change30": 46,
    "played": 28,
    "form": [
     {
@@ -283,8 +283,8 @@
    "name": "Rosenborg",
    "slug": "rosenborg",
    "div": "top",
-   "elo": 1718,
-   "change30": 14,
+   "elo": 1716,
+   "change30": 12,
    "played": 19,
    "form": [
     {
@@ -396,8 +396,8 @@
    "name": "Molde",
    "slug": "molde",
    "div": "top",
-   "elo": 1593,
-   "change30": -61,
+   "elo": 1592,
+   "change30": -62,
    "played": 19,
    "form": [
     {
@@ -509,8 +509,8 @@
    "name": "Tromso",
    "slug": "tromso",
    "div": "top",
-   "elo": 1587,
-   "change30": 35,
+   "elo": 1585,
+   "change30": 33,
    "played": 23,
    "form": [
     {
@@ -622,9 +622,9 @@
    "name": "Brann",
    "slug": "brann",
    "div": "top",
-   "elo": 1543,
-   "change30": -41,
-   "played": 29,
+   "elo": 1536,
+   "change30": -48,
+   "played": 30,
    "form": [
     {
      "r": "D",
@@ -673,7 +673,6 @@
     }
    ],
    "spark": [
-    1600,
     1617,
     1630,
     1610,
@@ -692,7 +691,8 @@
     1521,
     1524,
     1536,
-    1543
+    1543,
+    1536
    ],
    "rank": 6,
    "table": {
@@ -735,8 +735,8 @@
    "name": "Sandefjord",
    "slug": "sandefjord",
    "div": "top",
-   "elo": 1519,
-   "change30": 25,
+   "elo": 1518,
+   "change30": 24,
    "played": 19,
    "form": [
     {
@@ -848,8 +848,8 @@
    "name": "Sarpsborg 08",
    "slug": "sarpsborg-08",
    "div": "top",
-   "elo": 1514,
-   "change30": 0,
+   "elo": 1513,
+   "change30": -1,
    "played": 19,
    "form": [
     {
@@ -961,8 +961,8 @@
    "name": "Kristiansund",
    "slug": "kristiansund",
    "div": "top",
-   "elo": 1507,
-   "change30": 117,
+   "elo": 1505,
+   "change30": 115,
    "played": 19,
    "form": [
     {
@@ -1074,8 +1074,8 @@
    "name": "Valerenga",
    "slug": "valerenga",
    "div": "top",
-   "elo": 1502,
-   "change30": -33,
+   "elo": 1501,
+   "change30": -34,
    "played": 19,
    "form": [
     {
@@ -1187,8 +1187,8 @@
    "name": "Fredrikstad",
    "slug": "fredrikstad",
    "div": "top",
-   "elo": 1483,
-   "change30": 4,
+   "elo": 1482,
+   "change30": 3,
    "played": 19,
    "form": [
     {
@@ -1300,8 +1300,8 @@
    "name": "Lillestrom",
    "slug": "lillestrom",
    "div": "top",
-   "elo": 1479,
-   "change30": -52,
+   "elo": 1478,
+   "change30": -53,
    "played": 27,
    "form": [
     {
@@ -1413,8 +1413,8 @@
    "name": "Aalesund",
    "slug": "aalesund",
    "div": "top",
-   "elo": 1441,
-   "change30": -30,
+   "elo": 1440,
+   "change30": -31,
    "played": 19,
    "form": [
     {
@@ -1526,8 +1526,8 @@
    "name": "HamKam",
    "slug": "hamkam",
    "div": "top",
-   "elo": 1431,
-   "change30": 14,
+   "elo": 1430,
+   "change30": 13,
    "played": 20,
    "form": [
     {
@@ -1639,8 +1639,8 @@
    "name": "KFUM Oslo",
    "slug": "kfum-oslo",
    "div": "top",
-   "elo": 1423,
-   "change30": -12,
+   "elo": 1421,
+   "change30": -14,
    "played": 19,
    "form": [
     {
@@ -1752,8 +1752,8 @@
    "name": "Start",
    "slug": "start",
    "div": "top",
-   "elo": 1345,
-   "change30": -91,
+   "elo": 1344,
+   "change30": -92,
    "played": 18,
    "form": [
     {

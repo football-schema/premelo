@@ -1,1014 +1,6 @@
 {
- "updated": "2026-12-17T07:01:14.477Z",
+ "updated": "2026-12-18T07:01:13.282Z",
  "fixtures": [
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Atalanta",
-   "away": "Mjallby",
-   "homeName": "Atalanta",
-   "awayName": "Mjallby",
-   "homeLeague": "seriea",
-   "awayLeague": "sweden",
-   "homeSlug": "atalanta",
-   "awaySlug": "mjallby",
-   "homeCountry": "ITA",
-   "awayCountry": "SWE",
-   "elo": [
-    1838,
-    1312
-   ],
-   "dr": 616,
-   "H": 0.959,
-   "D": 0.032,
-   "A": 0.009,
-   "xg": [
-    4.5,
-    0.4
-   ],
-   "O25": 0.868,
-   "btts": 0.348,
-   "scores": [
-    [
-     "4-0",
-     0.123
-    ],
-    [
-     "5-0",
-     0.112
-    ],
-    [
-     "3-0",
-     0.109
-    ],
-    [
-     "2-0",
-     0.072
-    ],
-    [
-     "4-1",
-     0.053
-    ],
-    [
-     "5-1",
-     0.048
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Sp Braga",
-   "away": "Egnatia (ALB)",
-   "homeName": "Braga",
-   "awayName": "Egnatia",
-   "homeLeague": "primeira",
-   "awayLeague": null,
-   "homeSlug": "sp-braga",
-   "awaySlug": null,
-   "homeCountry": "POR",
-   "awayCountry": "ALB",
-   "elo": [
-    1768,
-    1469
-   ],
-   "dr": 389,
-   "H": 0.82,
-   "D": 0.124,
-   "A": 0.056,
-   "xg": [
-    2.9,
-    0.7
-   ],
-   "O25": 0.689,
-   "btts": 0.464,
-   "scores": [
-    [
-     "2-0",
-     0.116
-    ],
-    [
-     "3-0",
-     0.113
-    ],
-    [
-     "4-0",
-     0.083
-    ],
-    [
-     "1-0",
-     0.079
-    ],
-    [
-     "2-1",
-     0.077
-    ],
-    [
-     "3-1",
-     0.076
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Ajax",
-   "away": "Getafe",
-   "homeName": "Ajax",
-   "awayName": "Getafe",
-   "homeLeague": "eredivisie",
-   "awayLeague": "laliga",
-   "homeSlug": "ajax",
-   "awaySlug": "getafe",
-   "homeCountry": "NED",
-   "awayCountry": "ESP",
-   "elo": [
-    1808,
-    1669
-   ],
-   "dr": 229,
-   "H": 0.649,
-   "D": 0.209,
-   "A": 0.142,
-   "xg": [
-    2.2,
-    0.9
-   ],
-   "O25": 0.581,
-   "btts": 0.53,
-   "scores": [
-    [
-     "2-0",
-     0.107
-    ],
-    [
-     "1-1",
-     0.102
-    ],
-    [
-     "1-0",
-     0.098
-    ],
-    [
-     "2-1",
-     0.096
-    ],
-    [
-     "3-0",
-     0.077
-    ],
-    [
-     "3-1",
-     0.07
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Monaco",
-   "away": "L. Red Imps (GIB)",
-   "homeName": "Monaco",
-   "awayName": "L. Red Imps",
-   "homeLeague": "ligue1",
-   "awayLeague": null,
-   "homeSlug": "monaco",
-   "awaySlug": null,
-   "homeCountry": "FRA",
-   "awayCountry": "GIB",
-   "elo": [
-    1884,
-    1266
-   ],
-   "dr": 708,
-   "H": 0.982,
-   "D": 0.015,
-   "A": 0.003,
-   "xg": [
-    5.4,
-    0.4
-   ],
-   "O25": 0.923,
-   "btts": 0.304,
-   "scores": [
-    [
-     "5-0",
-     0.123
-    ],
-    [
-     "4-0",
-     0.114
-    ],
-    [
-     "3-0",
-     0.084
-    ],
-    [
-     "2-0",
-     0.047
-    ],
-    [
-     "5-1",
-     0.045
-    ],
-    [
-     "4-1",
-     0.041
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Midtjylland",
-   "away": "Hajduk Split (CRO)",
-   "homeName": "Midtjylland",
-   "awayName": "Hajduk Split",
-   "homeLeague": "denmark",
-   "awayLeague": null,
-   "homeSlug": "midtjylland",
-   "awaySlug": null,
-   "homeCountry": "DEN",
-   "awayCountry": "CRO",
-   "elo": [
-    1738,
-    1520
-   ],
-   "dr": 308,
-   "H": 0.74,
-   "D": 0.168,
-   "A": 0.093,
-   "xg": [
-    2.5,
-    0.8
-   ],
-   "O25": 0.629,
-   "btts": 0.5,
-   "scores": [
-    [
-     "2-0",
-     0.115
-    ],
-    [
-     "3-0",
-     0.097
-    ],
-    [
-     "1-0",
-     0.092
-    ],
-    [
-     "2-1",
-     0.09
-    ],
-    [
-     "1-1",
-     0.082
-    ],
-    [
-     "3-1",
-     0.075
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Crvena Zvezda (SRB)",
-   "away": "Trabzonspor",
-   "homeName": "Crvena Zvezda",
-   "awayName": "Trabzonspor",
-   "homeLeague": null,
-   "awayLeague": "superlig",
-   "homeSlug": null,
-   "awaySlug": "trabzonspor",
-   "homeCountry": "SRB",
-   "awayCountry": "TUR",
-   "elo": [
-    1673,
-    1791
-   ],
-   "dr": -28,
-   "H": 0.331,
-   "D": 0.271,
-   "A": 0.397,
-   "xg": [
-    1.3,
-    1.5
-   ],
-   "O25": 0.518,
-   "btts": 0.569,
-   "scores": [
-    [
-     "1-1",
-     0.133
-    ],
-    [
-     "0-1",
-     0.087
-    ],
-    [
-     "1-2",
-     0.085
-    ],
-    [
-     "1-0",
-     0.078
-    ],
-    [
-     "2-1",
-     0.077
-    ],
-    [
-     "0-0",
-     0.068
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Gent",
-   "away": "Brann",
-   "homeName": "Gent",
-   "awayName": "Brann",
-   "homeLeague": "proleague",
-   "awayLeague": "norway",
-   "homeSlug": "gent",
-   "awaySlug": "brann",
-   "homeCountry": "BEL",
-   "awayCountry": "NOR",
-   "elo": [
-    1693,
-    1543
-   ],
-   "dr": 241,
-   "H": 0.663,
-   "D": 0.203,
-   "A": 0.134,
-   "xg": [
-    2.2,
-    0.9
-   ],
-   "O25": 0.587,
-   "btts": 0.526,
-   "scores": [
-    [
-     "2-0",
-     0.108
-    ],
-    [
-     "1-1",
-     0.1
-    ],
-    [
-     "1-0",
-     0.098
-    ],
-    [
-     "2-1",
-     0.096
-    ],
-    [
-     "3-0",
-     0.08
-    ],
-    [
-     "3-1",
-     0.071
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Panathinaikos",
-   "away": "Brighton",
-   "homeName": "Panathinaikos",
-   "awayName": "Brighton & Hove Albion",
-   "homeLeague": "superleague",
-   "awayLeague": "pl",
-   "homeSlug": "panathinaikos",
-   "awaySlug": "brighton",
-   "homeCountry": "GRE",
-   "awayCountry": "ENG",
-   "elo": [
-    1782,
-    2000
-   ],
-   "dr": -128,
-   "H": 0.227,
-   "D": 0.251,
-   "A": 0.522,
-   "xg": [
-    1.1,
-    1.8
-   ],
-   "O25": 0.537,
-   "btts": 0.557,
-   "scores": [
-    [
-     "1-1",
-     0.123
-    ],
-    [
-     "0-1",
-     0.097
-    ],
-    [
-     "1-2",
-     0.096
-    ],
-    [
-     "0-2",
-     0.087
-    ],
-    [
-     "0-0",
-     0.063
-    ],
-    [
-     "1-0",
-     0.06
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Pafos (CYP)",
-   "away": "Hearts",
-   "homeName": "Pafos",
-   "awayName": "Hearts",
-   "homeLeague": null,
-   "awayLeague": "scotland",
-   "homeSlug": null,
-   "awaySlug": "hearts",
-   "homeCountry": "CYP",
-   "awayCountry": "SCO",
-   "elo": [
-    1543,
-    1554
-   ],
-   "dr": 78,
-   "H": 0.46,
-   "D": 0.264,
-   "A": 0.276,
-   "xg": [
-    1.6,
-    1.2
-   ],
-   "O25": 0.524,
-   "btts": 0.565,
-   "scores": [
-    [
-     "1-1",
-     0.129
-    ],
-    [
-     "1-0",
-     0.093
-    ],
-    [
-     "2-1",
-     0.091
-    ],
-    [
-     "2-0",
-     0.076
-    ],
-    [
-     "0-1",
-     0.069
-    ],
-    [
-     "1-2",
-     0.068
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Lugano",
-   "away": "St Truiden",
-   "homeName": "Lugano",
-   "awayName": "Sint-Truiden",
-   "homeLeague": "switzerland",
-   "awayLeague": "proleague",
-   "homeSlug": "lugano",
-   "awaySlug": "st-truiden",
-   "homeCountry": "SUI",
-   "awayCountry": "BEL",
-   "elo": [
-    1633,
-    1708
-   ],
-   "dr": 14,
-   "H": 0.381,
-   "D": 0.272,
-   "A": 0.347,
-   "xg": [
-    1.4,
-    1.4
-   ],
-   "O25": 0.517,
-   "btts": 0.57,
-   "scores": [
-    [
-     "1-1",
-     0.133
-    ],
-    [
-     "1-0",
-     0.085
-    ],
-    [
-     "2-1",
-     0.083
-    ],
-    [
-     "0-1",
-     0.081
-    ],
-    [
-     "1-2",
-     0.079
-    ],
-    [
-     "0-0",
-     0.068
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Twente",
-   "away": "Kairat Almaty (KAZ)",
-   "homeName": "Twente",
-   "awayName": "Kairat Almaty",
-   "homeLeague": "eredivisie",
-   "awayLeague": null,
-   "homeSlug": "twente",
-   "awaySlug": null,
-   "homeCountry": "NED",
-   "awayCountry": "KAZ",
-   "elo": [
-    1799,
-    1426
-   ],
-   "dr": 463,
-   "H": 0.88,
-   "D": 0.087,
-   "A": 0.033,
-   "xg": [
-    3.4,
-    0.6
-   ],
-   "O25": 0.75,
-   "btts": 0.427,
-   "scores": [
-    [
-     "3-0",
-     0.122
-    ],
-    [
-     "2-0",
-     0.108
-    ],
-    [
-     "4-0",
-     0.103
-    ],
-    [
-     "3-1",
-     0.071
-    ],
-    [
-     "5-0",
-     0.07
-    ],
-    [
-     "1-0",
-     0.064
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Borac (BIH)",
-   "away": "Riga (LVA)",
-   "homeName": "Borac",
-   "awayName": "Riga",
-   "homeLeague": null,
-   "awayLeague": null,
-   "homeSlug": null,
-   "awaySlug": null,
-   "homeCountry": "BIH",
-   "awayCountry": "LVA",
-   "elo": [
-    1404,
-    1429
-   ],
-   "dr": 66,
-   "H": 0.443,
-   "D": 0.267,
-   "A": 0.29,
-   "xg": [
-    1.6,
-    1.2
-   ],
-   "O25": 0.522,
-   "btts": 0.567,
-   "scores": [
-    [
-     "1-1",
-     0.131
-    ],
-    [
-     "1-0",
-     0.092
-    ],
-    [
-     "2-1",
-     0.09
-    ],
-    [
-     "2-0",
-     0.073
-    ],
-    [
-     "0-1",
-     0.072
-    ],
-    [
-     "1-2",
-     0.07
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Univ. Craiova",
-   "away": "FC Copenhagen",
-   "homeName": "Univ. Craiova",
-   "awayName": "FC Copenhagen",
-   "homeLeague": "romania",
-   "awayLeague": "denmark",
-   "homeSlug": "univ-craiova",
-   "awaySlug": "fc-copenhagen",
-   "homeCountry": "ROU",
-   "awayCountry": "DEN",
-   "elo": [
-    1719,
-    1740
-   ],
-   "dr": 68,
-   "H": 0.447,
-   "D": 0.266,
-   "A": 0.287,
-   "xg": [
-    1.6,
-    1.2
-   ],
-   "O25": 0.522,
-   "btts": 0.566,
-   "scores": [
-    [
-     "1-1",
-     0.13
-    ],
-    [
-     "1-0",
-     0.092
-    ],
-    [
-     "2-1",
-     0.09
-    ],
-    [
-     "2-0",
-     0.074
-    ],
-    [
-     "0-1",
-     0.071
-    ],
-    [
-     "1-2",
-     0.07
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Jablonec (CZE)",
-   "away": "Iberia Tbilisi (GEO)",
-   "homeName": "Jablonec",
-   "awayName": "Iberia Tbilisi",
-   "homeLeague": null,
-   "awayLeague": null,
-   "homeSlug": null,
-   "awaySlug": null,
-   "homeCountry": "CZE",
-   "awayCountry": "GEO",
-   "elo": [
-    1606,
-    1311
-   ],
-   "dr": 385,
-   "H": 0.816,
-   "D": 0.126,
-   "A": 0.057,
-   "xg": [
-    2.9,
-    0.7
-   ],
-   "O25": 0.686,
-   "btts": 0.466,
-   "scores": [
-    [
-     "2-0",
-     0.116
-    ],
-    [
-     "3-0",
-     0.113
-    ],
-    [
-     "4-0",
-     0.082
-    ],
-    [
-     "1-0",
-     0.08
-    ],
-    [
-     "2-1",
-     0.078
-    ],
-    [
-     "3-1",
-     0.076
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Nordsjaelland",
-   "away": "KuPS",
-   "homeName": "Nordsjaelland",
-   "awayName": "KuPS",
-   "homeLeague": "denmark",
-   "awayLeague": "finland",
-   "homeSlug": "nordsjaelland",
-   "awaySlug": "kups",
-   "homeCountry": "DEN",
-   "awayCountry": "FIN",
-   "elo": [
-    1744,
-    1377
-   ],
-   "dr": 457,
-   "H": 0.876,
-   "D": 0.09,
-   "A": 0.034,
-   "xg": [
-    3.3,
-    0.6
-   ],
-   "O25": 0.745,
-   "btts": 0.43,
-   "scores": [
-    [
-     "3-0",
-     0.121
-    ],
-    [
-     "2-0",
-     0.109
-    ],
-    [
-     "4-0",
-     0.101
-    ],
-    [
-     "3-1",
-     0.071
-    ],
-    [
-     "5-0",
-     0.068
-    ],
-    [
-     "1-0",
-     0.065
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Inter Escaldes (AND)",
-   "away": "Aarhus",
-   "homeName": "Inter Escaldes",
-   "awayName": "Aarhus",
-   "homeLeague": null,
-   "awayLeague": "denmark",
-   "homeSlug": null,
-   "awaySlug": "aarhus",
-   "homeCountry": "AND",
-   "awayCountry": "DEN",
-   "elo": [
-    1357,
-    1678
-   ],
-   "dr": -232,
-   "H": 0.141,
-   "D": 0.208,
-   "A": 0.652,
-   "xg": [
-    0.9,
-    2.2
-   ],
-   "O25": 0.582,
-   "btts": 0.529,
-   "scores": [
-    [
-     "0-2",
-     0.107
-    ],
-    [
-     "1-1",
-     0.102
-    ],
-    [
-     "0-1",
-     0.098
-    ],
-    [
-     "1-2",
-     0.096
-    ],
-    [
-     "0-3",
-     0.078
-    ],
-    [
-     "1-3",
-     0.07
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "CSKA Sofia (BUL)",
-   "away": "Thun",
-   "homeName": "CSKA Sofia",
-   "awayName": "Thun",
-   "homeLeague": null,
-   "awayLeague": "switzerland",
-   "homeSlug": null,
-   "awaySlug": "thun",
-   "homeCountry": "BUL",
-   "awayCountry": "SUI",
-   "elo": [
-    1490,
-    1513
-   ],
-   "dr": 68,
-   "H": 0.446,
-   "D": 0.266,
-   "A": 0.287,
-   "xg": [
-    1.6,
-    1.2
-   ],
-   "O25": 0.522,
-   "btts": 0.566,
-   "scores": [
-    [
-     "1-1",
-     0.13
-    ],
-    [
-     "1-0",
-     0.092
-    ],
-    [
-     "2-1",
-     0.09
-    ],
-    [
-     "2-0",
-     0.073
-    ],
-    [
-     "0-1",
-     0.071
-    ],
-    [
-     "1-2",
-     0.07
-    ]
-   ]
-  },
-  {
-   "kickoff": "2026-12-17T20:00:00Z",
-   "comp": "conf",
-   "compName": "Conference League",
-   "round": "League Phase",
-   "home": "Kauno Žalgiris (LTU)",
-   "away": "Freiburg",
-   "homeName": "Kauno Žalgiris",
-   "awayName": "SC Freiburg",
-   "homeLeague": null,
-   "awayLeague": "bundesliga",
-   "homeSlug": null,
-   "awaySlug": "freiburg",
-   "homeCountry": "LTU",
-   "awayCountry": "GER",
-   "elo": [
-    1300,
-    1869
-   ],
-   "dr": -478,
-   "H": 0.029,
-   "D": 0.08,
-   "A": 0.891,
-   "xg": [
-    0.6,
-    3.5
-   ],
-   "O25": 0.762,
-   "btts": 0.419,
-   "scores": [
-    [
-     "0-3",
-     0.122
-    ],
-    [
-     "0-4",
-     0.107
-    ],
-    [
-     "0-2",
-     0.105
-    ],
-    [
-     "0-5",
-     0.074
-    ],
-    [
-     "1-3",
-     0.069
-    ],
-    [
-     "0-1",
-     0.061
-    ]
-   ]
-  },
   {
    "kickoff": "2027-01-19T17:45:00Z",
    "comp": "cl",
@@ -1025,13 +17,13 @@
    "homeCountry": "NOR",
    "awayCountry": "ESP",
    "elo": [
-    1881,
-    1984
+    1880,
+    1987
    ],
-   "dr": -13,
-   "H": 0.349,
+   "dr": -17,
+   "H": 0.344,
    "D": 0.272,
-   "A": 0.379,
+   "A": 0.384,
    "xg": [
     1.4,
     1.4
@@ -1045,15 +37,15 @@
     ],
     [
      "0-1",
-     0.085
+     0.086
     ],
     [
      "1-2",
-     0.083
+     0.084
     ],
     [
      "1-0",
-     0.081
+     0.08
     ],
     [
      "2-1",
@@ -1081,18 +73,18 @@
    "homeCountry": "TUR",
    "awayCountry": "NED",
    "elo": [
-    1822,
-    1774
+    1820,
+    1771
    ],
    "dr": 139,
-   "H": 0.536,
-   "D": 0.248,
-   "A": 0.217,
+   "H": 0.537,
+   "D": 0.247,
+   "A": 0.216,
    "xg": [
     1.8,
     1.1
    ],
-   "O25": 0.54,
+   "O25": 0.541,
    "btts": 0.555,
    "scores": [
     [
@@ -1109,7 +101,7 @@
     ],
     [
      "2-0",
-     0.089
+     0.09
     ],
     [
      "0-0",
@@ -1117,7 +109,7 @@
     ],
     [
      "3-1",
-     0.058
+     0.059
     ]
    ]
   },
@@ -1137,19 +129,19 @@
    "homeCountry": "ESP",
    "awayCountry": "AUT",
    "elo": [
-    2147,
+    2151,
     1716
    ],
-   "dr": 521,
-   "H": 0.917,
-   "D": 0.062,
+   "dr": 524,
+   "H": 0.919,
+   "D": 0.061,
    "A": 0.02,
    "xg": [
     3.8,
     0.5
    ],
-   "O25": 0.797,
-   "btts": 0.397,
+   "O25": 0.8,
+   "btts": 0.395,
    "scores": [
     [
      "3-0",
@@ -1157,15 +149,15 @@
     ],
     [
      "4-0",
-     0.115
+     0.116
     ],
     [
      "2-0",
-     0.097
+     0.096
     ],
     [
      "5-0",
-     0.087
+     0.088
     ],
     [
      "3-1",
@@ -1194,18 +186,18 @@
    "awayCountry": "ENG",
    "elo": [
     2058,
-    2051
+    2050
    ],
-   "dr": 97,
-   "H": 0.483,
+   "dr": 98,
+   "H": 0.484,
    "D": 0.26,
-   "A": 0.257,
+   "A": 0.256,
    "xg": [
     1.7,
     1.2
    ],
    "O25": 0.528,
-   "btts": 0.563,
+   "btts": 0.562,
    "scores": [
     [
      "1-1",
@@ -1252,15 +244,15 @@
     1940,
     1937
    ],
-   "dr": 94,
-   "H": 0.479,
+   "dr": 93,
+   "H": 0.477,
    "D": 0.261,
-   "A": 0.26,
+   "A": 0.262,
    "xg": [
     1.7,
     1.2
    ],
-   "O25": 0.528,
+   "O25": 0.527,
    "btts": 0.563,
    "scores": [
     [
@@ -1281,10 +273,10 @@
     ],
     [
      "0-1",
-     0.066
+     0.067
     ],
     [
-     "0-0",
+     "1-2",
      0.065
     ]
    ]
@@ -1305,12 +297,12 @@
    "homeCountry": "POR",
    "awayCountry": "CZE",
    "elo": [
-    1962,
+    1963,
     1687
    ],
    "dr": 365,
    "H": 0.798,
-   "D": 0.137,
+   "D": 0.136,
    "A": 0.065,
    "xg": [
     2.8,
@@ -1361,10 +353,10 @@
    "homeCountry": "FRA",
    "awayCountry": "SVK",
    "elo": [
-    1822,
+    1823,
     1489
    ],
-   "dr": 423,
+   "dr": 424,
    "H": 0.85,
    "D": 0.106,
    "A": 0.044,
@@ -1417,13 +409,13 @@
    "homeCountry": "GER",
    "awayCountry": "BEL",
    "elo": [
-    1826,
-    1901
+    1827,
+    1899
    ],
-   "dr": 15,
-   "H": 0.382,
+   "dr": 17,
+   "H": 0.385,
    "D": 0.272,
-   "A": 0.346,
+   "A": 0.343,
    "xg": [
     1.4,
     1.4
@@ -1437,7 +429,7 @@
     ],
     [
      "1-0",
-     0.085
+     0.086
     ],
     [
      "2-1",
@@ -1449,7 +441,7 @@
     ],
     [
      "1-2",
-     0.079
+     0.078
     ],
     [
      "0-0",
@@ -1479,7 +471,7 @@
    "dr": -250,
    "H": 0.128,
    "D": 0.199,
-   "A": 0.674,
+   "A": 0.673,
    "xg": [
     0.9,
     2.3
@@ -1529,27 +521,27 @@
    "homeCountry": "TUR",
    "awayCountry": "ESP",
    "elo": [
-    1862,
-    1847
+    1860,
+    1850
    ],
-   "dr": 106,
-   "H": 0.494,
-   "D": 0.258,
-   "A": 0.248,
+   "dr": 101,
+   "H": 0.487,
+   "D": 0.259,
+   "A": 0.253,
    "xg": [
     1.7,
-    1.1
+    1.2
    ],
-   "O25": 0.531,
-   "btts": 0.561,
+   "O25": 0.529,
+   "btts": 0.562,
    "scores": [
     [
      "1-1",
-     0.126
+     0.127
     ],
     [
      "1-0",
-     0.096
+     0.095
     ],
     [
      "2-1",
@@ -1557,15 +549,15 @@
     ],
     [
      "2-0",
-     0.082
-    ],
-    [
-     "0-0",
-     0.064
+     0.081
     ],
     [
      "0-1",
-     0.064
+     0.065
+    ],
+    [
+     "0-0",
+     0.065
     ]
    ]
   },
@@ -1589,9 +581,9 @@
     1920
    ],
    "dr": -322,
-   "H": 0.086,
+   "H": 0.085,
    "D": 0.16,
-   "A": 0.754,
+   "A": 0.755,
    "xg": [
     0.8,
     2.6
@@ -1641,23 +633,23 @@
    "homeCountry": "POR",
    "awayCountry": "ESP",
    "elo": [
-    1901,
-    2169
+    1902,
+    2172
    ],
-   "dr": -178,
-   "H": 0.182,
-   "D": 0.233,
-   "A": 0.585,
+   "dr": -180,
+   "H": 0.18,
+   "D": 0.232,
+   "A": 0.588,
    "xg": [
     1,
     2
    ],
-   "O25": 0.555,
+   "O25": 0.557,
    "btts": 0.545,
    "scores": [
     [
      "1-1",
-     0.114
+     0.113
     ],
     [
      "0-1",
@@ -1700,10 +692,10 @@
     1908,
     2009
    ],
-   "dr": -10,
-   "H": 0.352,
+   "dr": -11,
+   "H": 0.35,
    "D": 0.272,
-   "A": 0.376,
+   "A": 0.377,
    "xg": [
     1.4,
     1.4
@@ -1717,7 +709,7 @@
     ],
     [
      "0-1",
-     0.084
+     0.085
     ],
     [
      "1-2",
@@ -1729,7 +721,7 @@
     ],
     [
      "2-1",
-     0.08
+     0.079
     ],
     [
      "0-0",
@@ -1753,23 +745,23 @@
    "homeCountry": "ESP",
    "awayCountry": "ENG",
    "elo": [
-    1885,
+    1888,
     2109
    ],
-   "dr": -135,
-   "H": 0.22,
-   "D": 0.249,
-   "A": 0.531,
+   "dr": -131,
+   "H": 0.224,
+   "D": 0.25,
+   "A": 0.526,
    "xg": [
     1.1,
     1.8
    ],
-   "O25": 0.539,
-   "btts": 0.556,
+   "O25": 0.538,
+   "btts": 0.557,
    "scores": [
     [
      "1-1",
-     0.122
+     0.123
     ],
     [
      "0-1",
@@ -1781,11 +773,11 @@
     ],
     [
      "0-2",
-     0.089
+     0.088
     ],
     [
      "0-0",
-     0.062
+     0.063
     ],
     [
      "1-0",
@@ -1809,12 +801,12 @@
    "homeCountry": "GER",
    "awayCountry": "UKR",
    "elo": [
-    1901,
+    1902,
     1751
    ],
-   "dr": 240,
-   "H": 0.662,
-   "D": 0.204,
+   "dr": 241,
+   "H": 0.663,
+   "D": 0.203,
    "A": 0.134,
    "xg": [
     2.2,
@@ -1866,9 +858,9 @@
    "awayCountry": "FRA",
    "elo": [
     1978,
-    2086
+    2087
    ],
-   "dr": -19,
+   "dr": -18,
    "H": 0.342,
    "D": 0.272,
    "A": 0.386,
@@ -1922,17 +914,17 @@
    "awayCountry": "ENG",
    "elo": [
     1830,
-    2107
+    2106
    ],
-   "dr": -187,
+   "dr": -186,
    "H": 0.175,
    "D": 0.229,
-   "A": 0.597,
+   "A": 0.595,
    "xg": [
     1,
     2
    ],
-   "O25": 0.56,
+   "O25": 0.559,
    "btts": 0.543,
    "scores": [
     [
@@ -1977,13 +969,13 @@
    "homeCountry": "NOR",
    "awayCountry": "NED",
    "elo": [
-    1760,
-    1841
+    1759,
+    1839
    ],
-   "dr": 9,
-   "H": 0.374,
+   "dr": 10,
+   "H": 0.376,
    "D": 0.272,
-   "A": 0.354,
+   "A": 0.352,
    "xg": [
     1.4,
     1.4
@@ -2005,7 +997,7 @@
     ],
     [
      "0-1",
-     0.082
+     0.081
     ],
     [
      "1-2",
@@ -2033,8 +1025,8 @@
    "homeCountry": "GRE",
    "awayCountry": "GER",
    "elo": [
-    1768,
-    1863
+    1769,
+    1864
    ],
    "dr": -5,
    "H": 0.358,
@@ -2089,18 +1081,18 @@
    "homeCountry": "ESP",
    "awayCountry": "CZE",
    "elo": [
-    1808,
-    1766
+    1811,
+    1767
    ],
-   "dr": 132,
-   "H": 0.527,
-   "D": 0.25,
-   "A": 0.223,
+   "dr": 135,
+   "H": 0.531,
+   "D": 0.249,
+   "A": 0.22,
    "xg": [
     1.8,
     1.1
    ],
-   "O25": 0.538,
+   "O25": 0.539,
    "btts": 0.556,
    "scores": [
     [
@@ -2117,7 +1109,7 @@
     ],
     [
      "2-0",
-     0.088
+     0.089
     ],
     [
      "0-0",
@@ -2148,7 +1140,7 @@
     1776,
     1917
    ],
-   "dr": -50,
+   "dr": -51,
    "H": 0.306,
    "D": 0.269,
    "A": 0.425,
@@ -2202,12 +1194,12 @@
    "awayCountry": "GRE",
    "elo": [
     1603,
-    1409
+    1410
    ],
-   "dr": 284,
-   "H": 0.713,
+   "dr": 283,
+   "H": 0.712,
    "D": 0.181,
-   "A": 0.106,
+   "A": 0.107,
    "xg": [
     2.4,
     0.8
@@ -2217,11 +1209,11 @@
    "scores": [
     [
      "2-0",
-     0.114
+     0.113
     ],
     [
      "1-0",
-     0.094
+     0.095
     ],
     [
      "2-1",
@@ -2313,10 +1305,10 @@
    "homeCountry": "TUR",
    "awayCountry": "BEL",
    "elo": [
-    1844,
-    1895
+    1842,
+    1893
    ],
-   "dr": 40,
+   "dr": 39,
    "H": 0.411,
    "D": 0.27,
    "A": 0.318,
@@ -2369,39 +1361,39 @@
    "homeCountry": "NED",
    "awayCountry": "POR",
    "elo": [
-    1647,
-    2019
+    1644,
+    2020
    ],
-   "dr": -283,
-   "H": 0.107,
-   "D": 0.181,
-   "A": 0.711,
+   "dr": -286,
+   "H": 0.105,
+   "D": 0.18,
+   "A": 0.715,
    "xg": [
     0.8,
     2.4
    ],
-   "O25": 0.612,
-   "btts": 0.51,
+   "O25": 0.615,
+   "btts": 0.509,
    "scores": [
     [
      "0-2",
-     0.113
+     0.114
     ],
     [
      "0-1",
-     0.095
+     0.094
     ],
     [
      "1-2",
-     0.093
+     0.092
     ],
     [
      "0-3",
-     0.091
+     0.092
     ],
     [
      "1-1",
-     0.089
+     0.088
     ],
     [
      "1-3",
@@ -2425,13 +1417,13 @@
    "homeCountry": "NOR",
    "awayCountry": "ENG",
    "elo": [
-    1479,
-    1955
+    1478,
+    1954
    ],
    "dr": -386,
    "H": 0.057,
-   "D": 0.126,
-   "A": 0.817,
+   "D": 0.125,
+   "A": 0.818,
    "xg": [
     0.7,
     2.9
@@ -2449,11 +1441,11 @@
     ],
     [
      "0-4",
-     0.082
+     0.083
     ],
     [
      "0-1",
-     0.08
+     0.079
     ],
     [
      "1-2",
@@ -2537,13 +1529,13 @@
    "homeCountry": "GER",
    "awayCountry": "AUT",
    "elo": [
-    1966,
+    1967,
     1710
    ],
-   "dr": 346,
+   "dr": 347,
    "H": 0.78,
    "D": 0.147,
-   "A": 0.074,
+   "A": 0.073,
    "xg": [
     2.7,
     0.7
@@ -2557,7 +1549,7 @@
     ],
     [
      "3-0",
-     0.105
+     0.106
     ],
     [
      "1-0",
@@ -2593,19 +1585,19 @@
    "homeCountry": "NED",
    "awayCountry": "CRO",
    "elo": [
-    1781,
-    1707
+    1779,
+    1708
    ],
-   "dr": 165,
-   "H": 0.569,
-   "D": 0.238,
-   "A": 0.193,
+   "dr": 160,
+   "H": 0.563,
+   "D": 0.24,
+   "A": 0.197,
    "xg": [
     1.9,
     1
    ],
-   "O25": 0.55,
-   "btts": 0.549,
+   "O25": 0.548,
+   "btts": 0.55,
    "scores": [
     [
      "1-1",
@@ -2621,15 +1613,15 @@
     ],
     [
      "2-0",
-     0.095
+     0.094
     ],
     [
      "3-1",
-     0.062
+     0.061
     ],
     [
-     "3-0",
-     0.061
+     "0-0",
+     0.06
     ]
    ]
   },
@@ -2649,13 +1641,13 @@
    "homeCountry": "SCO",
    "awayCountry": "FRA",
    "elo": [
-    1690,
+    1694,
     1816
    ],
-   "dr": -36,
-   "H": 0.322,
+   "dr": -32,
+   "H": 0.327,
    "D": 0.271,
-   "A": 0.407,
+   "A": 0.402,
    "xg": [
     1.3,
     1.5
@@ -2677,11 +1669,11 @@
     ],
     [
      "1-0",
-     0.077
+     0.078
     ],
     [
      "2-1",
-     0.075
+     0.076
     ],
     [
      "0-0",
@@ -2705,19 +1697,19 @@
    "homeCountry": "FRA",
    "awayCountry": "CYP",
    "elo": [
-    1803,
-    1582
+    1804,
+    1578
    ],
-   "dr": 312,
-   "H": 0.744,
-   "D": 0.166,
-   "A": 0.091,
+   "dr": 316,
+   "H": 0.748,
+   "D": 0.163,
+   "A": 0.088,
    "xg": [
-    2.5,
+    2.6,
     0.8
    ],
-   "O25": 0.632,
-   "btts": 0.498,
+   "O25": 0.635,
+   "btts": 0.497,
    "scores": [
     [
      "2-0",
@@ -2725,7 +1717,7 @@
     ],
     [
      "3-0",
-     0.098
+     0.099
     ],
     [
      "1-0",
@@ -2737,7 +1729,7 @@
     ],
     [
      "1-1",
-     0.081
+     0.08
     ],
     [
      "3-1",
@@ -2761,13 +1753,13 @@
    "homeCountry": "BEL",
    "awayCountry": "ENG",
    "elo": [
-    1756,
-    1803
+    1754,
+    1802
    ],
-   "dr": 43,
-   "H": 0.416,
+   "dr": 42,
+   "H": 0.414,
    "D": 0.27,
-   "A": 0.314,
+   "A": 0.316,
    "xg": [
     1.5,
     1.3
@@ -2796,7 +1788,7 @@
      0.074
     ],
     [
-     "2-0",
+     "0-0",
      0.068
     ]
    ]
@@ -2873,18 +1865,18 @@
    "homeCountry": "ENG",
    "awayCountry": "CZE",
    "elo": [
-    1806,
+    1805,
     1657
    ],
-   "dr": 239,
-   "H": 0.66,
-   "D": 0.204,
+   "dr": 238,
+   "H": 0.659,
+   "D": 0.205,
    "A": 0.136,
    "xg": [
     2.2,
     0.9
    ],
-   "O25": 0.586,
+   "O25": 0.585,
    "btts": 0.527,
    "scores": [
     [
@@ -2909,7 +1901,7 @@
     ],
     [
      "3-1",
-     0.071
+     0.07
     ]
    ]
   },
@@ -2930,18 +1922,18 @@
    "awayCountry": "ESP",
    "elo": [
     1552,
-    1807
+    1810
    ],
-   "dr": -165,
-   "H": 0.193,
-   "D": 0.238,
-   "A": 0.569,
+   "dr": -168,
+   "H": 0.19,
+   "D": 0.236,
+   "A": 0.573,
    "xg": [
     1,
     1.9
    ],
-   "O25": 0.55,
-   "btts": 0.549,
+   "O25": 0.552,
+   "btts": 0.548,
    "scores": [
     [
      "1-1",
@@ -2957,7 +1949,7 @@
     ],
     [
      "0-2",
-     0.095
+     0.096
     ],
     [
      "1-3",
@@ -2985,23 +1977,23 @@
    "homeCountry": "BUL",
    "awayCountry": "ITA",
    "elo": [
-    1576,
-    1923
+    1580,
+    1924
    ],
-   "dr": -257,
-   "H": 0.123,
-   "D": 0.195,
-   "A": 0.682,
+   "dr": -254,
+   "H": 0.125,
+   "D": 0.196,
+   "A": 0.678,
    "xg": [
     0.9,
     2.3
    ],
-   "O25": 0.597,
-   "btts": 0.52,
+   "O25": 0.595,
+   "btts": 0.521,
    "scores": [
     [
      "0-2",
-     0.111
+     0.11
     ],
     [
      "0-1",
@@ -3009,7 +2001,7 @@
     ],
     [
      "1-1",
-     0.095
+     0.096
     ],
     [
      "1-2",
@@ -3017,7 +2009,7 @@
     ],
     [
      "0-3",
-     0.084
+     0.083
     ],
     [
      "1-3",
@@ -3041,19 +2033,19 @@
    "homeCountry": "FRA",
    "awayCountry": "TUR",
    "elo": [
-    2086,
-    1822
+    2087,
+    1820
    ],
-   "dr": 354,
-   "H": 0.787,
-   "D": 0.143,
-   "A": 0.07,
+   "dr": 356,
+   "H": 0.79,
+   "D": 0.141,
+   "A": 0.069,
    "xg": [
-    2.7,
+    2.8,
     0.7
    ],
-   "O25": 0.663,
-   "btts": 0.48,
+   "O25": 0.664,
+   "btts": 0.479,
    "scores": [
     [
      "2-0",
@@ -3061,7 +2053,7 @@
     ],
     [
      "3-0",
-     0.107
+     0.108
     ],
     [
      "1-0",
@@ -3098,292 +2090,12 @@
    "awayCountry": "ESP",
    "elo": [
     2009,
-    1885
-   ],
-   "dr": 214,
-   "H": 0.63,
-   "D": 0.216,
-   "A": 0.153,
-   "xg": [
-    2.1,
-    0.9
-   ],
-   "O25": 0.573,
-   "btts": 0.535,
-   "scores": [
-    [
-     "1-1",
-     0.106
-    ],
-    [
-     "2-0",
-     0.104
-    ],
-    [
-     "1-0",
-     0.099
-    ],
-    [
-     "2-1",
-     0.097
-    ],
-    [
-     "3-0",
-     0.073
-    ],
-    [
-     "3-1",
-     0.068
-    ]
-   ]
-  },
-  {
-   "kickoff": "2027-01-27T20:00:00Z",
-   "comp": "cl",
-   "compName": "Champions League",
-   "round": "League Phase",
-   "home": "Liverpool",
-   "away": "Lens",
-   "homeName": "Liverpool",
-   "awayName": "Lens",
-   "homeLeague": "pl",
-   "awayLeague": "ligue1",
-   "homeSlug": "liverpool",
-   "awaySlug": "lens",
-   "homeCountry": "ENG",
-   "awayCountry": "FRA",
-   "elo": [
-    2051,
-    1830
-   ],
-   "dr": 311,
-   "H": 0.742,
-   "D": 0.166,
-   "A": 0.091,
-   "xg": [
-    2.5,
-    0.8
-   ],
-   "O25": 0.631,
-   "btts": 0.499,
-   "scores": [
-    [
-     "2-0",
-     0.116
-    ],
-    [
-     "3-0",
-     0.097
-    ],
-    [
-     "1-0",
-     0.091
-    ],
-    [
-     "2-1",
-     0.09
-    ],
-    [
-     "1-1",
-     0.081
-    ],
-    [
-     "3-1",
-     0.076
-    ]
-   ]
-  },
-  {
-   "kickoff": "2027-01-27T20:00:00Z",
-   "comp": "cl",
-   "compName": "Champions League",
-   "round": "League Phase",
-   "home": "Man City",
-   "away": "Sp Lisbon",
-   "homeName": "Manchester City",
-   "awayName": "Sporting CP",
-   "homeLeague": "pl",
-   "awayLeague": "primeira",
-   "homeSlug": "man-city",
-   "awaySlug": "sp-lisbon",
-   "homeCountry": "ENG",
-   "awayCountry": "POR",
-   "elo": [
-    2107,
-    1901
-   ],
-   "dr": 296,
-   "H": 0.727,
-   "D": 0.174,
-   "A": 0.099,
-   "xg": [
-    2.5,
-    0.8
-   ],
-   "O25": 0.621,
-   "btts": 0.505,
-   "scores": [
-    [
-     "2-0",
-     0.115
-    ],
-    [
-     "3-0",
-     0.094
-    ],
-    [
-     "1-0",
-     0.093
-    ],
-    [
-     "2-1",
-     0.091
-    ],
-    [
-     "1-1",
-     0.085
-    ],
-    [
-     "3-1",
-     0.075
-    ]
-   ]
-  },
-  {
-   "kickoff": "2027-01-27T20:00:00Z",
-   "comp": "cl",
-   "compName": "Champions League",
-   "round": "League Phase",
-   "home": "Arsenal",
-   "away": "Sabah (AZE)",
-   "homeName": "Arsenal",
-   "awayName": "Sabah",
-   "homeLeague": "pl",
-   "awayLeague": null,
-   "homeSlug": "arsenal",
-   "awaySlug": null,
-   "homeCountry": "ENG",
-   "awayCountry": "AZE",
-   "elo": [
-    2109,
-    1508
-   ],
-   "dr": 691,
-   "H": 0.979,
-   "D": 0.017,
-   "A": 0.004,
-   "xg": [
-    5.2,
-    0.4
-   ],
-   "O25": 0.914,
-   "btts": 0.312,
-   "scores": [
-    [
-     "5-0",
-     0.122
-    ],
-    [
-     "4-0",
-     0.117
-    ],
-    [
-     "3-0",
-     0.09
-    ],
-    [
-     "2-0",
-     0.051
-    ],
-    [
-     "5-1",
-     0.046
-    ],
-    [
-     "4-1",
-     0.044
-    ]
-   ]
-  },
-  {
-   "kickoff": "2027-01-27T20:00:00Z",
-   "comp": "cl",
-   "compName": "Champions League",
-   "round": "League Phase",
-   "home": "Barcelona",
-   "away": "Como",
-   "homeName": "Barcelona",
-   "awayName": "Como",
-   "homeLeague": "laliga",
-   "awayLeague": "seriea",
-   "homeSlug": "barcelona",
-   "awaySlug": "como",
-   "homeCountry": "ESP",
-   "awayCountry": "ITA",
-   "elo": [
-    2169,
-    1978
-   ],
-   "dr": 281,
-   "H": 0.709,
-   "D": 0.182,
-   "A": 0.108,
-   "xg": [
-    2.4,
-    0.8
-   ],
-   "O25": 0.611,
-   "btts": 0.511,
-   "scores": [
-    [
-     "2-0",
-     0.113
-    ],
-    [
-     "1-0",
-     0.095
-    ],
-    [
-     "2-1",
-     0.093
-    ],
-    [
-     "3-0",
-     0.09
-    ],
-    [
-     "1-1",
-     0.089
-    ],
-    [
-     "3-1",
-     0.074
-    ]
-   ]
-  },
-  {
-   "kickoff": "2027-01-27T20:00:00Z",
-   "comp": "cl",
-   "compName": "Champions League",
-   "round": "League Phase",
-   "home": "Ath Madrid",
-   "away": "Fenerbahce",
-   "homeName": "Atlético Madrid",
-   "awayName": "Fenerbahçe",
-   "homeLeague": "laliga",
-   "awayLeague": "superlig",
-   "homeSlug": "ath-madrid",
-   "awaySlug": "fenerbahce",
-   "homeCountry": "ESP",
-   "awayCountry": "TUR",
-   "elo": [
-    1984,
-    1862
+    1888
    ],
    "dr": 211,
    "H": 0.627,
    "D": 0.218,
-   "A": 0.156,
+   "A": 0.155,
    "xg": [
     2.1,
     0.9
@@ -3422,6 +2134,286 @@
    "comp": "cl",
    "compName": "Champions League",
    "round": "League Phase",
+   "home": "Liverpool",
+   "away": "Lens",
+   "homeName": "Liverpool",
+   "awayName": "Lens",
+   "homeLeague": "pl",
+   "awayLeague": "ligue1",
+   "homeSlug": "liverpool",
+   "awaySlug": "lens",
+   "homeCountry": "ENG",
+   "awayCountry": "FRA",
+   "elo": [
+    2050,
+    1830
+   ],
+   "dr": 310,
+   "H": 0.741,
+   "D": 0.167,
+   "A": 0.092,
+   "xg": [
+    2.5,
+    0.8
+   ],
+   "O25": 0.631,
+   "btts": 0.499,
+   "scores": [
+    [
+     "2-0",
+     0.116
+    ],
+    [
+     "3-0",
+     0.097
+    ],
+    [
+     "1-0",
+     0.092
+    ],
+    [
+     "2-1",
+     0.09
+    ],
+    [
+     "1-1",
+     0.082
+    ],
+    [
+     "3-1",
+     0.075
+    ]
+   ]
+  },
+  {
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "cl",
+   "compName": "Champions League",
+   "round": "League Phase",
+   "home": "Man City",
+   "away": "Sp Lisbon",
+   "homeName": "Manchester City",
+   "awayName": "Sporting CP",
+   "homeLeague": "pl",
+   "awayLeague": "primeira",
+   "homeSlug": "man-city",
+   "awaySlug": "sp-lisbon",
+   "homeCountry": "ENG",
+   "awayCountry": "POR",
+   "elo": [
+    2106,
+    1902
+   ],
+   "dr": 295,
+   "H": 0.725,
+   "D": 0.175,
+   "A": 0.1,
+   "xg": [
+    2.5,
+    0.8
+   ],
+   "O25": 0.62,
+   "btts": 0.505,
+   "scores": [
+    [
+     "2-0",
+     0.114
+    ],
+    [
+     "3-0",
+     0.094
+    ],
+    [
+     "1-0",
+     0.093
+    ],
+    [
+     "2-1",
+     0.091
+    ],
+    [
+     "1-1",
+     0.086
+    ],
+    [
+     "3-1",
+     0.075
+    ]
+   ]
+  },
+  {
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "cl",
+   "compName": "Champions League",
+   "round": "League Phase",
+   "home": "Arsenal",
+   "away": "Sabah (AZE)",
+   "homeName": "Arsenal",
+   "awayName": "Sabah",
+   "homeLeague": "pl",
+   "awayLeague": null,
+   "homeSlug": "arsenal",
+   "awaySlug": null,
+   "homeCountry": "ENG",
+   "awayCountry": "AZE",
+   "elo": [
+    2109,
+    1508
+   ],
+   "dr": 690,
+   "H": 0.979,
+   "D": 0.017,
+   "A": 0.004,
+   "xg": [
+    5.2,
+    0.4
+   ],
+   "O25": 0.914,
+   "btts": 0.312,
+   "scores": [
+    [
+     "5-0",
+     0.122
+    ],
+    [
+     "4-0",
+     0.117
+    ],
+    [
+     "3-0",
+     0.09
+    ],
+    [
+     "2-0",
+     0.052
+    ],
+    [
+     "5-1",
+     0.046
+    ],
+    [
+     "4-1",
+     0.044
+    ]
+   ]
+  },
+  {
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "cl",
+   "compName": "Champions League",
+   "round": "League Phase",
+   "home": "Barcelona",
+   "away": "Como",
+   "homeName": "Barcelona",
+   "awayName": "Como",
+   "homeLeague": "laliga",
+   "awayLeague": "seriea",
+   "homeSlug": "barcelona",
+   "awaySlug": "como",
+   "homeCountry": "ESP",
+   "awayCountry": "ITA",
+   "elo": [
+    2172,
+    1978
+   ],
+   "dr": 284,
+   "H": 0.712,
+   "D": 0.181,
+   "A": 0.107,
+   "xg": [
+    2.4,
+    0.8
+   ],
+   "O25": 0.613,
+   "btts": 0.51,
+   "scores": [
+    [
+     "2-0",
+     0.113
+    ],
+    [
+     "1-0",
+     0.094
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "3-0",
+     0.091
+    ],
+    [
+     "1-1",
+     0.089
+    ],
+    [
+     "3-1",
+     0.074
+    ]
+   ]
+  },
+  {
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "cl",
+   "compName": "Champions League",
+   "round": "League Phase",
+   "home": "Ath Madrid",
+   "away": "Fenerbahce",
+   "homeName": "Atlético Madrid",
+   "awayName": "Fenerbahçe",
+   "homeLeague": "laliga",
+   "awayLeague": "superlig",
+   "homeSlug": "ath-madrid",
+   "awaySlug": "fenerbahce",
+   "homeCountry": "ESP",
+   "awayCountry": "TUR",
+   "elo": [
+    1987,
+    1860
+   ],
+   "dr": 216,
+   "H": 0.633,
+   "D": 0.215,
+   "A": 0.152,
+   "xg": [
+    2.1,
+    0.9
+   ],
+   "O25": 0.574,
+   "btts": 0.534,
+   "scores": [
+    [
+     "1-1",
+     0.105
+    ],
+    [
+     "2-0",
+     0.105
+    ],
+    [
+     "1-0",
+     0.099
+    ],
+    [
+     "2-1",
+     0.097
+    ],
+    [
+     "3-0",
+     0.074
+    ],
+    [
+     "3-1",
+     0.068
+    ]
+   ]
+  },
+  {
+   "kickoff": "2027-01-27T20:00:00Z",
+   "comp": "cl",
+   "compName": "Champions League",
+   "round": "League Phase",
    "home": "Dortmund",
    "away": "AEK",
    "homeName": "Borussia Dortmund",
@@ -3438,7 +2430,7 @@
    ],
    "dr": 397,
    "H": 0.828,
-   "D": 0.119,
+   "D": 0.12,
    "A": 0.053,
    "xg": [
     3,
@@ -3490,7 +2482,7 @@
    "awayCountry": "FRA",
    "elo": [
     1970,
-    1822
+    1823
    ],
    "dr": 237,
    "H": 0.658,
@@ -3545,19 +2537,19 @@
    "homeCountry": "BEL",
    "awayCountry": "NOR",
    "elo": [
-    1901,
-    1881
+    1899,
+    1880
    ],
-   "dr": 110,
+   "dr": 109,
    "H": 0.499,
    "D": 0.257,
-   "A": 0.244,
+   "A": 0.245,
    "xg": [
     1.7,
     1.1
    ],
-   "O25": 0.532,
-   "btts": 0.56,
+   "O25": 0.531,
+   "btts": 0.561,
    "scores": [
     [
      "1-1",
@@ -3601,23 +2593,23 @@
    "homeCountry": "NED",
    "awayCountry": "GER",
    "elo": [
-    1841,
-    1826
+    1839,
+    1827
    ],
-   "dr": 105,
-   "H": 0.494,
-   "D": 0.258,
-   "A": 0.249,
+   "dr": 102,
+   "H": 0.489,
+   "D": 0.259,
+   "A": 0.252,
    "xg": [
     1.7,
-    1.1
+    1.2
    ],
    "O25": 0.53,
-   "btts": 0.561,
+   "btts": 0.562,
    "scores": [
     [
      "1-1",
-     0.126
+     0.127
     ],
     [
      "1-0",
@@ -3629,15 +2621,15 @@
     ],
     [
      "2-0",
-     0.082
-    ],
-    [
-     "0-0",
-     0.064
+     0.081
     ],
     [
      "0-1",
-     0.064
+     0.065
+    ],
+    [
+     "0-0",
+     0.065
     ]
    ]
   },
@@ -3657,27 +2649,27 @@
    "homeCountry": "NED",
    "awayCountry": "GER",
    "elo": [
-    1774,
-    1901
+    1771,
+    1902
    ],
-   "dr": -37,
-   "H": 0.321,
-   "D": 0.271,
-   "A": 0.409,
+   "dr": -41,
+   "H": 0.317,
+   "D": 0.27,
+   "A": 0.413,
    "xg": [
     1.3,
     1.5
    ],
-   "O25": 0.518,
+   "O25": 0.519,
    "btts": 0.569,
    "scores": [
     [
      "1-1",
-     0.133
+     0.132
     ],
     [
      "0-1",
-     0.088
+     0.089
     ],
     [
      "1-2",
@@ -3685,7 +2677,7 @@
     ],
     [
      "1-0",
-     0.077
+     0.076
     ],
     [
      "2-1",
@@ -3714,18 +2706,18 @@
    "awayCountry": "NOR",
    "elo": [
     1920,
-    1760
+    1759
    ],
-   "dr": 250,
-   "H": 0.674,
-   "D": 0.199,
-   "A": 0.128,
+   "dr": 252,
+   "H": 0.676,
+   "D": 0.198,
+   "A": 0.127,
    "xg": [
     2.3,
     0.9
    ],
-   "O25": 0.592,
-   "btts": 0.523,
+   "O25": 0.593,
+   "btts": 0.522,
    "scores": [
     [
      "2-0",
@@ -3745,7 +2737,7 @@
     ],
     [
      "3-0",
-     0.082
+     0.083
     ],
     [
      "3-1",
@@ -3769,13 +2761,13 @@
    "homeCountry": "ESP",
    "awayCountry": "ENG",
    "elo": [
-    1847,
+    1850,
     1908
    ],
-   "dr": 28,
-   "H": 0.397,
+   "dr": 32,
+   "H": 0.402,
    "D": 0.271,
-   "A": 0.331,
+   "A": 0.327,
    "xg": [
     1.5,
     1.3
@@ -3789,11 +2781,11 @@
     ],
     [
      "1-0",
-     0.087
+     0.088
     ],
     [
      "2-1",
-     0.085
+     0.086
     ],
     [
      "0-1",
@@ -3801,7 +2793,7 @@
     ],
     [
      "1-2",
-     0.077
+     0.076
     ],
     [
      "0-0",
@@ -3826,26 +2818,26 @@
    "awayCountry": "ESP",
    "elo": [
     1751,
-    2147
+    2151
    ],
-   "dr": -306,
-   "H": 0.094,
-   "D": 0.169,
-   "A": 0.738,
+   "dr": -309,
+   "H": 0.092,
+   "D": 0.167,
+   "A": 0.741,
    "xg": [
     0.8,
     2.5
    ],
-   "O25": 0.628,
-   "btts": 0.501,
+   "O25": 0.63,
+   "btts": 0.499,
    "scores": [
     [
      "0-2",
-     0.115
+     0.116
     ],
     [
      "0-3",
-     0.096
+     0.097
     ],
     [
      "0-1",
@@ -3857,7 +2849,7 @@
     ],
     [
      "1-1",
-     0.083
+     0.082
     ],
     [
      "1-3",
@@ -3884,15 +2876,15 @@
     1687,
     1940
    ],
-   "dr": -163,
+   "dr": -162,
    "H": 0.195,
-   "D": 0.238,
-   "A": 0.567,
+   "D": 0.239,
+   "A": 0.566,
    "xg": [
     1,
     1.9
    ],
-   "O25": 0.55,
+   "O25": 0.549,
    "btts": 0.549,
    "scores": [
     [
@@ -3909,7 +2901,7 @@
     ],
     [
      "0-2",
-     0.095
+     0.094
     ],
     [
      "1-3",
@@ -3940,7 +2932,7 @@
     1489,
     2058
    ],
-   "dr": -478,
+   "dr": -479,
    "H": 0.029,
    "D": 0.08,
    "A": 0.891,
@@ -3948,7 +2940,7 @@
     0.6,
     3.5
    ],
-   "O25": 0.762,
+   "O25": 0.763,
    "btts": 0.419,
    "scores": [
     [
@@ -3973,7 +2965,7 @@
     ],
     [
      "0-1",
-     0.061
+     0.06
     ]
    ]
   },
@@ -3994,12 +2986,12 @@
    "awayCountry": "POR",
    "elo": [
     1716,
-    1962
+    1963
    ],
    "dr": -156,
    "H": 0.201,
    "D": 0.241,
-   "A": 0.557,
+   "A": 0.558,
    "xg": [
     1,
     1.9
@@ -4049,27 +3041,27 @@
    "homeCountry": "POR",
    "awayCountry": "NED",
    "elo": [
-    2019,
-    1781
+    2020,
+    1779
    ],
-   "dr": 328,
-   "H": 0.761,
-   "D": 0.157,
-   "A": 0.082,
+   "dr": 331,
+   "H": 0.765,
+   "D": 0.155,
+   "A": 0.081,
    "xg": [
     2.6,
     0.7
    ],
-   "O25": 0.643,
-   "btts": 0.491,
+   "O25": 0.646,
+   "btts": 0.49,
    "scores": [
     [
      "2-0",
-     0.116
+     0.117
     ],
     [
      "3-0",
-     0.101
+     0.102
     ],
     [
      "1-0",
@@ -4080,11 +3072,11 @@
      0.087
     ],
     [
-     "1-1",
-     0.077
+     "3-1",
+     0.076
     ],
     [
-     "3-1",
+     "1-1",
      0.076
     ]
    ]
@@ -4106,17 +3098,17 @@
    "awayCountry": "ESP",
    "elo": [
     1917,
-    1808
+    1811
    ],
-   "dr": 199,
-   "H": 0.611,
-   "D": 0.224,
-   "A": 0.165,
+   "dr": 196,
+   "H": 0.607,
+   "D": 0.225,
+   "A": 0.168,
    "xg": [
     2,
     1
    ],
-   "O25": 0.565,
+   "O25": 0.564,
    "btts": 0.54,
    "scores": [
     [
@@ -4137,7 +3129,7 @@
     ],
     [
      "3-0",
-     0.069
+     0.068
     ],
     [
      "3-1",
@@ -4161,12 +3153,12 @@
    "homeCountry": "ITA",
    "awayCountry": "ARM",
    "elo": [
-    1923,
+    1924,
     1410
    ],
    "dr": 604,
    "H": 0.955,
-   "D": 0.036,
+   "D": 0.035,
    "A": 0.01,
    "xg": [
     4.4,
@@ -4189,7 +3181,7 @@
     ],
     [
      "2-0",
-     0.076
+     0.075
     ],
     [
      "4-1",
@@ -4218,12 +3210,12 @@
    "awayCountry": "GER",
    "elo": [
     1825,
-    1966
+    1967
    ],
    "dr": -51,
-   "H": 0.306,
+   "H": 0.305,
    "D": 0.269,
-   "A": 0.425,
+   "A": 0.426,
    "xg": [
     1.3,
     1.5
@@ -4274,17 +3266,17 @@
    "awayCountry": "BEL",
    "elo": [
     1816,
-    1756
+    1754
    ],
-   "dr": 150,
-   "H": 0.55,
-   "D": 0.244,
-   "A": 0.207,
+   "dr": 152,
+   "H": 0.553,
+   "D": 0.243,
+   "A": 0.205,
    "xg": [
     1.9,
-    1.1
+    1
    ],
-   "O25": 0.544,
+   "O25": 0.545,
    "btts": 0.552,
    "scores": [
     [
@@ -4329,13 +3321,13 @@
    "homeCountry": "CZE",
    "awayCountry": "POL",
    "elo": [
-    1766,
+    1767,
     1586
    ],
-   "dr": 270,
-   "H": 0.697,
+   "dr": 271,
+   "H": 0.698,
    "D": 0.188,
-   "A": 0.115,
+   "A": 0.114,
    "xg": [
     2.3,
     0.8
@@ -4385,43 +3377,43 @@
    "homeCountry": "BEL",
    "awayCountry": "SCO",
    "elo": [
-    1895,
-    1690
+    1893,
+    1694
    ],
-   "dr": 295,
-   "H": 0.725,
-   "D": 0.175,
-   "A": 0.1,
+   "dr": 289,
+   "H": 0.718,
+   "D": 0.178,
+   "A": 0.104,
    "xg": [
-    2.5,
+    2.4,
     0.8
    ],
-   "O25": 0.62,
-   "btts": 0.505,
+   "O25": 0.616,
+   "btts": 0.508,
    "scores": [
     [
      "2-0",
      0.114
     ],
     [
-     "3-0",
+     "1-0",
      0.094
     ],
     [
-     "1-0",
-     0.093
+     "3-0",
+     0.092
     ],
     [
      "2-1",
-     0.091
+     0.092
     ],
     [
      "1-1",
-     0.086
+     0.087
     ],
     [
      "3-1",
-     0.075
+     0.074
     ]
    ]
   },
@@ -4441,23 +3433,23 @@
    "homeCountry": "CRO",
    "awayCountry": "AUT",
    "elo": [
-    1707,
+    1708,
     1603
    ],
-   "dr": 194,
-   "H": 0.605,
-   "D": 0.226,
-   "A": 0.169,
+   "dr": 195,
+   "H": 0.607,
+   "D": 0.225,
+   "A": 0.168,
    "xg": [
     2,
     1
    ],
    "O25": 0.563,
-   "btts": 0.541,
+   "btts": 0.54,
    "scores": [
     [
      "1-1",
-     0.111
+     0.11
     ],
     [
      "2-0",
@@ -4498,10 +3490,10 @@
    "awayCountry": "ENG",
    "elo": [
     1710,
-    1806
+    1805
    ],
-   "dr": -6,
-   "H": 0.357,
+   "dr": -5,
+   "H": 0.358,
    "D": 0.272,
    "A": 0.37,
    "xg": [
@@ -4520,11 +3512,11 @@
      0.084
     ],
     [
-     "1-2",
+     "1-0",
      0.082
     ],
     [
-     "1-0",
+     "1-2",
      0.082
     ],
     [
@@ -4554,9 +3546,9 @@
    "awayCountry": "FRA",
    "elo": [
     1657,
-    1803
+    1804
    ],
-   "dr": -57,
+   "dr": -56,
    "H": 0.3,
    "D": 0.268,
    "A": 0.432,
@@ -4609,19 +3601,19 @@
    "homeCountry": "ENG",
    "awayCountry": "ISR",
    "elo": [
-    1955,
+    1954,
     1552
    ],
    "dr": 493,
-   "H": 0.901,
+   "H": 0.9,
    "D": 0.074,
    "A": 0.026,
    "xg": [
     3.6,
     0.5
    ],
-   "O25": 0.775,
-   "btts": 0.411,
+   "O25": 0.774,
+   "btts": 0.412,
    "scores": [
     [
      "3-0",
@@ -4637,7 +3629,7 @@
     ],
     [
      "5-0",
-     0.079
+     0.078
     ],
     [
      "3-1",
@@ -4665,19 +3657,19 @@
    "homeCountry": "ENG",
    "awayCountry": "BUL",
    "elo": [
-    1803,
-    1576
+    1802,
+    1580
    ],
-   "dr": 317,
-   "H": 0.749,
-   "D": 0.163,
-   "A": 0.088,
+   "dr": 313,
+   "H": 0.745,
+   "D": 0.165,
+   "A": 0.09,
    "xg": [
-    2.6,
+    2.5,
     0.8
    ],
-   "O25": 0.636,
-   "btts": 0.496,
+   "O25": 0.633,
+   "btts": 0.498,
    "scores": [
     [
      "2-0",
@@ -4685,7 +3677,7 @@
     ],
     [
      "3-0",
-     0.099
+     0.098
     ],
     [
      "1-0",
@@ -4697,7 +3689,7 @@
     ],
     [
      "1-1",
-     0.08
+     0.081
     ],
     [
      "3-1",
@@ -4722,12 +3714,12 @@
    "awayCountry": "NED",
    "elo": [
     1543,
-    1647
+    1644
    ],
-   "dr": -14,
-   "H": 0.348,
+   "dr": -11,
+   "H": 0.351,
    "D": 0.272,
-   "A": 0.38,
+   "A": 0.377,
    "xg": [
     1.4,
     1.4
@@ -4753,7 +3745,7 @@
     ],
     [
      "2-1",
-     0.079
+     0.08
     ],
     [
      "0-0",
@@ -4777,19 +3769,19 @@
    "homeCountry": "CYP",
    "awayCountry": "TUR",
    "elo": [
-    1582,
-    1844
+    1578,
+    1842
    ],
-   "dr": -172,
-   "H": 0.187,
-   "D": 0.235,
-   "A": 0.578,
+   "dr": -174,
+   "H": 0.185,
+   "D": 0.234,
+   "A": 0.581,
    "xg": [
     1,
-    1.9
+    2
    ],
-   "O25": 0.553,
-   "btts": 0.547,
+   "O25": 0.554,
+   "btts": 0.546,
    "scores": [
     [
      "1-1",
@@ -4805,7 +3797,7 @@
     ],
     [
      "0-2",
-     0.096
+     0.097
     ],
     [
      "1-3",
@@ -4833,19 +3825,19 @@
    "homeCountry": "ESP",
    "awayCountry": "NOR",
    "elo": [
-    1807,
-    1479
+    1810,
+    1478
    ],
-   "dr": 417,
-   "H": 0.845,
-   "D": 0.109,
-   "A": 0.046,
+   "dr": 422,
+   "H": 0.849,
+   "D": 0.107,
+   "A": 0.044,
    "xg": [
     3.1,
     0.6
    ],
-   "O25": 0.712,
-   "btts": 0.45,
+   "O25": 0.716,
+   "btts": 0.448,
    "scores": [
     [
      "3-0",
@@ -4853,11 +3845,11 @@
     ],
     [
      "2-0",
-     0.114
+     0.113
     ],
     [
      "4-0",
-     0.091
+     0.092
     ],
     [
      "3-1",
@@ -4869,7 +3861,7 @@
     ],
     [
      "2-1",
-     0.072
+     0.071
     ]
    ]
   },
@@ -4889,11 +3881,11 @@
    "homeCountry": "GER",
    "awayCountry": "HUN",
    "elo": [
-    1863,
+    1864,
     1776
    ],
    "dr": 177,
-   "H": 0.584,
+   "H": 0.585,
    "D": 0.233,
    "A": 0.183,
    "xg": [
@@ -4946,12 +3938,12 @@
    "awayCountry": "GRE",
    "elo": [
     1426,
-    1768
+    1769
    ],
-   "dr": -252,
+   "dr": -253,
    "H": 0.126,
    "D": 0.197,
-   "A": 0.676,
+   "A": 0.677,
    "xg": [
     0.9,
     2.3
@@ -5001,13 +3993,13 @@
    "homeCountry": "GRE",
    "awayCountry": "POL",
    "elo": [
-    1409,
+    1410,
     1685
    ],
-   "dr": -186,
-   "H": 0.175,
+   "dr": -185,
+   "H": 0.176,
    "D": 0.229,
-   "A": 0.596,
+   "A": 0.595,
    "xg": [
     1,
     2

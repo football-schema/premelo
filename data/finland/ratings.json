@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:14.448Z",
+ "updated": "2026-12-18T07:01:13.259Z",
  "league": "finland",
  "name": "Veikkausliiga",
  "through": "2026-11-08",
@@ -50,8 +50,8 @@
    "name": "HJK",
    "slug": "hjk",
    "div": "top",
-   "elo": 1550,
-   "change30": 73,
+   "elo": 1549,
+   "change30": 72,
    "played": 22,
    "form": [
     {
@@ -228,9 +228,9 @@
    "name": "KuPS",
    "slug": "kups",
    "div": "top",
-   "elo": 1377,
-   "change30": -73,
-   "played": 30,
+   "elo": 1374,
+   "change30": -76,
+   "played": 31,
    "form": [
     {
      "r": "W",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1425,
     1427,
     1371,
     1378,
@@ -298,7 +297,8 @@
     1437,
     1389,
     1387,
-    1377
+    1377,
+    1374
    ],
    "rank": 3,
    "table": {
@@ -317,8 +317,8 @@
    "name": "Ilves",
    "slug": "ilves",
    "div": "top",
-   "elo": 1315,
-   "change30": 0,
+   "elo": 1314,
+   "change30": -1,
    "played": 19,
    "form": [
     {
@@ -406,8 +406,8 @@
    "name": "Lahti",
    "slug": "lahti",
    "div": "top",
-   "elo": 1314,
-   "change30": -4,
+   "elo": 1313,
+   "change30": -5,
    "played": 14,
    "form": [
     {
@@ -495,8 +495,8 @@
    "name": "Jaro",
    "slug": "jaro",
    "div": "top",
-   "elo": 1273,
-   "change30": 104,
+   "elo": 1272,
+   "change30": 103,
    "played": 15,
    "form": [
     {
@@ -584,8 +584,8 @@
    "name": "Gnistan",
    "slug": "gnistan",
    "div": "top",
-   "elo": 1268,
-   "change30": -2,
+   "elo": 1267,
+   "change30": -3,
    "played": 19,
    "form": [
     {
@@ -673,8 +673,8 @@
    "name": "SJK",
    "slug": "sjk",
    "div": "top",
-   "elo": 1264,
-   "change30": -21,
+   "elo": 1263,
+   "change30": -22,
    "played": 14,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "TPS",
    "slug": "tps",
    "div": "top",
-   "elo": 1192,
-   "change30": -29,
+   "elo": 1191,
+   "change30": -30,
    "played": 14,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "Mariehamn",
    "slug": "mariehamn",
    "div": "top",
-   "elo": 1178,
-   "change30": 11,
+   "elo": 1177,
+   "change30": 10,
    "played": 14,
    "form": [
     {
@@ -1118,8 +1118,8 @@
    "name": "PK-35 Vantaa",
    "slug": "pk-35-vantaa",
    "div": "top",
-   "elo": 1171,
-   "change30": 212,
+   "elo": 1170,
+   "change30": 211,
    "played": 2,
    "form": [
     {

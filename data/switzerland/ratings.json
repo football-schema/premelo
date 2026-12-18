@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:13.939Z",
+ "updated": "2026-12-18T07:01:12.764Z",
  "league": "switzerland",
  "name": "Swiss Super League",
  "through": "2026-12-13",
@@ -228,9 +228,9 @@
    "name": "Lugano",
    "slug": "lugano",
    "div": "top",
-   "elo": 1633,
-   "change30": -38,
-   "played": 28,
+   "elo": 1646,
+   "change30": -25,
+   "played": 29,
    "form": [
     {
      "r": "L",
@@ -279,7 +279,6 @@
     }
    ],
    "spark": [
-    1645,
     1649,
     1630,
     1643,
@@ -298,7 +297,8 @@
     1634,
     1628,
     1633,
-    1633
+    1633,
+    1646
    ],
    "rank": 3,
    "table": {
@@ -580,95 +580,6 @@
    }
   },
   {
-   "club": "Thun",
-   "name": "Thun",
-   "slug": "thun",
-   "div": "top",
-   "elo": 1513,
-   "change30": 0,
-   "played": 28,
-   "form": [
-    {
-     "r": "D",
-     "opp": "Basel",
-     "oppSlug": "basel",
-     "gf": 3,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "L",
-     "opp": "Young Boys",
-     "oppSlug": "young-boys",
-     "gf": 2,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
-    {
-     "r": "W",
-     "opp": "St. Gallen",
-     "oppSlug": "st-gallen",
-     "gf": 2,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "D",
-     "opp": "Luzern",
-     "oppSlug": "luzern",
-     "gf": 3,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-12-05"
-    },
-    {
-     "r": "L",
-     "opp": "Lugano",
-     "oppSlug": "lugano",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-12-13"
-    }
-   ],
-   "spark": [
-    1518,
-    1527,
-    1531,
-    1517,
-    1499,
-    1515,
-    1522,
-    1496,
-    1496,
-    1491,
-    1500,
-    1500,
-    1516,
-    1513,
-    1507,
-    1502,
-    1516,
-    1520,
-    1514,
-    1513
-   ],
-   "rank": 7,
-   "table": {
-    "pos": 8,
-    "p": 17,
-    "w": 5,
-    "d": 3,
-    "l": 9,
-    "gf": 35,
-    "ga": 45,
-    "pts": 18
-   }
-  },
-  {
    "club": "Basel",
    "name": "Basel",
    "slug": "basel",
@@ -745,7 +656,7 @@
     1513,
     1501
    ],
-   "rank": 8,
+   "rank": 7,
    "table": {
     "pos": 9,
     "p": 17,
@@ -755,6 +666,95 @@
     "gf": 25,
     "ga": 33,
     "pts": 16
+   }
+  },
+  {
+   "club": "Thun",
+   "name": "Thun",
+   "slug": "thun",
+   "div": "top",
+   "elo": 1499,
+   "change30": -14,
+   "played": 29,
+   "form": [
+    {
+     "r": "D",
+     "opp": "Basel",
+     "oppSlug": "basel",
+     "gf": 3,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-11-08"
+    },
+    {
+     "r": "L",
+     "opp": "Young Boys",
+     "oppSlug": "young-boys",
+     "gf": 2,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-11-21"
+    },
+    {
+     "r": "W",
+     "opp": "St. Gallen",
+     "oppSlug": "st-gallen",
+     "gf": 2,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "D",
+     "opp": "Luzern",
+     "oppSlug": "luzern",
+     "gf": 3,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-05"
+    },
+    {
+     "r": "L",
+     "opp": "Lugano",
+     "oppSlug": "lugano",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-13"
+    }
+   ],
+   "spark": [
+    1527,
+    1531,
+    1517,
+    1499,
+    1515,
+    1522,
+    1496,
+    1496,
+    1491,
+    1500,
+    1500,
+    1516,
+    1513,
+    1507,
+    1502,
+    1516,
+    1520,
+    1514,
+    1513,
+    1496
+   ],
+   "rank": 8,
+   "table": {
+    "pos": 8,
+    "p": 17,
+    "w": 5,
+    "d": 3,
+    "l": 9,
+    "gf": 35,
+    "ga": 45,
+    "pts": 18
    }
   },
   {

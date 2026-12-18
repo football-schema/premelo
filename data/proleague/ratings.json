@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:13.423Z",
+ "updated": "2026-12-18T07:01:12.253Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-12-13",
@@ -50,8 +50,8 @@
    "name": "Club Brugge",
    "slug": "club-brugge",
    "div": "top",
-   "elo": 1901,
-   "change30": -8,
+   "elo": 1899,
+   "change30": -10,
    "played": 20,
    "form": [
     {
@@ -139,8 +139,8 @@
    "name": "Union Saint-Gilloise",
    "slug": "st-gilloise",
    "div": "top",
-   "elo": 1895,
-   "change30": 21,
+   "elo": 1893,
+   "change30": 19,
    "played": 22,
    "form": [
     {
@@ -228,8 +228,8 @@
    "name": "Anderlecht",
    "slug": "anderlecht",
    "div": "top",
-   "elo": 1756,
-   "change30": -24,
+   "elo": 1754,
+   "change30": -26,
    "played": 26,
    "form": [
     {
@@ -317,8 +317,8 @@
    "name": "Genk",
    "slug": "genk",
    "div": "top",
-   "elo": 1716,
-   "change30": -20,
+   "elo": 1714,
+   "change30": -22,
    "played": 14,
    "form": [
     {
@@ -402,92 +402,92 @@
    }
   },
   {
-   "club": "St Truiden",
-   "name": "Sint-Truiden",
-   "slug": "st-truiden",
+   "club": "Gent",
+   "name": "Gent",
+   "slug": "gent",
    "div": "top",
-   "elo": 1708,
-   "change30": 21,
-   "played": 21,
+   "elo": 1697,
+   "change30": -7,
+   "played": 26,
    "form": [
     {
      "r": "L",
-     "opp": "OH Leuven",
-     "oppSlug": "oud-heverlee-leuven",
-     "gf": 1,
+     "opp": "Lommel SK",
+     "oppSlug": "lommel-sk",
+     "gf": 0,
      "ga": 2,
-     "ha": "h",
+     "ha": "a",
      "date": "2026-11-01"
     },
     {
      "r": "W",
-     "opp": "Waregem",
-     "oppSlug": "waregem",
-     "gf": 4,
-     "ga": 1,
+     "opp": "Kortrijk",
+     "oppSlug": "kortrijk",
+     "gf": 1,
+     "ga": 0,
      "ha": "h",
      "date": "2026-11-08"
     },
     {
-     "r": "D",
-     "opp": "Charleroi",
-     "oppSlug": "charleroi",
-     "gf": 2,
-     "ga": 2,
+     "r": "L",
+     "opp": "Beveren",
+     "oppSlug": "beveren",
+     "gf": 0,
+     "ga": 1,
      "ha": "a",
-     "date": "2026-11-21"
+     "date": "2026-11-22"
     },
     {
-     "r": "D",
-     "opp": "Genk",
-     "oppSlug": "genk",
-     "gf": 3,
+     "r": "L",
+     "opp": "Union Saint-Gilloise",
+     "oppSlug": "st-gilloise",
+     "gf": 1,
      "ga": 3,
-     "ha": "h",
+     "ha": "a",
      "date": "2026-11-29"
     },
     {
      "r": "D",
-     "opp": "Gent",
-     "oppSlug": "gent",
+     "opp": "Sint-Truiden",
+     "oppSlug": "st-truiden",
      "gf": 2,
      "ga": 2,
-     "ha": "a",
+     "ha": "h",
      "date": "2026-12-13"
     }
    ],
    "spark": [
-    1651,
-    1657,
-    1642,
-    1670,
-    1644,
-    1662,
-    1649,
-    1651,
-    1645,
-    1651,
-    1670,
-    1667,
-    1655,
-    1656,
-    1687,
-    1685,
-    1695,
+    1691,
+    1702,
+    1698,
     1694,
-    1707,
-    1708
+    1706,
+    1717,
+    1723,
+    1718,
+    1728,
+    1723,
+    1734,
+    1711,
+    1712,
+    1704,
+    1700,
+    1693,
+    1688,
+    1693,
+    1693,
+    1700
    ],
    "rank": 5,
    "table": {
-    "pos": 13,
+    "pos": 3,
     "p": 14,
-    "w": 3,
-    "d": 5,
-    "l": 6,
-    "gf": 29,
-    "ga": 29,
-    "pts": 14
+    "w": 9,
+    "d": 2,
+    "l": 3,
+    "gf": 23,
+    "ga": 12,
+    "pts": 29
    }
   },
   {
@@ -495,8 +495,8 @@
    "name": "Charleroi",
    "slug": "charleroi",
    "div": "top",
-   "elo": 1698,
-   "change30": -14,
+   "elo": 1696,
+   "change30": -16,
    "played": 14,
    "form": [
     {
@@ -580,92 +580,92 @@
    }
   },
   {
-   "club": "Gent",
-   "name": "Gent",
-   "slug": "gent",
+   "club": "St Truiden",
+   "name": "Sint-Truiden",
+   "slug": "st-truiden",
    "div": "top",
    "elo": 1693,
-   "change30": -11,
-   "played": 25,
+   "change30": 6,
+   "played": 22,
    "form": [
     {
      "r": "L",
-     "opp": "Lommel SK",
-     "oppSlug": "lommel-sk",
-     "gf": 0,
+     "opp": "OH Leuven",
+     "oppSlug": "oud-heverlee-leuven",
+     "gf": 1,
      "ga": 2,
-     "ha": "a",
+     "ha": "h",
      "date": "2026-11-01"
     },
     {
      "r": "W",
-     "opp": "Kortrijk",
-     "oppSlug": "kortrijk",
-     "gf": 1,
-     "ga": 0,
+     "opp": "Waregem",
+     "oppSlug": "waregem",
+     "gf": 4,
+     "ga": 1,
      "ha": "h",
      "date": "2026-11-08"
     },
     {
-     "r": "L",
-     "opp": "Beveren",
-     "oppSlug": "beveren",
-     "gf": 0,
-     "ga": 1,
+     "r": "D",
+     "opp": "Charleroi",
+     "oppSlug": "charleroi",
+     "gf": 2,
+     "ga": 2,
      "ha": "a",
-     "date": "2026-11-22"
+     "date": "2026-11-21"
     },
     {
-     "r": "L",
-     "opp": "Union Saint-Gilloise",
-     "oppSlug": "st-gilloise",
-     "gf": 1,
+     "r": "D",
+     "opp": "Genk",
+     "oppSlug": "genk",
+     "gf": 3,
      "ga": 3,
-     "ha": "a",
+     "ha": "h",
      "date": "2026-11-29"
     },
     {
      "r": "D",
-     "opp": "Sint-Truiden",
-     "oppSlug": "st-truiden",
+     "opp": "Gent",
+     "oppSlug": "gent",
      "gf": 2,
      "ga": 2,
-     "ha": "h",
+     "ha": "a",
      "date": "2026-12-13"
     }
    ],
    "spark": [
-    1698,
-    1691,
-    1702,
-    1698,
+    1657,
+    1642,
+    1670,
+    1644,
+    1662,
+    1649,
+    1651,
+    1645,
+    1651,
+    1670,
+    1667,
+    1655,
+    1656,
+    1687,
+    1685,
+    1695,
     1694,
-    1706,
-    1717,
-    1723,
-    1718,
-    1728,
-    1723,
-    1734,
-    1711,
-    1712,
-    1704,
-    1700,
-    1693,
-    1688,
-    1693,
+    1707,
+    1708,
     1693
    ],
    "rank": 7,
    "table": {
-    "pos": 3,
+    "pos": 13,
     "p": 14,
-    "w": 9,
-    "d": 2,
-    "l": 3,
-    "gf": 23,
-    "ga": 12,
-    "pts": 29
+    "w": 3,
+    "d": 5,
+    "l": 6,
+    "gf": 29,
+    "ga": 29,
+    "pts": 14
    }
   },
   {
@@ -673,8 +673,8 @@
    "name": "Standard Liège",
    "slug": "standard",
    "div": "top",
-   "elo": 1648,
-   "change30": 3,
+   "elo": 1646,
+   "change30": 1,
    "played": 14,
    "form": [
     {
@@ -762,8 +762,8 @@
    "name": "Waregem",
    "slug": "waregem",
    "div": "top",
-   "elo": 1640,
-   "change30": 56,
+   "elo": 1638,
+   "change30": 54,
    "played": 14,
    "form": [
     {
@@ -851,8 +851,8 @@
    "name": "Beveren",
    "slug": "beveren",
    "div": "top",
-   "elo": 1611,
-   "change30": 51,
+   "elo": 1609,
+   "change30": 49,
    "played": 14,
    "form": [
     {
@@ -940,8 +940,8 @@
    "name": "Cercle Brugge",
    "slug": "cercle-brugge",
    "div": "top",
-   "elo": 1600,
-   "change30": -22,
+   "elo": 1598,
+   "change30": -24,
    "played": 14,
    "form": [
     {
@@ -1029,8 +1029,8 @@
    "name": "OH Leuven",
    "slug": "oud-heverlee-leuven",
    "div": "top",
-   "elo": 1592,
-   "change30": 18,
+   "elo": 1590,
+   "change30": 16,
    "played": 14,
    "form": [
     {
@@ -1118,8 +1118,8 @@
    "name": "Westerlo",
    "slug": "westerlo",
    "div": "top",
-   "elo": 1576,
-   "change30": -32,
+   "elo": 1574,
+   "change30": -34,
    "played": 14,
    "form": [
     {
@@ -1207,8 +1207,8 @@
    "name": "Antwerp",
    "slug": "antwerp",
    "div": "top",
-   "elo": 1563,
-   "change30": -31,
+   "elo": 1561,
+   "change30": -33,
    "played": 14,
    "form": [
     {
@@ -1296,8 +1296,8 @@
    "name": "Mechelen",
    "slug": "mechelen",
    "div": "top",
-   "elo": 1549,
-   "change30": -32,
+   "elo": 1547,
+   "change30": -34,
    "played": 14,
    "form": [
     {
@@ -1385,8 +1385,8 @@
    "name": "RAAL La Louviere",
    "slug": "raal-la-louviere",
    "div": "top",
-   "elo": 1544,
-   "change30": 4,
+   "elo": 1542,
+   "change30": 2,
    "played": 14,
    "form": [
     {
@@ -1474,8 +1474,8 @@
    "name": "Kortrijk",
    "slug": "kortrijk",
    "div": "top",
-   "elo": 1518,
-   "change30": 5,
+   "elo": 1516,
+   "change30": 3,
    "played": 14,
    "form": [
     {
@@ -1563,8 +1563,8 @@
    "name": "Lommel SK",
    "slug": "lommel-sk",
    "div": "top",
-   "elo": 1501,
-   "change30": -32,
+   "elo": 1499,
+   "change30": -34,
    "played": 14,
    "form": [
     {
