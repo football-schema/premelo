@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:01:11.772Z",
+ "updated": "2026-12-19T07:01:11.157Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-14",
@@ -130,6 +130,14 @@
     2019
    ],
    "rank": 1,
+   "next": {
+    "opp": "Rio Ave",
+    "oppSlug": "rio-ave",
+    "ha": "a",
+    "kickoff": "2026-12-21T18:45:00.000Z",
+    "win": 0.896,
+    "draw": 0.078
+   },
    "table": {
     "pos": 2,
     "p": 14,
@@ -245,6 +253,14 @@
     1962
    ],
    "rank": 2,
+   "next": {
+    "opp": "Famalicão",
+    "oppSlug": "famalicao",
+    "ha": "a",
+    "kickoff": "2026-12-21T20:45:00.000Z",
+    "win": 0.701,
+    "draw": 0.201
+   },
    "table": {
     "pos": 1,
     "p": 14,
@@ -590,6 +606,14 @@
     1642
    ],
    "rank": 5,
+   "next": {
+    "opp": "Alverca",
+    "oppSlug": "alverca",
+    "ha": "a",
+    "kickoff": "2026-12-19T18:00:00.000Z",
+    "win": 0.355,
+    "draw": 0.299
+   },
    "table": {
     "pos": 7,
     "p": 14,
@@ -705,6 +729,14 @@
     1638
    ],
    "rank": 6,
+   "next": {
+    "opp": "Santa Clara",
+    "oppSlug": "santa-clara",
+    "ha": "a",
+    "kickoff": "2026-12-20T20:30:00.000Z",
+    "win": 0.337,
+    "draw": 0.306
+   },
    "table": {
     "pos": 13,
     "p": 14,
@@ -820,6 +852,14 @@
     1619
    ],
    "rank": 7,
+   "next": {
+    "opp": "Casa Pia",
+    "oppSlug": "casa-pia",
+    "ha": "h",
+    "kickoff": "2026-12-19T20:30:00.000Z",
+    "win": 0.55,
+    "draw": 0.261
+   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -935,6 +975,14 @@
     1610
    ],
    "rank": 8,
+   "next": {
+    "opp": "Porto",
+    "oppSlug": "porto",
+    "ha": "h",
+    "kickoff": "2026-12-21T20:45:00.000Z",
+    "win": 0.098,
+    "draw": 0.201
+   },
    "table": {
     "pos": 10,
     "p": 14,
@@ -1050,6 +1098,14 @@
     1609
    ],
    "rank": 9,
+   "next": {
+    "opp": "Vitória SC",
+    "oppSlug": "guimaraes",
+    "ha": "h",
+    "kickoff": "2026-12-20T20:30:00.000Z",
+    "win": 0.357,
+    "draw": 0.306
+   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -1165,6 +1221,14 @@
     1593
    ],
    "rank": 10,
+   "next": {
+    "opp": "Gil Vicente",
+    "oppSlug": "gil-vicente",
+    "ha": "h",
+    "kickoff": "2026-12-19T18:00:00.000Z",
+    "win": 0.346,
+    "draw": 0.299
+   },
    "table": {
     "pos": 9,
     "p": 14,
@@ -1280,6 +1344,14 @@
     1566
    ],
    "rank": 11,
+   "next": {
+    "opp": "Marítimo",
+    "oppSlug": "maritimo",
+    "ha": "h",
+    "kickoff": "2026-12-20T18:00:00.000Z",
+    "win": 0.488,
+    "draw": 0.275
+   },
    "table": {
     "pos": 14,
     "p": 14,
@@ -1619,6 +1691,14 @@
     1514
    ],
    "rank": 14,
+   "next": {
+    "opp": "Nacional",
+    "oppSlug": "nacional",
+    "ha": "a",
+    "kickoff": "2026-12-20T15:30:00.000Z",
+    "win": 0.325,
+    "draw": 0.295
+   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -1734,6 +1814,14 @@
     1500
    ],
    "rank": 15,
+   "next": {
+    "opp": "Arouca",
+    "oppSlug": "arouca",
+    "ha": "a",
+    "kickoff": "2026-12-19T20:30:00.000Z",
+    "win": 0.19,
+    "draw": 0.261
+   },
    "table": {
     "pos": 16,
     "p": 14,
@@ -1849,6 +1937,14 @@
     1490
    ],
    "rank": 16,
+   "next": {
+    "opp": "Estrela da Amadora",
+    "oppSlug": "estrela",
+    "ha": "a",
+    "kickoff": "2026-12-20T18:00:00.000Z",
+    "win": 0.237,
+    "draw": 0.275
+   },
    "table": {
     "pos": 17,
     "p": 13,
@@ -1964,6 +2060,14 @@
     1488
    ],
    "rank": 17,
+   "next": {
+    "opp": "Benfica",
+    "oppSlug": "benfica",
+    "ha": "h",
+    "kickoff": "2026-12-21T18:45:00.000Z",
+    "win": 0.025,
+    "draw": 0.078
+   },
    "table": {
     "pos": 15,
     "p": 14,
@@ -2079,6 +2183,14 @@
     1482
    ],
    "rank": 18,
+   "next": {
+    "opp": "Moreirense",
+    "oppSlug": "moreirense",
+    "ha": "h",
+    "kickoff": "2026-12-20T15:30:00.000Z",
+    "win": 0.381,
+    "draw": 0.295
+   },
    "table": {
     "pos": 11,
     "p": 14,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:00:54.319Z",
+ "updated": "2026-12-19T07:00:55.373Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -391,23 +391,23 @@
    "name": "Ekstraklasa",
    "extra": true,
    "season": "2026-27",
-   "matches": 160,
-   "called": 80,
+   "matches": 162,
+   "called": 81,
    "model": {
-    "logloss": 1.0007,
-    "rps": 0.2149,
-    "brier": 0.5971
+    "logloss": 1.0022,
+    "rps": 0.2146,
+    "brier": 0.5983
    },
    "market": {
-    "logloss": 1.0065,
-    "rps": 0.2169,
-    "brier": 0.6025
+    "logloss": 1.0071,
+    "rps": 0.2162,
+    "brier": 0.6029
    },
-   "withOdds": 160,
+   "withOdds": 162,
    "modelOnOdds": {
-    "logloss": 1.0007,
-    "rps": 0.2149,
-    "brier": 0.5971
+    "logloss": 1.0022,
+    "rps": 0.2146,
+    "brier": 0.5983
    }
   },
   {
@@ -484,6 +484,44 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-17",
+   "league": "poland",
+   "home": "Wisla Plock",
+   "away": "Lech Poznan",
+   "homeName": "Wisla Plock",
+   "awayName": "Lech Poznan",
+   "homeSlug": "wisla-plock",
+   "awaySlug": "lech-poznan",
+   "hg": 1,
+   "ag": 1,
+   "p": [
+    0.217,
+    0.231,
+    0.552
+   ],
+   "result": "draw",
+   "chance": 0.231
+  },
+  {
+   "date": "2026-12-16",
+   "league": "poland",
+   "home": "Jagiellonia",
+   "away": "Pogon Szczecin",
+   "homeName": "Jagiellonia",
+   "awayName": "Pogon Szczecin",
+   "homeSlug": "jagiellonia",
+   "awaySlug": "pogon-szczecin",
+   "hg": 1,
+   "ag": 0,
+   "p": [
+    0.454,
+    0.239,
+    0.307
+   ],
+   "result": "home win",
+   "chance": 0.454
+  },
   {
    "date": "2026-12-16",
    "league": "superleague",

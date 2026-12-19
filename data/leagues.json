@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:01:13.357Z",
+ "updated": "2026-12-19T07:01:12.726Z",
  "leagues": [
   {
    "id": "pl",
@@ -365,11 +365,11 @@
    "short": "Poland",
    "country": "Poland",
    "extra": true,
-   "through": "2026-12-14",
+   "through": "2026-12-17",
    "top": [
     [
      "Lech Poznan",
-     1685
+     1680
     ],
     [
      "Gornik Zabrze",

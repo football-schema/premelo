@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-18T07:01:12.253Z",
+ "updated": "2026-12-19T07:01:11.638Z",
  "league": "proleague",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-19T15:00:00.000Z",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "homeSlug": "beveren",
+   "awaySlug": "mechelen",
+   "homeName": "Beveren",
+   "awayName": "Mechelen",
+   "elo": [
+    1609,
+    1547
+   ],
+   "dr": 112,
+   "H": 0.484,
+   "D": 0.261,
+   "A": 0.255,
+   "xg": [
+    1.7,
+    1.2
+   ],
+   "O25": 0.545,
+   "btts": 0.579,
+   "scores": [
+    [
+     "1-1",
+     0.129
+    ],
+    [
+     "2-1",
+     0.093
+    ],
+    [
+     "1-0",
+     0.089
+    ],
+    [
+     "2-0",
+     0.078
+    ],
+    [
+     "1-2",
+     0.064
+    ],
+    [
+     "0-0",
+     0.062
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-19T17:15:00.000Z",
+   "home": "Cercle Brugge",
+   "away": "Waregem",
+   "homeSlug": "cercle-brugge",
+   "awaySlug": "waregem",
+   "homeName": "Cercle Brugge",
+   "awayName": "Waregem",
+   "elo": [
+    1598,
+    1638
+   ],
+   "dr": -8,
+   "H": 0.375,
+   "D": 0.272,
+   "A": 0.354,
+   "xg": [
+    1.5,
+    1.4
+   ],
+   "O25": 0.543,
+   "btts": 0.594,
+   "scores": [
+    [
+     "1-1",
+     0.133
+    ],
+    [
+     "2-1",
+     0.082
+    ],
+    [
+     "1-2",
+     0.079
+    ],
+    [
+     "1-0",
+     0.076
+    ],
+    [
+     "0-1",
+     0.074
+    ],
+    [
+     "0-0",
+     0.063
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-19T19:45:00.000Z",
+   "home": "Charleroi",
+   "away": "Genk",
+   "homeSlug": "charleroi",
+   "awaySlug": "genk",
+   "homeName": "Charleroi",
+   "awayName": "Genk",
+   "elo": [
+    1696,
+    1714
+   ],
+   "dr": 39,
+   "H": 0.399,
+   "D": 0.276,
+   "A": 0.325,
+   "xg": [
+    1.5,
+    1.3
+   ],
+   "O25": 0.522,
+   "btts": 0.577,
+   "scores": [
+    [
+     "1-1",
+     0.137
+    ],
+    [
+     "2-1",
+     0.085
+    ],
+    [
+     "1-0",
+     0.085
+    ],
+    [
+     "1-2",
+     0.076
+    ],
+    [
+     "0-1",
+     0.075
+    ],
+    [
+     "0-0",
+     0.068
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-19T19:45:00.000Z",
+   "home": "Lommel SK",
+   "away": "RAAL La Louviere",
+   "homeSlug": "lommel-sk",
+   "awaySlug": "raal-la-louviere",
+   "homeName": "Lommel SK",
+   "awayName": "RAAL La Louviere",
+   "elo": [
+    1499,
+    1542
+   ],
+   "dr": 20,
+   "H": 0.379,
+   "D": 0.28,
+   "A": 0.34,
+   "xg": [
+    1.4,
+    1.3
+   ],
+   "O25": 0.508,
+   "btts": 0.568,
+   "scores": [
+    [
+     "1-1",
+     0.139
+    ],
+    [
+     "1-0",
+     0.085
+    ],
+    [
+     "2-1",
+     0.083
+    ],
+    [
+     "0-1",
+     0.08
+    ],
+    [
+     "1-2",
+     0.078
+    ],
+    [
+     "0-0",
+     0.072
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T12:30:00.000Z",
+   "home": "Standard",
+   "away": "Anderlecht",
+   "homeSlug": "standard",
+   "awaySlug": "anderlecht",
+   "homeName": "Standard Liège",
+   "awayName": "Anderlecht",
+   "elo": [
+    1646,
+    1754
+   ],
+   "dr": -67,
+   "H": 0.279,
+   "D": 0.276,
+   "A": 0.445,
+   "xg": [
+    1.2,
+    1.6
+   ],
+   "O25": 0.507,
+   "btts": 0.558,
+   "scores": [
+    [
+     "1-1",
+     0.137
+    ],
+    [
+     "0-1",
+     0.095
+    ],
+    [
+     "1-2",
+     0.089
+    ],
+    [
+     "0-2",
+     0.075
+    ],
+    [
+     "0-0",
+     0.072
+    ],
+    [
+     "1-0",
+     0.072
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T15:00:00.000Z",
+   "home": "St Truiden",
+   "away": "Kortrijk",
+   "homeSlug": "st-truiden",
+   "awaySlug": "kortrijk",
+   "homeName": "Sint-Truiden",
+   "awayName": "Kortrijk",
+   "elo": [
+    1693,
+    1516
+   ],
+   "dr": 251,
+   "H": 0.667,
+   "D": 0.203,
+   "A": 0.13,
+   "xg": [
+    2.3,
+    0.9
+   ],
+   "O25": 0.6,
+   "btts": 0.536,
+   "scores": [
+    [
+     "2-0",
+     0.105
+    ],
+    [
+     "1-1",
+     0.1
+    ],
+    [
+     "2-1",
+     0.095
+    ],
+    [
+     "1-0",
+     0.092
+    ],
+    [
+     "3-0",
+     0.08
+    ],
+    [
+     "3-1",
+     0.072
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T17:30:00.000Z",
+   "home": "St. Gilloise",
+   "away": "Club Brugge",
+   "homeSlug": "st-gilloise",
+   "awaySlug": "club-brugge",
+   "homeName": "Union Saint-Gilloise",
+   "awayName": "Club Brugge",
+   "elo": [
+    1893,
+    1899
+   ],
+   "dr": 64,
+   "H": 0.418,
+   "D": 0.276,
+   "A": 0.306,
+   "xg": [
+    1.5,
+    1.3
+   ],
+   "O25": 0.516,
+   "btts": 0.57,
+   "scores": [
+    [
+     "1-1",
+     0.137
+    ],
+    [
+     "1-0",
+     0.088
+    ],
+    [
+     "2-1",
+     0.087
+    ],
+    [
+     "0-1",
+     0.074
+    ],
+    [
+     "1-2",
+     0.072
+    ],
+    [
+     "0-0",
+     0.069
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T18:15:00.000Z",
+   "home": "Westerlo",
+   "away": "Gent",
+   "homeSlug": "westerlo",
+   "awaySlug": "gent",
+   "homeName": "Westerlo",
+   "awayName": "Gent",
+   "elo": [
+    1574,
+    1697
+   ],
+   "dr": -73,
+   "H": 0.295,
+   "D": 0.265,
+   "A": 0.44,
+   "xg": [
+    1.3,
+    1.7
+   ],
+   "O25": 0.554,
+   "btts": 0.597,
+   "scores": [
+    [
+     "1-1",
+     0.13
+    ],
+    [
+     "1-2",
+     0.089
+    ],
+    [
+     "0-1",
+     0.082
+    ],
+    [
+     "2-1",
+     0.071
+    ],
+    [
+     "0-2",
+     0.068
+    ],
+    [
+     "1-0",
+     0.064
+    ]
+   ]
+  }
+ ]
 }

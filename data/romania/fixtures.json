@@ -1,6 +1,301 @@
 {
- "updated": "2026-12-18T07:01:13.253Z",
+ "updated": "2026-12-19T07:01:12.622Z",
  "league": "romania",
  "season": "2026-27",
- "fixtures": []
+ "fixtures": [
+  {
+   "kickoff": "2026-12-19T11:30:00.000Z",
+   "home": "Sepsi Sf. Gheorghe",
+   "away": "Csikszereda M. Ciuc",
+   "homeSlug": "sepsi-sf-gheorghe",
+   "awaySlug": "csikszereda-m-ciuc",
+   "homeName": "Sepsi Sf. Gheorghe",
+   "awayName": "Csikszereda M. Ciuc",
+   "elo": [
+    1344,
+    1225
+   ],
+   "dr": 175,
+   "H": 0.544,
+   "D": 0.274,
+   "A": 0.182,
+   "xg": [
+    1.7,
+    0.9
+   ],
+   "O25": 0.447,
+   "btts": 0.475,
+   "scores": [
+    [
+     "1-1",
+     0.134
+    ],
+    [
+     "1-0",
+     0.127
+    ],
+    [
+     "2-0",
+     0.107
+    ],
+    [
+     "0-0",
+     0.093
+    ],
+    [
+     "2-1",
+     0.092
+    ],
+    [
+     "0-1",
+     0.065
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-19T14:00:00.000Z",
+   "home": "Petrolul",
+   "away": "FC Voluntari",
+   "homeSlug": "petrolul",
+   "awaySlug": "fc-voluntari",
+   "homeName": "Petrolul",
+   "awayName": "FC Voluntari",
+   "elo": [
+    1413,
+    1323
+   ],
+   "dr": 153,
+   "H": 0.517,
+   "D": 0.283,
+   "A": 0.2,
+   "xg": [
+    1.6,
+    0.9
+   ],
+   "O25": 0.437,
+   "btts": 0.479,
+   "scores": [
+    [
+     "1-1",
+     0.139
+    ],
+    [
+     "1-0",
+     0.126
+    ],
+    [
+     "2-0",
+     0.101
+    ],
+    [
+     "0-0",
+     0.096
+    ],
+    [
+     "2-1",
+     0.09
+    ],
+    [
+     "0-1",
+     0.07
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-19T17:00:00.000Z",
+   "home": "FC Botosani",
+   "away": "FCSB",
+   "homeSlug": "fc-botosani",
+   "awaySlug": "fcsb",
+   "homeName": "FC Botosani",
+   "awayName": "FCSB",
+   "elo": [
+    1366,
+    1613
+   ],
+   "dr": -170,
+   "H": 0.19,
+   "D": 0.275,
+   "A": 0.536,
+   "xg": [
+    0.9,
+    1.7
+   ],
+   "O25": 0.452,
+   "btts": 0.484,
+   "scores": [
+    [
+     "1-1",
+     0.135
+    ],
+    [
+     "0-1",
+     0.123
+    ],
+    [
+     "0-2",
+     0.103
+    ],
+    [
+     "1-2",
+     0.092
+    ],
+    [
+     "0-0",
+     0.091
+    ],
+    [
+     "1-0",
+     0.065
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T15:00:00.000Z",
+   "home": "UTA Arad",
+   "away": "U. Cluj",
+   "homeSlug": "uta-arad",
+   "awaySlug": "u-cluj",
+   "homeName": "UTA Arad",
+   "awayName": "U. Cluj",
+   "elo": [
+    1428,
+    1534
+   ],
+   "dr": -25,
+   "H": 0.321,
+   "D": 0.309,
+   "A": 0.37,
+   "xg": [
+    1.2,
+    1.3
+   ],
+   "O25": 0.42,
+   "btts": 0.501,
+   "scores": [
+    [
+     "1-1",
+     0.152
+    ],
+    [
+     "0-1",
+     0.105
+    ],
+    [
+     "0-0",
+     0.102
+    ],
+    [
+     "1-0",
+     0.096
+    ],
+    [
+     "1-2",
+     0.078
+    ],
+    [
+     "2-1",
+     0.072
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-20T18:00:00.000Z",
+   "home": "Dinamo Bucuresti",
+   "away": "FC Rapid Bucuresti",
+   "homeSlug": "dinamo-bucuresti",
+   "awaySlug": "fc-rapid-bucuresti",
+   "homeName": "Dinamo Bucuresti",
+   "awayName": "FC Rapid Bucuresti",
+   "elo": [
+    1627,
+    1552
+   ],
+   "dr": 150,
+   "H": 0.513,
+   "D": 0.283,
+   "A": 0.204,
+   "xg": [
+    1.6,
+    0.9
+   ],
+   "O25": 0.442,
+   "btts": 0.485,
+   "scores": [
+    [
+     "1-1",
+     0.139
+    ],
+    [
+     "1-0",
+     0.123
+    ],
+    [
+     "2-0",
+     0.099
+    ],
+    [
+     "0-0",
+     0.095
+    ],
+    [
+     "2-1",
+     0.091
+    ],
+    [
+     "0-1",
+     0.07
+    ]
+   ]
+  },
+  {
+   "kickoff": "2026-12-21T18:00:00.000Z",
+   "home": "Univ. Craiova",
+   "away": "Otelul",
+   "homeSlug": "univ-craiova",
+   "awaySlug": "otelul",
+   "homeName": "Univ. Craiova",
+   "awayName": "Otelul",
+   "elo": [
+    1693,
+    1431
+   ],
+   "dr": 339,
+   "H": 0.734,
+   "D": 0.185,
+   "A": 0.081,
+   "xg": [
+    2.3,
+    0.6
+   ],
+   "O25": 0.553,
+   "btts": 0.428,
+   "scores": [
+    [
+     "2-0",
+     0.136
+    ],
+    [
+     "1-0",
+     0.116
+    ],
+    [
+     "3-0",
+     0.106
+    ],
+    [
+     "1-1",
+     0.091
+    ],
+    [
+     "2-1",
+     0.086
+    ],
+    [
+     "3-1",
+     0.067
+    ]
+   ]
+  }
+ ]
 }
