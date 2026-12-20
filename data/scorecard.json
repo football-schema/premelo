@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:00:55.373Z",
+ "updated": "2026-12-20T07:00:57.659Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -255,9 +255,9 @@
     "brier": 0.4774
    },
    "market": {
-    "logloss": 0.835,
-    "rps": 0.1632,
-    "brier": 0.4817
+    "logloss": 0.8222,
+    "rps": 0.158,
+    "brier": 0.4717
    },
    "withOdds": 97,
    "modelOnOdds": {

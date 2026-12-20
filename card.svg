@@ -26,9 +26,9 @@
   <polyline points="820.0,379.2 835.3,376.7 850.5,373.3 865.8,373.0 881.1,369.9 896.3,371.1 911.6,369.9 926.8,369.5 942.1,368.0 957.4,370.8 972.6,370.8 987.9,370.8 1003.2,376.1 1018.4,373.0 1033.7,375.1 1048.9,376.4 1064.2,377.0 1079.5,377.3 1094.7,384.4 1110.0,390.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="390.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="412" y2="412" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="443" fill="#617067">4</text><text x="122" y="443" fill="#17251e" font-weight="600">Manchester City <tspan fill="#617067" font-size="20" font-weight="normal">Premier League</tspan></text>
-  <text x="640" y="443" fill="#17251e" font-weight="bold" text-anchor="end">2106</text>
-  <text x="760" y="443" fill="#b54439" text-anchor="end">−29</text>
-  <polyline points="820.0,421.5 835.3,426.0 850.5,423.1 865.8,422.6 881.1,422.8 896.3,417.0 911.6,423.1 926.8,426.0 942.1,425.0 957.4,426.0 972.6,429.7 987.9,428.9 1003.2,431.6 1018.4,433.2 1033.7,436.1 1048.9,432.6 1064.2,431.8 1079.5,431.3 1094.7,432.9 1110.0,439.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="439.0" r="5" fill="#167451"/>
+  <text x="640" y="443" fill="#17251e" font-weight="bold" text-anchor="end">2107</text>
+  <text x="760" y="443" fill="#b54439" text-anchor="end">−28</text>
+  <polyline points="820.0,426.0 835.3,423.1 850.5,422.6 865.8,422.8 881.1,417.0 896.3,423.1 911.6,426.0 926.8,425.0 942.1,426.0 957.4,429.7 972.6,428.9 987.9,431.6 1003.2,433.2 1018.4,436.1 1033.7,432.6 1048.9,431.8 1064.2,431.3 1079.5,432.9 1094.7,439.0 1110.0,439.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="439.0" r="5" fill="#167451"/>
   <line x1="80" x2="1120" y1="461" y2="461" stroke="#dfe5dc" stroke-width="2"/>
   <text x="80" y="492" fill="#617067">5</text><text x="122" y="492" fill="#17251e" font-weight="600">Paris Saint-Germain <tspan fill="#617067" font-size="20" font-weight="normal">Ligue 1</tspan></text>
   <text x="640" y="492" fill="#17251e" font-weight="bold" text-anchor="end">2087</text>
@@ -41,5 +41,5 @@
   <polyline points="820.0,537.0 835.3,523.3 850.5,527.1 865.8,515.0 881.1,517.8 896.3,523.8 911.6,532.6 926.8,531.0 942.1,526.5 957.4,527.6 972.6,532.0 987.9,534.3 1003.2,526.0 1018.4,527.6 1033.7,531.0 1048.9,526.5 1064.2,516.6 1079.5,515.5 1094.7,521.0 1110.0,520.0" fill="none" stroke="#167451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1110.0" cy="520.0" r="5" fill="#167451"/>
   
   </g>
-  <text x="80" y="606" font-size="19" fill="#617067">Through 17 December 2026 · chances for every coming match · tested against the bookmakers</text>
+  <text x="80" y="606" font-size="19" fill="#617067">Through 19 December 2026 · chances for every coming match · tested against the bookmakers</text>
 </svg>

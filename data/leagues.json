@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:12.726Z",
+ "updated": "2026-12-20T07:01:15.238Z",
  "leagues": [
   {
    "id": "pl",
@@ -8,7 +8,7 @@
    "country": "England",
    "second": "Championship",
    "extra": false,
-   "through": "2026-12-14",
+   "through": "2026-12-19",
    "top": [
     [
      "Arsenal",
@@ -16,11 +16,11 @@
     ],
     [
      "Manchester City",
-     2106
+     2107
     ],
     [
      "Liverpool",
-     2050
+     2052
     ]
    ]
   },
@@ -244,8 +244,8 @@
      1769
     ],
     [
-     "PAOK",
-     1663
+     "AEK Athens",
+     1767
     ]
    ]
   },

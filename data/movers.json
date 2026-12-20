@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:12.682Z",
+ "updated": "2026-12-20T07:01:15.189Z",
  "up": [
   {
    "league": "ireland",
@@ -8,14 +8,6 @@
    "name": "UC Dublin",
    "elo": 1130,
    "change": 255
-  },
-  {
-   "league": "superleague",
-   "leagueName": "Super League",
-   "slug": "atromitos",
-   "name": "Atromitos",
-   "elo": 1559,
-   "change": 122
   },
   {
    "league": "sweden",
@@ -80,17 +72,17 @@
    "name": "SC Freiburg",
    "elo": 1871,
    "change": 36
+  },
+  {
+   "league": "laliga",
+   "leagueName": "La Liga",
+   "slug": "getafe",
+   "name": "Getafe",
+   "elo": 1684,
+   "change": 31
   }
  ],
  "down": [
-  {
-   "league": "superleague",
-   "leagueName": "Super League",
-   "slug": "aek",
-   "name": "AEK Athens",
-   "elo": 1630,
-   "change": -140
-  },
   {
    "league": "sweden",
    "leagueName": "Allsvenskan",
@@ -132,36 +124,44 @@
    "change": -50
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "liverpool",
-   "name": "Liverpool",
-   "elo": 2050,
-   "change": -45
+   "league": "finland",
+   "leagueName": "Veikkausliiga",
+   "slug": "vps",
+   "name": "VPS",
+   "elo": 1251,
+   "change": -34
   },
   {
    "league": "pl",
    "leagueName": "Premier League",
-   "slug": "arsenal",
-   "name": "Arsenal",
-   "elo": 2109,
-   "change": -41
+   "slug": "tottenham",
+   "name": "Tottenham Hotspur",
+   "elo": 1961,
+   "change": -33
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "sunderland",
-   "name": "Sunderland",
-   "elo": 1802,
-   "change": -36
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "besiktas",
+   "name": "Beşiktaş",
+   "elo": 1842,
+   "change": -32
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "ipswich",
-   "name": "Ipswich Town",
-   "elo": 1747,
-   "change": -35
+   "league": "proleague",
+   "leagueName": "Pro League",
+   "slug": "cercle-brugge",
+   "name": "Cercle Brugge",
+   "elo": 1598,
+   "change": -31
+  },
+  {
+   "league": "eredivisie",
+   "leagueName": "Eredivisie",
+   "slug": "feyenoord",
+   "name": "Feyenoord",
+   "elo": 1771,
+   "change": -30
   }
  ]
 }

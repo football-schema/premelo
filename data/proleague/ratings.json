@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:11.638Z",
+ "updated": "2026-12-20T07:01:14.113Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-12-13",
@@ -414,14 +414,6 @@
     1716
    ],
    "rank": 4,
-   "next": {
-    "opp": "Charleroi",
-    "oppSlug": "charleroi",
-    "ha": "a",
-    "kickoff": "2026-12-19T19:45:00.000Z",
-    "win": 0.325,
-    "draw": 0.276
-   },
    "table": {
     "pos": 7,
     "p": 14,
@@ -608,14 +600,6 @@
     1698
    ],
    "rank": 6,
-   "next": {
-    "opp": "Genk",
-    "oppSlug": "genk",
-    "ha": "h",
-    "kickoff": "2026-12-19T19:45:00.000Z",
-    "win": 0.399,
-    "draw": 0.276
-   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -899,14 +883,6 @@
     1640
    ],
    "rank": 9,
-   "next": {
-    "opp": "Cercle Brugge",
-    "oppSlug": "cercle-brugge",
-    "ha": "a",
-    "kickoff": "2026-12-19T17:15:00.000Z",
-    "win": 0.354,
-    "draw": 0.272
-   },
    "table": {
     "pos": 8,
     "p": 14,
@@ -996,14 +972,6 @@
     1611
    ],
    "rank": 10,
-   "next": {
-    "opp": "Mechelen",
-    "oppSlug": "mechelen",
-    "ha": "h",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.484,
-    "draw": 0.261
-   },
    "table": {
     "pos": 10,
     "p": 14,
@@ -1093,14 +1061,6 @@
     1600
    ],
    "rank": 11,
-   "next": {
-    "opp": "Waregem",
-    "oppSlug": "waregem",
-    "ha": "h",
-    "kickoff": "2026-12-19T17:15:00.000Z",
-    "win": 0.375,
-    "draw": 0.272
-   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -1465,14 +1425,6 @@
     1549
    ],
    "rank": 15,
-   "next": {
-    "opp": "Beveren",
-    "oppSlug": "beveren",
-    "ha": "a",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.255,
-    "draw": 0.261
-   },
    "table": {
     "pos": 16,
     "p": 14,
@@ -1562,14 +1514,6 @@
     1544
    ],
    "rank": 16,
-   "next": {
-    "opp": "Lommel SK",
-    "oppSlug": "lommel-sk",
-    "ha": "a",
-    "kickoff": "2026-12-19T19:45:00.000Z",
-    "win": 0.34,
-    "draw": 0.28
-   },
    "table": {
     "pos": 17,
     "p": 14,
@@ -1750,14 +1694,6 @@
     1501
    ],
    "rank": 18,
-   "next": {
-    "opp": "RAAL La Louviere",
-    "oppSlug": "raal-la-louviere",
-    "ha": "h",
-    "kickoff": "2026-12-19T19:45:00.000Z",
-    "win": 0.379,
-    "draw": 0.28
-   },
    "table": {
     "pos": 9,
     "p": 14,

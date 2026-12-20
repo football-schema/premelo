@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:12.129Z",
+ "updated": "2026-12-20T07:01:14.614Z",
  "league": "scotland",
  "name": "Scottish Premiership",
  "through": "2026-12-15",
@@ -413,14 +413,6 @@
     1479
    ],
    "rank": 4,
-   "next": {
-    "opp": "St Johnstone",
-    "oppSlug": "st-johnstone",
-    "ha": "h",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.57,
-    "draw": 0.244
-   },
    "table": {
     "pos": 11,
     "p": 17,
@@ -510,14 +502,6 @@
     1452
    ],
    "rank": 5,
-   "next": {
-    "opp": "Kilmarnock",
-    "oppSlug": "kilmarnock",
-    "ha": "h",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.509,
-    "draw": 0.249
-   },
    "table": {
     "pos": 5,
     "p": 17,
@@ -704,14 +688,6 @@
     1399
    ],
    "rank": 7,
-   "next": {
-    "opp": "Dundee",
-    "oppSlug": "dundee",
-    "ha": "h",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.509,
-    "draw": 0.251
-   },
    "table": {
     "pos": 12,
     "p": 18,
@@ -801,14 +777,6 @@
     1375
    ],
    "rank": 8,
-   "next": {
-    "opp": "St Mirren",
-    "oppSlug": "st-mirren",
-    "ha": "a",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.36,
-    "draw": 0.28
-   },
    "table": {
     "pos": 4,
     "p": 18,
@@ -898,14 +866,6 @@
     1372
    ],
    "rank": 9,
-   "next": {
-    "opp": "Dundee United",
-    "oppSlug": "dundee-united",
-    "ha": "a",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.242,
-    "draw": 0.249
-   },
    "table": {
     "pos": 10,
     "p": 18,
@@ -995,14 +955,6 @@
     1350
    ],
    "rank": 10,
-   "next": {
-    "opp": "Hibernian",
-    "oppSlug": "hibernian",
-    "ha": "a",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.186,
-    "draw": 0.244
-   },
    "table": {
     "pos": 6,
     "p": 17,
@@ -1092,14 +1044,6 @@
     1354
    ],
    "rank": 11,
-   "next": {
-    "opp": "Motherwell",
-    "oppSlug": "motherwell",
-    "ha": "a",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.239,
-    "draw": 0.251
-   },
    "table": {
     "pos": 7,
     "p": 18,
@@ -1367,14 +1311,6 @@
     1321
    ],
    "rank": 12,
-   "next": {
-    "opp": "Falkirk",
-    "oppSlug": "falkirk",
-    "ha": "h",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "win": 0.36,
-    "draw": 0.28
-   },
    "table": {
     "pos": 8,
     "p": 18,

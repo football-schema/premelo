@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:11.157Z",
+ "updated": "2026-12-20T07:01:13.628Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-14",
@@ -606,14 +606,6 @@
     1642
    ],
    "rank": 5,
-   "next": {
-    "opp": "Alverca",
-    "oppSlug": "alverca",
-    "ha": "a",
-    "kickoff": "2026-12-19T18:00:00.000Z",
-    "win": 0.355,
-    "draw": 0.299
-   },
    "table": {
     "pos": 7,
     "p": 14,
@@ -852,14 +844,6 @@
     1619
    ],
    "rank": 7,
-   "next": {
-    "opp": "Casa Pia",
-    "oppSlug": "casa-pia",
-    "ha": "h",
-    "kickoff": "2026-12-19T20:30:00.000Z",
-    "win": 0.55,
-    "draw": 0.261
-   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -1221,14 +1205,6 @@
     1593
    ],
    "rank": 10,
-   "next": {
-    "opp": "Gil Vicente",
-    "oppSlug": "gil-vicente",
-    "ha": "h",
-    "kickoff": "2026-12-19T18:00:00.000Z",
-    "win": 0.346,
-    "draw": 0.299
-   },
    "table": {
     "pos": 9,
     "p": 14,
@@ -1814,14 +1790,6 @@
     1500
    ],
    "rank": 15,
-   "next": {
-    "opp": "Arouca",
-    "oppSlug": "arouca",
-    "ha": "a",
-    "kickoff": "2026-12-19T20:30:00.000Z",
-    "win": 0.19,
-    "draw": 0.261
-   },
    "table": {
     "pos": 16,
     "p": 14,

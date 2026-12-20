@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "league": "Super League",
  "from": "2000-01",
  "test": {
@@ -16,9 +16,9 @@
    "brier": 0.5531
   },
   "market": {
-   "logloss": 0.9147,
-   "rps": 0.1774,
-   "brier": 0.5406
+   "logloss": 0.9143,
+   "rps": 0.1773,
+   "brier": 0.5404
   }
  },
  "all": {
@@ -34,9 +34,9 @@
    "brier": 0.5527
   },
   "market": {
-   "logloss": 0.9202,
-   "rps": 0.1794,
-   "brier": 0.5437
+   "logloss": 0.92,
+   "rps": 0.1793,
+   "brier": 0.5435
   }
  },
  "params": {
@@ -519,9 +519,9 @@
     "brier": 0.4769
    },
    "market": {
-    "logloss": 0.835,
-    "rps": 0.1632,
-    "brier": 0.4817
+    "logloss": 0.8222,
+    "rps": 0.158,
+    "brier": 0.4717
    },
    "baseline": {
     "logloss": 1.0479,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:01:12.622Z",
+ "updated": "2026-12-20T07:01:15.126Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-12-14",
@@ -317,14 +317,6 @@
     1618
    ],
    "rank": 3,
-   "next": {
-    "opp": "FC Botosani",
-    "oppSlug": "fc-botosani",
-    "ha": "a",
-    "kickoff": "2026-12-19T17:00:00.000Z",
-    "win": 0.536,
-    "draw": 0.275
-   },
    "table": {
     "pos": 6,
     "p": 19,
@@ -891,14 +883,6 @@
     1418
    ],
    "rank": 9,
-   "next": {
-    "opp": "FC Voluntari",
-    "oppSlug": "fc-voluntari",
-    "ha": "h",
-    "kickoff": "2026-12-19T14:00:00.000Z",
-    "win": 0.517,
-    "draw": 0.283
-   },
    "table": {
     "pos": 7,
     "p": 19,
@@ -1255,14 +1239,6 @@
     1371
    ],
    "rank": 13,
-   "next": {
-    "opp": "FCSB",
-    "oppSlug": "fcsb",
-    "ha": "h",
-    "kickoff": "2026-12-19T17:00:00.000Z",
-    "win": 0.19,
-    "draw": 0.275
-   },
    "table": {
     "pos": 14,
     "p": 19,
@@ -1352,14 +1328,6 @@
     1349
    ],
    "rank": 14,
-   "next": {
-    "opp": "Csikszereda M. Ciuc",
-    "oppSlug": "csikszereda-m-ciuc",
-    "ha": "h",
-    "kickoff": "2026-12-19T11:30:00.000Z",
-    "win": 0.544,
-    "draw": 0.274
-   },
    "table": {
     "pos": 11,
     "p": 19,
@@ -1449,14 +1417,6 @@
     1328
    ],
    "rank": 15,
-   "next": {
-    "opp": "Petrolul",
-    "oppSlug": "petrolul",
-    "ha": "a",
-    "kickoff": "2026-12-19T14:00:00.000Z",
-    "win": 0.2,
-    "draw": 0.283
-   },
    "table": {
     "pos": 15,
     "p": 19,
@@ -1546,14 +1506,6 @@
     1230
    ],
    "rank": 16,
-   "next": {
-    "opp": "Sepsi Sf. Gheorghe",
-    "oppSlug": "sepsi-sf-gheorghe",
-    "ha": "a",
-    "kickoff": "2026-12-19T11:30:00.000Z",
-    "win": 0.182,
-    "draw": 0.274
-   },
    "table": {
     "pos": 16,
     "p": 19,
