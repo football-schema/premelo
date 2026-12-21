@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:14.623Z",
+ "updated": "2026-12-21T07:01:11.522Z",
  "league": "superleague",
  "name": "Super League",
  "through": "2026-12-16",
@@ -123,14 +123,6 @@
     1786
    ],
    "rank": 1,
-   "next": {
-    "opp": "Iraklis",
-    "oppSlug": "iraklis",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:30:00.000Z",
-    "win": 0.869,
-    "draw": 0.099
-   },
    "table": {
     "pos": 1,
     "p": 14,
@@ -220,14 +212,6 @@
     1768
    ],
    "rank": 2,
-   "next": {
-    "opp": "Panetolikos",
-    "oppSlug": "panetolikos",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.897,
-    "draw": 0.081
-   },
    "table": {
     "pos": 3,
     "p": 13,
@@ -317,14 +301,6 @@
     1767
    ],
    "rank": 3,
-   "next": {
-    "opp": "Aris Thessaloniki",
-    "oppSlug": "aris",
-    "ha": "a",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.566,
-    "draw": 0.262
-   },
    "table": {
     "pos": 2,
     "p": 13,
@@ -503,14 +479,6 @@
     1522
    ],
    "rank": 5,
-   "next": {
-    "opp": "AEK Athens",
-    "oppSlug": "aek",
-    "ha": "h",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.172,
-    "draw": 0.262
-   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -778,14 +746,6 @@
     1409
    ],
    "rank": 8,
-   "next": {
-    "opp": "Kalamata",
-    "oppSlug": "kalamata",
-    "ha": "h",
-    "kickoff": "2026-12-20T16:30:00.000Z",
-    "win": 0.498,
-    "draw": 0.273
-   },
    "table": {
     "pos": 6,
     "p": 14,
@@ -1053,14 +1013,6 @@
     1368
    ],
    "rank": 11,
-   "next": {
-    "opp": "Panathinaikos",
-    "oppSlug": "panathinaikos",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:30:00.000Z",
-    "win": 0.032,
-    "draw": 0.099
-   },
    "table": {
     "pos": 10,
     "p": 14,
@@ -1150,14 +1102,6 @@
     1341
    ],
    "rank": 12,
-   "next": {
-    "opp": "OFI",
-    "oppSlug": "ofi-crete",
-    "ha": "a",
-    "kickoff": "2026-12-20T16:30:00.000Z",
-    "win": 0.229,
-    "draw": 0.273
-   },
    "table": {
     "pos": 8,
     "p": 14,
@@ -1336,14 +1280,6 @@
     1302
    ],
    "rank": 14,
-   "next": {
-    "opp": "Olympiacos",
-    "oppSlug": "olympiakos",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.022,
-    "draw": 0.081
-   },
    "table": {
     "pos": 9,
     "p": 14,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:13.628Z",
+ "updated": "2026-12-21T07:01:10.520Z",
  "league": "primeira",
  "name": "Primeira Liga",
  "through": "2026-12-14",
@@ -721,14 +721,6 @@
     1638
    ],
    "rank": 6,
-   "next": {
-    "opp": "Santa Clara",
-    "oppSlug": "santa-clara",
-    "ha": "a",
-    "kickoff": "2026-12-20T20:30:00.000Z",
-    "win": 0.337,
-    "draw": 0.306
-   },
    "table": {
     "pos": 13,
     "p": 14,
@@ -1082,14 +1074,6 @@
     1609
    ],
    "rank": 9,
-   "next": {
-    "opp": "Vitória SC",
-    "oppSlug": "guimaraes",
-    "ha": "h",
-    "kickoff": "2026-12-20T20:30:00.000Z",
-    "win": 0.357,
-    "draw": 0.306
-   },
    "table": {
     "pos": 4,
     "p": 14,
@@ -1320,14 +1304,6 @@
     1566
    ],
    "rank": 11,
-   "next": {
-    "opp": "Marítimo",
-    "oppSlug": "maritimo",
-    "ha": "h",
-    "kickoff": "2026-12-20T18:00:00.000Z",
-    "win": 0.488,
-    "draw": 0.275
-   },
    "table": {
     "pos": 14,
     "p": 14,
@@ -1667,14 +1643,6 @@
     1514
    ],
    "rank": 14,
-   "next": {
-    "opp": "Nacional",
-    "oppSlug": "nacional",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:30:00.000Z",
-    "win": 0.325,
-    "draw": 0.295
-   },
    "table": {
     "pos": 12,
     "p": 14,
@@ -1905,14 +1873,6 @@
     1490
    ],
    "rank": 16,
-   "next": {
-    "opp": "Estrela da Amadora",
-    "oppSlug": "estrela",
-    "ha": "a",
-    "kickoff": "2026-12-20T18:00:00.000Z",
-    "win": 0.237,
-    "draw": 0.275
-   },
    "table": {
     "pos": 17,
     "p": 13,
@@ -2151,14 +2111,6 @@
     1482
    ],
    "rank": 18,
-   "next": {
-    "opp": "Moreirense",
-    "oppSlug": "moreirense",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:30:00.000Z",
-    "win": 0.381,
-    "draw": 0.295
-   },
    "table": {
     "pos": 11,
     "p": 14,

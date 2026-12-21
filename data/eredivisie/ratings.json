@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:14.101Z",
+ "updated": "2026-12-21T07:01:10.996Z",
  "league": "eredivisie",
  "name": "Eredivisie",
  "through": "2026-12-13",
@@ -130,14 +130,6 @@
     1841
    ],
    "rank": 1,
-   "next": {
-    "opp": "Zwolle",
-    "oppSlug": "zwolle",
-    "ha": "h",
-    "kickoff": "2026-12-20T19:00:00.000Z",
-    "win": 0.874,
-    "draw": 0.09
-   },
    "table": {
     "pos": 1,
     "p": 16,
@@ -253,14 +245,6 @@
     1797
    ],
    "rank": 2,
-   "next": {
-    "opp": "Feyenoord",
-    "oppSlug": "feyenoord",
-    "ha": "a",
-    "kickoff": "2026-12-20T13:30:00.000Z",
-    "win": 0.337,
-    "draw": 0.272
-   },
    "table": {
     "pos": 4,
     "p": 15,
@@ -376,14 +360,6 @@
     1792
    ],
    "rank": 3,
-   "next": {
-    "opp": "Go Ahead Eagles",
-    "oppSlug": "go-ahead-eagles",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:45:00.000Z",
-    "win": 0.611,
-    "draw": 0.222
-   },
    "table": {
     "pos": 2,
     "p": 16,
@@ -614,14 +590,6 @@
     1774
    ],
    "rank": 5,
-   "next": {
-    "opp": "Twente",
-    "oppSlug": "twente",
-    "ha": "h",
-    "kickoff": "2026-12-20T13:30:00.000Z",
-    "win": 0.392,
-    "draw": 0.272
-   },
    "table": {
     "pos": 6,
     "p": 16,
@@ -852,14 +820,6 @@
     1647
    ],
    "rank": 7,
-   "next": {
-    "opp": "Den Haag",
-    "oppSlug": "den-haag",
-    "ha": "h",
-    "kickoff": "2026-12-20T11:15:00.000Z",
-    "win": 0.616,
-    "draw": 0.222
-   },
    "table": {
     "pos": 9,
     "p": 16,
@@ -975,14 +935,6 @@
     1619
    ],
    "rank": 8,
-   "next": {
-    "opp": "Cambuur",
-    "oppSlug": "cambuur",
-    "ha": "a",
-    "kickoff": "2026-12-20T13:30:00.000Z",
-    "win": 0.404,
-    "draw": 0.266
-   },
    "table": {
     "pos": 8,
     "p": 16,
@@ -1098,14 +1050,6 @@
     1564
    ],
    "rank": 9,
-   "next": {
-    "opp": "Ajax",
-    "oppSlug": "ajax",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:45:00.000Z",
-    "win": 0.168,
-    "draw": 0.222
-   },
    "table": {
     "pos": 11,
     "p": 16,
@@ -1221,14 +1165,6 @@
     1551
    ],
    "rank": 10,
-   "next": {
-    "opp": "Groningen",
-    "oppSlug": "groningen",
-    "ha": "h",
-    "kickoff": "2026-12-20T13:30:00.000Z",
-    "win": 0.329,
-    "draw": 0.266
-   },
    "table": {
     "pos": 12,
     "p": 16,
@@ -1804,14 +1740,6 @@
     1491
    ],
    "rank": 15,
-   "next": {
-    "opp": "PSV",
-    "oppSlug": "psv-eindhoven",
-    "ha": "a",
-    "kickoff": "2026-12-20T19:00:00.000Z",
-    "win": 0.036,
-    "draw": 0.09
-   },
    "table": {
     "pos": 14,
     "p": 16,
@@ -1927,14 +1855,6 @@
     1488
    ],
    "rank": 16,
-   "next": {
-    "opp": "NEC",
-    "oppSlug": "nijmegen",
-    "ha": "a",
-    "kickoff": "2026-12-20T11:15:00.000Z",
-    "win": 0.162,
-    "draw": 0.222
-   },
    "table": {
     "pos": 17,
     "p": 15,

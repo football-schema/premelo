@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:15.126Z",
+ "updated": "2026-12-21T07:01:12.026Z",
  "league": "romania",
  "name": "Liga I",
  "through": "2026-12-14",
@@ -220,14 +220,6 @@
     1632
    ],
    "rank": 2,
-   "next": {
-    "opp": "FC Rapid Bucuresti",
-    "oppSlug": "fc-rapid-bucuresti",
-    "ha": "h",
-    "kickoff": "2026-12-20T18:00:00.000Z",
-    "win": 0.513,
-    "draw": 0.283
-   },
    "table": {
     "pos": 3,
     "p": 19,
@@ -406,14 +398,6 @@
     1557
    ],
    "rank": 4,
-   "next": {
-    "opp": "Dinamo Bucuresti",
-    "oppSlug": "dinamo-bucuresti",
-    "ha": "a",
-    "kickoff": "2026-12-20T18:00:00.000Z",
-    "win": 0.204,
-    "draw": 0.283
-   },
    "table": {
     "pos": 2,
     "p": 19,
@@ -503,14 +487,6 @@
     1539
    ],
    "rank": 5,
-   "next": {
-    "opp": "UTA Arad",
-    "oppSlug": "uta-arad",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.37,
-    "draw": 0.309
-   },
    "table": {
     "pos": 4,
     "p": 19,
@@ -786,14 +762,6 @@
     1433
    ],
    "rank": 8,
-   "next": {
-    "opp": "U. Cluj",
-    "oppSlug": "u-cluj",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.321,
-    "draw": 0.309
-   },
    "table": {
     "pos": 10,
     "p": 19,

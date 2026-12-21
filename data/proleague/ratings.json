@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:14.113Z",
+ "updated": "2026-12-21T07:01:11.009Z",
  "league": "proleague",
  "name": "Pro League",
  "through": "2026-12-13",
@@ -123,14 +123,6 @@
     1901
    ],
    "rank": 1,
-   "next": {
-    "opp": "Union Saint-Gilloise",
-    "oppSlug": "st-gilloise",
-    "ha": "a",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.306,
-    "draw": 0.276
-   },
    "table": {
     "pos": 2,
     "p": 14,
@@ -220,14 +212,6 @@
     1895
    ],
    "rank": 2,
-   "next": {
-    "opp": "Club Brugge",
-    "oppSlug": "club-brugge",
-    "ha": "h",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.418,
-    "draw": 0.276
-   },
    "table": {
     "pos": 1,
     "p": 14,
@@ -317,14 +301,6 @@
     1756
    ],
    "rank": 3,
-   "next": {
-    "opp": "Standard Liège",
-    "oppSlug": "standard",
-    "ha": "a",
-    "kickoff": "2026-12-20T12:30:00.000Z",
-    "win": 0.445,
-    "draw": 0.276
-   },
    "table": {
     "pos": 5,
     "p": 14,
@@ -503,14 +479,6 @@
     1700
    ],
    "rank": 5,
-   "next": {
-    "opp": "Westerlo",
-    "oppSlug": "westerlo",
-    "ha": "a",
-    "kickoff": "2026-12-20T18:15:00.000Z",
-    "win": 0.44,
-    "draw": 0.265
-   },
    "table": {
     "pos": 3,
     "p": 14,
@@ -689,14 +657,6 @@
     1693
    ],
    "rank": 7,
-   "next": {
-    "opp": "Kortrijk",
-    "oppSlug": "kortrijk",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.667,
-    "draw": 0.203
-   },
    "table": {
     "pos": 13,
     "p": 14,
@@ -786,14 +746,6 @@
     1648
    ],
    "rank": 8,
-   "next": {
-    "opp": "Anderlecht",
-    "oppSlug": "anderlecht",
-    "ha": "h",
-    "kickoff": "2026-12-20T12:30:00.000Z",
-    "win": 0.279,
-    "draw": 0.276
-   },
    "table": {
     "pos": 6,
     "p": 14,
@@ -1239,14 +1191,6 @@
     1576
    ],
    "rank": 13,
-   "next": {
-    "opp": "Gent",
-    "oppSlug": "gent",
-    "ha": "h",
-    "kickoff": "2026-12-20T18:15:00.000Z",
-    "win": 0.295,
-    "draw": 0.265
-   },
    "table": {
     "pos": 14,
     "p": 14,
@@ -1603,14 +1547,6 @@
     1518
    ],
    "rank": 17,
-   "next": {
-    "opp": "Sint-Truiden",
-    "oppSlug": "st-truiden",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:00:00.000Z",
-    "win": 0.13,
-    "draw": 0.203
-   },
    "table": {
     "pos": 18,
     "p": 14,

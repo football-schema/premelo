@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:09.916Z",
+ "updated": "2026-12-21T07:01:06.612Z",
  "league": "laliga",
  "name": "La Liga",
  "through": "2026-12-14",
@@ -253,14 +253,6 @@
     2147
    ],
    "rank": 2,
-   "next": {
-    "opp": "Deportivo La Coruña",
-    "oppSlug": "la-coruna",
-    "ha": "a",
-    "kickoff": "2026-12-20T20:00:00.000Z",
-    "win": 0.761,
-    "draw": 0.158
-   },
    "table": {
     "pos": 2,
     "p": 17,
@@ -378,14 +370,6 @@
     1984
    ],
    "rank": 3,
-   "next": {
-    "opp": "Celta Vigo",
-    "oppSlug": "celta",
-    "ha": "a",
-    "kickoff": "2026-12-20T15:15:00.000Z",
-    "win": 0.505,
-    "draw": 0.261
-   },
    "table": {
     "pos": 3,
     "p": 17,
@@ -1104,14 +1088,6 @@
     1807
    ],
    "rank": 9,
-   "next": {
-    "opp": "Atlético Madrid",
-    "oppSlug": "ath-madrid",
-    "ha": "h",
-    "kickoff": "2026-12-20T15:15:00.000Z",
-    "win": 0.233,
-    "draw": 0.261
-   },
    "table": {
     "pos": 16,
     "p": 16,
@@ -1348,14 +1324,6 @@
     1764
    ],
    "rank": 10,
-   "next": {
-    "opp": "Elche",
-    "oppSlug": "elche",
-    "ha": "h",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.575,
-    "draw": 0.246
-   },
    "table": {
     "pos": 9,
     "p": 16,
@@ -1473,14 +1441,6 @@
     1763
    ],
    "rank": 11,
-   "next": {
-    "opp": "Málaga",
-    "oppSlug": "malaga",
-    "ha": "h",
-    "kickoff": "2026-12-20T13:00:00.000Z",
-    "win": 0.599,
-    "draw": 0.231
-   },
    "table": {
     "pos": 14,
     "p": 16,
@@ -1715,14 +1675,6 @@
     1737
    ],
    "rank": 13,
-   "next": {
-    "opp": "Real Madrid",
-    "oppSlug": "real-madrid",
-    "ha": "h",
-    "kickoff": "2026-12-20T20:00:00.000Z",
-    "win": 0.08,
-    "draw": 0.158
-   },
    "table": {
     "pos": 11,
     "p": 16,
@@ -2667,14 +2619,6 @@
     1684
    ],
    "rank": 17,
-   "next": {
-    "opp": "Levante",
-    "oppSlug": "levante",
-    "ha": "h",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.458,
-    "draw": 0.281
-   },
    "table": {
     "pos": 18,
     "p": 16,
@@ -2792,14 +2736,6 @@
     1668
    ],
    "rank": 18,
-   "next": {
-    "opp": "Getafe",
-    "oppSlug": "getafe",
-    "ha": "a",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.261,
-    "draw": 0.281
-   },
    "table": {
     "pos": 17,
     "p": 16,
@@ -3036,14 +2972,6 @@
     1662
    ],
    "rank": 19,
-   "next": {
-    "opp": "Alavés",
-    "oppSlug": "alaves",
-    "ha": "a",
-    "kickoff": "2026-12-20T17:30:00.000Z",
-    "win": 0.179,
-    "draw": 0.246
-   },
    "table": {
     "pos": 19,
     "p": 16,
@@ -3399,14 +3327,6 @@
     1634
    ],
    "rank": 20,
-   "next": {
-    "opp": "Rayo Vallecano",
-    "oppSlug": "vallecano",
-    "ha": "a",
-    "kickoff": "2026-12-20T13:00:00.000Z",
-    "win": 0.169,
-    "draw": 0.231
-   },
    "table": {
     "pos": 20,
     "p": 16,

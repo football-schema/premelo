@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:01:14.614Z",
+ "updated": "2026-12-21T07:01:11.514Z",
  "league": "scotland",
  "name": "Scottish Premiership",
  "through": "2026-12-15",
@@ -122,14 +122,6 @@
     1727
    ],
    "rank": 1,
-   "next": {
-    "opp": "Hearts",
-    "oppSlug": "hearts",
-    "ha": "h",
-    "kickoff": "2026-12-20T14:30:00.000Z",
-    "win": 0.616,
-    "draw": 0.218
-   },
    "table": {
     "pos": 1,
     "p": 17,
@@ -219,14 +211,6 @@
     1690
    ],
    "rank": 2,
-   "next": {
-    "opp": "Aberdeen",
-    "oppSlug": "aberdeen",
-    "ha": "a",
-    "kickoff": "2026-12-20T12:00:00.000Z",
-    "win": 0.674,
-    "draw": 0.198
-   },
    "table": {
     "pos": 2,
     "p": 17,
@@ -316,14 +300,6 @@
     1575
    ],
    "rank": 3,
-   "next": {
-    "opp": "Rangers",
-    "oppSlug": "rangers",
-    "ha": "a",
-    "kickoff": "2026-12-20T14:30:00.000Z",
-    "win": 0.166,
-    "draw": 0.218
-   },
    "table": {
     "pos": 3,
     "p": 17,
@@ -591,14 +567,6 @@
     1399
    ],
    "rank": 6,
-   "next": {
-    "opp": "Celtic",
-    "oppSlug": "celtic",
-    "ha": "h",
-    "kickoff": "2026-12-20T12:00:00.000Z",
-    "win": 0.128,
-    "draw": 0.198
-   },
    "table": {
     "pos": 9,
     "p": 18,
