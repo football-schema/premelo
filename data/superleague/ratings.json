@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T07:01:11.522Z",
+ "updated": "2026-12-22T07:01:15.008Z",
  "league": "superleague",
  "name": "Super League",
- "through": "2026-12-16",
+ "through": "2026-12-20",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -50,19 +50,10 @@
    "name": "Panathinaikos",
    "slug": "panathinaikos",
    "div": "top",
-   "elo": 1786,
-   "change30": -10,
-   "played": 26,
+   "elo": 1784,
+   "change30": -12,
+   "played": 27,
    "form": [
-    {
-     "r": "W",
-     "opp": "Iraklis",
-     "oppSlug": "iraklis",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
     {
      "r": "W",
      "opp": "OFI",
@@ -98,10 +89,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-13"
+    },
+    {
+     "r": "W",
+     "opp": "Iraklis",
+     "oppSlug": "iraklis",
+     "gf": 3,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1635,
     1682,
     1681,
     1695,
@@ -120,18 +119,19 @@
     1794,
     1787,
     1782,
-    1786
+    1786,
+    1784
    ],
    "rank": 1,
    "table": {
     "pos": 1,
-    "p": 14,
-    "w": 13,
+    "p": 15,
+    "w": 14,
     "d": 0,
     "l": 1,
-    "gf": 32,
-    "ga": 6,
-    "pts": 39
+    "gf": 35,
+    "ga": 7,
+    "pts": 42
    }
   },
   {
@@ -139,19 +139,10 @@
    "name": "Olympiacos",
    "slug": "olympiakos",
    "div": "top",
-   "elo": 1769,
-   "change30": -25,
-   "played": 21,
+   "elo": 1779,
+   "change30": -15,
+   "played": 22,
    "form": [
-    {
-     "r": "W",
-     "opp": "Kifisia",
-     "oppSlug": "kifisia",
-     "gf": 3,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-10-31"
-    },
     {
      "r": "D",
      "opp": "PAOK",
@@ -187,10 +178,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-13"
+    },
+    {
+     "r": "W",
+     "opp": "Panetolikos",
+     "oppSlug": "panetolikos",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1815,
     1813,
     1791,
     1781,
@@ -209,18 +208,19 @@
     1764,
     1768,
     1764,
-    1768
+    1768,
+    1779
    ],
    "rank": 2,
    "table": {
-    "pos": 3,
-    "p": 13,
-    "w": 10,
+    "pos": 2,
+    "p": 14,
+    "w": 11,
     "d": 2,
     "l": 1,
-    "gf": 26,
+    "gf": 30,
     "ga": 8,
-    "pts": 32
+    "pts": 35
    }
   },
   {
@@ -228,19 +228,10 @@
    "name": "AEK Athens",
    "slug": "aek",
    "div": "top",
-   "elo": 1767,
-   "change30": 9,
-   "played": 21,
+   "elo": 1762,
+   "change30": 4,
+   "played": 22,
    "form": [
-    {
-     "r": "W",
-     "opp": "Levadiakos",
-     "oppSlug": "levadiakos",
-     "gf": 2,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
     {
      "r": "W",
      "opp": "Kalamata",
@@ -276,10 +267,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-12-16"
+    },
+    {
+     "r": "D",
+     "opp": "Aris Thessaloniki",
+     "oppSlug": "aris",
+     "gf": 0,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1738,
     1747,
     1750,
     1768,
@@ -298,18 +297,19 @@
     1771,
     1770,
     1759,
-    1767
+    1767,
+    1762
    ],
    "rank": 3,
    "table": {
-    "pos": 2,
-    "p": 13,
+    "pos": 3,
+    "p": 14,
     "w": 10,
-    "d": 2,
+    "d": 3,
     "l": 1,
     "gf": 34,
     "ga": 8,
-    "pts": 32
+    "pts": 33
    }
   },
   {
@@ -319,17 +319,8 @@
    "div": "top",
    "elo": 1663,
    "change30": 2,
-   "played": 20,
+   "played": 21,
    "form": [
-    {
-     "r": "D",
-     "opp": "Olympiacos",
-     "oppSlug": "olympiakos",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
     {
      "r": "W",
      "opp": "Kifisia",
@@ -365,10 +356,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-12-13"
+    },
+    {
+     "r": "W",
+     "opp": "Asteras Tripolis",
+     "oppSlug": "asteras-tripolis",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-19"
     }
    ],
    "spark": [
-    1764,
     1770,
     1752,
     1743,
@@ -387,18 +386,19 @@
     1671,
     1650,
     1660,
-    1662
+    1662,
+    1663
    ],
    "rank": 4,
    "table": {
     "pos": 4,
-    "p": 14,
-    "w": 8,
+    "p": 15,
+    "w": 9,
     "d": 1,
     "l": 5,
-    "gf": 28,
-    "ga": 18,
-    "pts": 25
+    "gf": 30,
+    "ga": 19,
+    "pts": 28
    }
   },
   {
@@ -406,19 +406,10 @@
    "name": "Aris Thessaloniki",
    "slug": "aris",
    "div": "top",
-   "elo": 1523,
-   "change30": -16,
-   "played": 14,
+   "elo": 1529,
+   "change30": -10,
+   "played": 15,
    "form": [
-    {
-     "r": "W",
-     "opp": "Panetolikos",
-     "oppSlug": "panetolikos",
-     "gf": 3,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-07"
-    },
     {
      "r": "W",
      "opp": "Asteras Tripolis",
@@ -454,10 +445,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-12"
+    },
+    {
+     "r": "D",
+     "opp": "AEK Athens",
+     "oppSlug": "aek",
+     "gf": 0,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1480,
     1487,
     1493,
     1504,
@@ -476,18 +475,19 @@
     1545,
     1535,
     1529,
-    1522
+    1522,
+    1529
    ],
    "rank": 5,
    "table": {
-    "pos": 5,
-    "p": 14,
+    "pos": 6,
+    "p": 15,
     "w": 8,
-    "d": 1,
+    "d": 2,
     "l": 5,
     "gf": 19,
     "ga": 22,
-    "pts": 25
+    "pts": 26
    }
   },
   {
@@ -495,19 +495,10 @@
    "name": "Kifisia",
    "slug": "kifisia",
    "div": "top",
-   "elo": 1441,
-   "change30": 2,
-   "played": 14,
+   "elo": 1450,
+   "change30": 11,
+   "played": 15,
    "form": [
-    {
-     "r": "W",
-     "opp": "Volos NFC",
-     "oppSlug": "volos-nfc",
-     "gf": 3,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-07"
-    },
     {
      "r": "L",
      "opp": "PAOK",
@@ -543,10 +534,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-12-14"
+    },
+    {
+     "r": "W",
+     "opp": "Atromitos",
+     "oppSlug": "atromitos",
+     "gf": 2,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-19"
     }
    ],
    "spark": [
-    1396,
     1402,
     1396,
     1370,
@@ -565,107 +564,19 @@
     1428,
     1422,
     1435,
-    1440
+    1440,
+    1450
    ],
    "rank": 6,
    "table": {
     "pos": 7,
-    "p": 14,
-    "w": 5,
+    "p": 15,
+    "w": 6,
     "d": 4,
     "l": 5,
-    "gf": 23,
-    "ga": 24,
-    "pts": 19
-   }
-  },
-  {
-   "club": "Atromitos",
-   "name": "Atromitos",
-   "slug": "atromitos",
-   "div": "top",
-   "elo": 1422,
-   "change30": -32,
-   "played": 14,
-   "form": [
-    {
-     "r": "D",
-     "opp": "Levadiakos",
-     "oppSlug": "levadiakos",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "L",
-     "opp": "Panathinaikos",
-     "oppSlug": "panathinaikos",
-     "gf": 0,
-     "ga": 4,
-     "ha": "h",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "L",
-     "opp": "Panetolikos",
-     "oppSlug": "panetolikos",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-12-07"
-    },
-    {
-     "r": "L",
-     "opp": "Olympiacos",
-     "oppSlug": "olympiakos",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-12-13"
-    },
-    {
-     "r": "L",
-     "opp": "AEK Athens",
-     "oppSlug": "aek",
-     "gf": 0,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-12-16"
-    }
-   ],
-   "spark": [
-    1422,
-    1384,
-    1385,
-    1411,
-    1396,
-    1446,
-    1447,
-    1447,
-    1430,
-    1442,
-    1426,
-    1425,
-    1413,
-    1426,
-    1454,
-    1449,
-    1441,
-    1437,
-    1429,
-    1421
-   ],
-   "rank": 7,
-   "table": {
-    "pos": 13,
-    "p": 14,
-    "w": 1,
-    "d": 4,
-    "l": 9,
-    "gf": 12,
-    "ga": 24,
-    "pts": 7
+    "gf": 25,
+    "ga": 25,
+    "pts": 22
    }
   },
   {
@@ -673,19 +584,10 @@
    "name": "OFI",
    "slug": "ofi-crete",
    "div": "top",
-   "elo": 1410,
-   "change30": -39,
-   "played": 22,
+   "elo": 1418,
+   "change30": -31,
+   "played": 23,
    "form": [
-    {
-     "r": "D",
-     "opp": "Atromitos",
-     "oppSlug": "atromitos",
-     "gf": 0,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
     {
      "r": "L",
      "opp": "Panathinaikos",
@@ -721,10 +623,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-12-14"
+    },
+    {
+     "r": "W",
+     "opp": "Kalamata",
+     "oppSlug": "kalamata",
+     "gf": 1,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1407,
     1407,
     1407,
     1428,
@@ -743,18 +653,108 @@
     1422,
     1420,
     1418,
-    1409
+    1409,
+    1418
+   ],
+   "rank": 7,
+   "table": {
+    "pos": 5,
+    "p": 15,
+    "w": 8,
+    "d": 3,
+    "l": 4,
+    "gf": 20,
+    "ga": 16,
+    "pts": 27
+   }
+  },
+  {
+   "club": "Atromitos",
+   "name": "Atromitos",
+   "slug": "atromitos",
+   "div": "top",
+   "elo": 1412,
+   "change30": -42,
+   "played": 15,
+   "form": [
+    {
+     "r": "L",
+     "opp": "Panathinaikos",
+     "oppSlug": "panathinaikos",
+     "gf": 0,
+     "ga": 4,
+     "ha": "h",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "L",
+     "opp": "Panetolikos",
+     "oppSlug": "panetolikos",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-07"
+    },
+    {
+     "r": "L",
+     "opp": "Olympiacos",
+     "oppSlug": "olympiakos",
+     "gf": 1,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-13"
+    },
+    {
+     "r": "L",
+     "opp": "AEK Athens",
+     "oppSlug": "aek",
+     "gf": 0,
+     "ga": 3,
+     "ha": "h",
+     "date": "2026-12-16"
+    },
+    {
+     "r": "L",
+     "opp": "Kifisia",
+     "oppSlug": "kifisia",
+     "gf": 1,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-19"
+    }
+   ],
+   "spark": [
+    1384,
+    1385,
+    1411,
+    1396,
+    1446,
+    1447,
+    1447,
+    1430,
+    1442,
+    1426,
+    1425,
+    1413,
+    1426,
+    1454,
+    1449,
+    1441,
+    1437,
+    1429,
+    1421,
+    1412
    ],
    "rank": 8,
    "table": {
-    "pos": 6,
-    "p": 14,
-    "w": 7,
-    "d": 3,
-    "l": 4,
-    "gf": 19,
-    "ga": 16,
-    "pts": 24
+    "pos": 13,
+    "p": 15,
+    "w": 1,
+    "d": 4,
+    "l": 10,
+    "gf": 13,
+    "ga": 26,
+    "pts": 7
    }
   },
   {
@@ -762,19 +762,10 @@
    "name": "Levadiakos",
    "slug": "levadiakos",
    "div": "top",
-   "elo": 1400,
-   "change30": 6,
-   "played": 14,
+   "elo": 1395,
+   "change30": 1,
+   "played": 15,
    "form": [
-    {
-     "r": "L",
-     "opp": "AEK Athens",
-     "oppSlug": "aek",
-     "gf": 1,
-     "ga": 2,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
     {
      "r": "D",
      "opp": "Atromitos",
@@ -810,10 +801,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-12"
+    },
+    {
+     "r": "D",
+     "opp": "Volos NFC",
+     "oppSlug": "volos-nfc",
+     "gf": 2,
+     "ga": 2,
+     "ha": "a",
+     "date": "2026-12-19"
     }
    ],
    "spark": [
-    1460,
     1453,
     1464,
     1469,
@@ -832,18 +831,19 @@
     1398,
     1399,
     1403,
-    1399
+    1399,
+    1395
    ],
    "rank": 9,
    "table": {
-    "pos": 12,
-    "p": 14,
+    "pos": 11,
+    "p": 15,
     "w": 1,
-    "d": 5,
+    "d": 6,
     "l": 8,
-    "gf": 7,
-    "ga": 19,
-    "pts": 8
+    "gf": 9,
+    "ga": 21,
+    "pts": 9
    }
   },
   {
@@ -853,17 +853,8 @@
    "div": "top",
    "elo": 1383,
    "change30": -34,
-   "played": 14,
+   "played": 15,
    "form": [
-    {
-     "r": "D",
-     "opp": "Kalamata",
-     "oppSlug": "kalamata",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
     {
      "r": "L",
      "opp": "Aris Thessaloniki",
@@ -899,10 +890,18 @@
      "ga": 1,
      "ha": "a",
      "date": "2026-12-12"
+    },
+    {
+     "r": "L",
+     "opp": "PAOK",
+     "oppSlug": "paok",
+     "gf": 1,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-19"
     }
    ],
    "spark": [
-    1368,
     1406,
     1404,
     1391,
@@ -921,17 +920,18 @@
     1411,
     1396,
     1383,
-    1382
+    1382,
+    1383
    ],
    "rank": 10,
    "table": {
-    "pos": 11,
-    "p": 14,
+    "pos": 12,
+    "p": 15,
     "w": 1,
     "d": 6,
-    "l": 7,
-    "gf": 11,
-    "ga": 24,
+    "l": 8,
+    "gf": 12,
+    "ga": 26,
     "pts": 9
    }
   },
@@ -940,19 +940,10 @@
    "name": "Iraklis",
    "slug": "iraklis",
    "div": "top",
-   "elo": 1369,
-   "change30": 17,
-   "played": 14,
+   "elo": 1371,
+   "change30": 19,
+   "played": 15,
    "form": [
-    {
-     "r": "L",
-     "opp": "Panathinaikos",
-     "oppSlug": "panathinaikos",
-     "gf": 1,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
     {
      "r": "L",
      "opp": "Olympiacos",
@@ -988,10 +979,18 @@
      "ga": 2,
      "ha": "h",
      "date": "2026-12-12"
+    },
+    {
+     "r": "L",
+     "opp": "Panathinaikos",
+     "oppSlug": "panathinaikos",
+     "gf": 1,
+     "ga": 3,
+     "ha": "a",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1296,
     1320,
     1330,
     1394,
@@ -1010,17 +1009,18 @@
     1363,
     1364,
     1367,
-    1368
+    1368,
+    1371
    ],
    "rank": 11,
    "table": {
     "pos": 10,
-    "p": 14,
+    "p": 15,
     "w": 3,
     "d": 4,
-    "l": 7,
-    "gf": 17,
-    "ga": 24,
+    "l": 8,
+    "gf": 18,
+    "ga": 27,
     "pts": 13
    }
   },
@@ -1029,19 +1029,10 @@
    "name": "Kalamata",
    "slug": "kalamata",
    "div": "top",
-   "elo": 1342,
-   "change30": -24,
-   "played": 14,
+   "elo": 1333,
+   "change30": -33,
+   "played": 15,
    "form": [
-    {
-     "r": "D",
-     "opp": "Asteras Tripolis",
-     "oppSlug": "asteras-tripolis",
-     "gf": 1,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-11-08"
-    },
     {
      "r": "L",
      "opp": "AEK Athens",
@@ -1077,10 +1068,18 @@
      "ga": 1,
      "ha": "h",
      "date": "2026-12-12"
+    },
+    {
+     "r": "L",
+     "opp": "OFI",
+     "oppSlug": "ofi-crete",
+     "gf": 0,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1284,
     1288,
     1293,
     1299,
@@ -1099,17 +1098,18 @@
     1357,
     1349,
     1345,
-    1341
+    1341,
+    1333
    ],
    "rank": 12,
    "table": {
     "pos": 8,
-    "p": 14,
+    "p": 15,
     "w": 5,
     "d": 4,
-    "l": 5,
+    "l": 6,
     "gf": 22,
-    "ga": 24,
+    "ga": 25,
     "pts": 19
    }
   },
@@ -1118,19 +1118,10 @@
    "name": "Volos NFC",
    "slug": "volos-nfc",
    "div": "top",
-   "elo": 1319,
-   "change30": 2,
-   "played": 14,
+   "elo": 1323,
+   "change30": 6,
+   "played": 15,
    "form": [
-    {
-     "r": "L",
-     "opp": "Kifisia",
-     "oppSlug": "kifisia",
-     "gf": 1,
-     "ga": 3,
-     "ha": "h",
-     "date": "2026-11-07"
-    },
     {
      "r": "L",
      "opp": "Panetolikos",
@@ -1166,10 +1157,18 @@
      "ga": 4,
      "ha": "a",
      "date": "2026-12-13"
+    },
+    {
+     "r": "D",
+     "opp": "Levadiakos",
+     "oppSlug": "levadiakos",
+     "gf": 2,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-12-19"
     }
    ],
    "spark": [
-    1348,
     1342,
     1330,
     1325,
@@ -1188,18 +1187,19 @@
     1320,
     1321,
     1311,
-    1318
+    1318,
+    1323
    ],
    "rank": 13,
    "table": {
     "pos": 14,
-    "p": 14,
+    "p": 15,
     "w": 0,
-    "d": 4,
+    "d": 5,
     "l": 10,
-    "gf": 7,
-    "ga": 26,
-    "pts": 4
+    "gf": 9,
+    "ga": 28,
+    "pts": 5
    }
   },
   {
@@ -1207,19 +1207,10 @@
    "name": "Panetolikos",
    "slug": "panetolikos",
    "div": "top",
-   "elo": 1303,
-   "change30": -14,
-   "played": 14,
+   "elo": 1292,
+   "change30": -25,
+   "played": 15,
    "form": [
-    {
-     "r": "L",
-     "opp": "Aris Thessaloniki",
-     "oppSlug": "aris",
-     "gf": 0,
-     "ga": 3,
-     "ha": "a",
-     "date": "2026-11-07"
-    },
     {
      "r": "W",
      "opp": "Volos NFC",
@@ -1255,10 +1246,18 @@
      "ga": 2,
      "ha": "a",
      "date": "2026-12-12"
+    },
+    {
+     "r": "L",
+     "opp": "Olympiacos",
+     "oppSlug": "olympiakos",
+     "gf": 0,
+     "ga": 4,
+     "ha": "a",
+     "date": "2026-12-20"
     }
    ],
    "spark": [
-    1343,
     1336,
     1335,
     1331,
@@ -1277,17 +1276,18 @@
     1314,
     1299,
     1303,
-    1302
+    1302,
+    1292
    ],
    "rank": 14,
    "table": {
     "pos": 9,
-    "p": 14,
+    "p": 15,
     "w": 5,
     "d": 0,
-    "l": 9,
+    "l": 10,
     "gf": 12,
-    "ga": 26,
+    "ga": 30,
     "pts": 15
    }
   }

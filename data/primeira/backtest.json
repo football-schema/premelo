@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "league": "Primeira Liga",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 4277,
+  "matches": 4284,
   "model": {
    "logloss": 0.9225,
-   "rps": 0.183,
+   "rps": 0.1829,
    "brier": 0.5448
   },
   "elo": {
    "logloss": 0.9246,
-   "rps": 0.1835,
-   "brier": 0.5462
+   "rps": 0.1834,
+   "brier": 0.5463
   },
   "market": {
-   "logloss": 0.9189,
-   "rps": 0.1818,
+   "logloss": 0.919,
+   "rps": 0.1817,
    "brier": 0.5425
   }
  },
  "all": {
-  "matches": 7542,
+  "matches": 7549,
   "model": {
    "logloss": 0.9421,
-   "rps": 0.1871,
+   "rps": 0.187,
    "brier": 0.5584
   },
   "elo": {
    "logloss": 0.9431,
-   "rps": 0.1873,
+   "rps": 0.1872,
    "brier": 0.5591
   },
   "market": {
    "logloss": 0.9416,
-   "rps": 0.1868,
+   "rps": 0.1867,
    "brier": 0.558
   }
  },
@@ -611,29 +611,29 @@
   },
   {
    "season": "2026-27",
-   "matches": 125,
-   "withOdds": 125,
+   "matches": 132,
+   "withOdds": 132,
    "model": {
-    "logloss": 0.9241,
-    "rps": 0.1885,
-    "brier": 0.5477
+    "logloss": 0.9246,
+    "rps": 0.1852,
+    "brier": 0.5486
    },
    "market": {
-    "logloss": 0.9183,
-    "rps": 0.1866,
-    "brier": 0.5439
+    "logloss": 0.9197,
+    "rps": 0.1836,
+    "brier": 0.5447
    },
    "baseline": {
-    "logloss": 1.0816,
-    "rps": 0.2408,
-    "brier": 0.6564
+    "logloss": 1.0937,
+    "rps": 0.2405,
+    "brier": 0.6648
    }
   }
  ],
  "calibration": [
   {
    "bucket": "0-10%",
-   "matches": 370,
+   "matches": 372,
    "predicted": 0.073,
    "actual": 0.086
   },
@@ -651,21 +651,21 @@
   },
   {
    "bucket": "30-40%",
-   "matches": 1454,
+   "matches": 1457,
    "predicted": 0.358,
-   "actual": 0.356
+   "actual": 0.355
   },
   {
    "bucket": "40-50%",
-   "matches": 1957,
+   "matches": 1958,
    "predicted": 0.447,
    "actual": 0.472
   },
   {
    "bucket": "50-60%",
-   "matches": 967,
+   "matches": 968,
    "predicted": 0.543,
-   "actual": 0.543
+   "actual": 0.542
   },
   {
    "bucket": "60-70%",

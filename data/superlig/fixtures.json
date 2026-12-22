@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-21T07:01:11.500Z",
+ "updated": "2026-12-22T07:01:14.984Z",
  "league": "superlig",
  "season": "2026-27",
- "fixtures": [
-  {
-   "kickoff": "2026-12-21T17:00:00.000Z",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "homeSlug": "trabzonspor",
-   "awaySlug": "kocaelispor",
-   "homeName": "Trabzonspor",
-   "awayName": "Kocaelispor",
-   "elo": [
-    1780,
-    1556
-   ],
-   "dr": 283,
-   "H": 0.691,
-   "D": 0.198,
-   "A": 0.111,
-   "xg": [
-    2.3,
-    0.8
-   ],
-   "O25": 0.572,
-   "btts": 0.491,
-   "scores": [
-    [
-     "2-0",
-     0.118
-    ],
-    [
-     "1-0",
-     0.105
-    ],
-    [
-     "1-1",
-     0.098
-    ],
-    [
-     "2-1",
-     0.092
-    ],
-    [
-     "3-0",
-     0.089
-    ],
-    [
-     "3-1",
-     0.07
-    ]
-   ]
-  }
- ]
+ "fixtures": []
 }

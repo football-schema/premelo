@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:01:12.092Z",
+ "updated": "2026-12-22T07:01:15.580Z",
  "up": [
   {
    "league": "ireland",
@@ -26,14 +26,6 @@
    "change": 66
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "hoffenheim",
-   "name": "Hoffenheim",
-   "elo": 1864,
-   "change": 53
-  },
-  {
    "league": "sweden",
    "leagueName": "Allsvenskan",
    "slug": "hammarby",
@@ -50,14 +42,6 @@
    "change": 46
   },
   {
-   "league": "scotland",
-   "leagueName": "Scottish Premiership",
-   "slug": "hearts",
-   "name": "Hearts",
-   "elo": 1575,
-   "change": 42
-  },
-  {
    "league": "finland",
    "leagueName": "Veikkausliiga",
    "slug": "hjk",
@@ -66,20 +50,36 @@
    "change": 40
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "freiburg",
-   "name": "SC Freiburg",
-   "elo": 1871,
-   "change": 36
+   "league": "seriea",
+   "leagueName": "Serie A",
+   "slug": "monza",
+   "name": "Monza",
+   "elo": 1707,
+   "change": 37
   },
   {
-   "league": "laliga",
-   "leagueName": "La Liga",
-   "slug": "getafe",
-   "name": "Getafe",
-   "elo": 1684,
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "kocaelispor",
+   "name": "Kocaelispor",
+   "elo": 1595,
+   "change": 37
+  },
+  {
+   "league": "ireland",
+   "leagueName": "League of Ireland",
+   "slug": "drogheda",
+   "name": "Drogheda",
+   "elo": 1271,
    "change": 31
+  },
+  {
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "rb-leipzig",
+   "name": "RB Leipzig",
+   "elo": 1931,
+   "change": 30
   }
  ],
  "down": [
@@ -108,20 +108,28 @@
    "change": -58
   },
   {
-   "league": "bundesliga",
-   "leagueName": "Bundesliga",
-   "slug": "bayern-munich",
-   "name": "Bayern Munich",
-   "elo": 2009,
-   "change": -52
-  },
-  {
    "league": "sweden",
    "leagueName": "Allsvenskan",
    "slug": "goteborg",
    "name": "Goteborg",
    "elo": 1441,
    "change": -50
+  },
+  {
+   "league": "superlig",
+   "leagueName": "Süper Lig",
+   "slug": "trabzonspor",
+   "name": "Trabzonspor",
+   "elo": 1741,
+   "change": -50
+  },
+  {
+   "league": "romania",
+   "leagueName": "Liga I",
+   "slug": "dinamo-bucuresti",
+   "name": "Dinamo Bucuresti",
+   "elo": 1597,
+   "change": -35
   },
   {
    "league": "finland",
@@ -132,36 +140,28 @@
    "change": -34
   },
   {
-   "league": "pl",
-   "leagueName": "Premier League",
-   "slug": "tottenham",
-   "name": "Tottenham Hotspur",
-   "elo": 1961,
+   "league": "romania",
+   "leagueName": "Liga I",
+   "slug": "otelul",
+   "name": "Otelul",
+   "elo": 1403,
    "change": -33
   },
   {
-   "league": "superlig",
-   "leagueName": "Süper Lig",
-   "slug": "besiktas",
-   "name": "Beşiktaş",
-   "elo": 1842,
-   "change": -32
+   "league": "romania",
+   "leagueName": "Liga I",
+   "slug": "fc-voluntari",
+   "name": "FC Voluntari",
+   "elo": 1299,
+   "change": -29
   },
   {
-   "league": "proleague",
-   "leagueName": "Pro League",
-   "slug": "cercle-brugge",
-   "name": "Cercle Brugge",
-   "elo": 1598,
-   "change": -31
-  },
-  {
-   "league": "eredivisie",
-   "leagueName": "Eredivisie",
-   "slug": "feyenoord",
-   "name": "Feyenoord",
-   "elo": 1771,
-   "change": -30
+   "league": "bundesliga",
+   "leagueName": "Bundesliga",
+   "slug": "dortmund",
+   "name": "Borussia Dortmund",
+   "elo": 1908,
+   "change": -29
   }
  ]
 }
