@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T07:01:22.723Z",
+ "updated": "2026-12-25T07:01:27.528Z",
  "league": "superleague",
  "name": "Super League",
- "through": "2026-12-20",
+ "through": "2026-12-23",
  "season": "2026-27",
  "params": {
   "elo": {
@@ -46,12 +46,101 @@
  "projected": {},
  "clubs": [
   {
+   "club": "Olympiakos",
+   "name": "Olympiacos",
+   "slug": "olympiakos",
+   "div": "top",
+   "elo": 1794,
+   "change30": 11,
+   "played": 23,
+   "form": [
+    {
+     "r": "W",
+     "opp": "Iraklis",
+     "oppSlug": "iraklis",
+     "gf": 6,
+     "ga": 2,
+     "ha": "h",
+     "date": "2026-11-22"
+    },
+    {
+     "r": "W",
+     "opp": "Aris Thessaloniki",
+     "oppSlug": "aris",
+     "gf": 2,
+     "ga": 0,
+     "ha": "a",
+     "date": "2026-11-29"
+    },
+    {
+     "r": "W",
+     "opp": "Atromitos",
+     "oppSlug": "atromitos",
+     "gf": 2,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-13"
+    },
+    {
+     "r": "W",
+     "opp": "Panetolikos",
+     "oppSlug": "panetolikos",
+     "gf": 4,
+     "ga": 0,
+     "ha": "h",
+     "date": "2026-12-20"
+    },
+    {
+     "r": "D",
+     "opp": "AEK Athens",
+     "oppSlug": "aek",
+     "gf": 1,
+     "ga": 1,
+     "ha": "h",
+     "date": "2026-12-23"
+    }
+   ],
+   "spark": [
+    1791,
+    1781,
+    1763,
+    1767,
+    1776,
+    1769,
+    1780,
+    1775,
+    1781,
+    1770,
+    1773,
+    1775,
+    1794,
+    1783,
+    1764,
+    1768,
+    1764,
+    1768,
+    1779,
+    1794
+   ],
+   "rank": 1,
+   "table": {
+    "pos": 2,
+    "p": 15,
+    "w": 11,
+    "d": 3,
+    "l": 1,
+    "gf": 31,
+    "ga": 9,
+    "pts": 36
+   }
+  },
+  {
    "club": "Panathinaikos",
    "name": "Panathinaikos",
    "slug": "panathinaikos",
    "div": "top",
    "elo": 1784,
-   "change30": -12,
+   "change30": -17,
    "played": 27,
    "form": [
     {
@@ -122,7 +211,7 @@
     1786,
     1784
    ],
-   "rank": 1,
+   "rank": 2,
    "table": {
     "pos": 1,
     "p": 15,
@@ -135,112 +224,14 @@
    }
   },
   {
-   "club": "Olympiakos",
-   "name": "Olympiacos",
-   "slug": "olympiakos",
-   "div": "top",
-   "elo": 1779,
-   "change30": -15,
-   "played": 22,
-   "form": [
-    {
-     "r": "D",
-     "opp": "PAOK",
-     "oppSlug": "paok",
-     "gf": 1,
-     "ga": 1,
-     "ha": "h",
-     "date": "2026-11-08"
-    },
-    {
-     "r": "W",
-     "opp": "Iraklis",
-     "oppSlug": "iraklis",
-     "gf": 6,
-     "ga": 2,
-     "ha": "h",
-     "date": "2026-11-22"
-    },
-    {
-     "r": "W",
-     "opp": "Aris Thessaloniki",
-     "oppSlug": "aris",
-     "gf": 2,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-29"
-    },
-    {
-     "r": "W",
-     "opp": "Atromitos",
-     "oppSlug": "atromitos",
-     "gf": 2,
-     "ga": 1,
-     "ha": "a",
-     "date": "2026-12-13"
-    },
-    {
-     "r": "W",
-     "opp": "Panetolikos",
-     "oppSlug": "panetolikos",
-     "gf": 4,
-     "ga": 0,
-     "ha": "h",
-     "date": "2026-12-20"
-    }
-   ],
-   "spark": [
-    1813,
-    1791,
-    1781,
-    1763,
-    1767,
-    1776,
-    1769,
-    1780,
-    1775,
-    1781,
-    1770,
-    1773,
-    1775,
-    1794,
-    1783,
-    1764,
-    1768,
-    1764,
-    1768,
-    1779
-   ],
-   "rank": 2,
-   "table": {
-    "pos": 2,
-    "p": 14,
-    "w": 11,
-    "d": 2,
-    "l": 1,
-    "gf": 30,
-    "ga": 8,
-    "pts": 35
-   }
-  },
-  {
    "club": "AEK",
    "name": "AEK Athens",
    "slug": "aek",
    "div": "top",
-   "elo": 1762,
-   "change30": 4,
-   "played": 22,
+   "elo": 1747,
+   "change30": -19,
+   "played": 23,
    "form": [
-    {
-     "r": "W",
-     "opp": "Kalamata",
-     "oppSlug": "kalamata",
-     "gf": 1,
-     "ga": 0,
-     "ha": "a",
-     "date": "2026-11-21"
-    },
     {
      "r": "W",
      "opp": "PAOK",
@@ -276,10 +267,18 @@
      "ga": 0,
      "ha": "a",
      "date": "2026-12-20"
+    },
+    {
+     "r": "D",
+     "opp": "Olympiacos",
+     "oppSlug": "olympiakos",
+     "gf": 1,
+     "ga": 1,
+     "ha": "a",
+     "date": "2026-12-23"
     }
    ],
    "spark": [
-    1747,
     1750,
     1768,
     1775,
@@ -298,18 +297,19 @@
     1770,
     1759,
     1767,
-    1762
+    1762,
+    1747
    ],
    "rank": 3,
    "table": {
     "pos": 3,
-    "p": 14,
+    "p": 15,
     "w": 10,
-    "d": 3,
+    "d": 4,
     "l": 1,
-    "gf": 34,
-    "ga": 8,
-    "pts": 33
+    "gf": 35,
+    "ga": 9,
+    "pts": 34
    }
   },
   {
@@ -318,7 +318,7 @@
    "slug": "paok",
    "div": "top",
    "elo": 1663,
-   "change30": 2,
+   "change30": -8,
    "played": 21,
    "form": [
     {
@@ -407,7 +407,7 @@
    "slug": "aris",
    "div": "top",
    "elo": 1529,
-   "change30": -10,
+   "change30": -16,
    "played": 15,
    "form": [
     {
@@ -496,7 +496,7 @@
    "slug": "kifisia",
    "div": "top",
    "elo": 1450,
-   "change30": 11,
+   "change30": 22,
    "played": 15,
    "form": [
     {
@@ -585,7 +585,7 @@
    "slug": "ofi-crete",
    "div": "top",
    "elo": 1418,
-   "change30": -31,
+   "change30": -25,
    "played": 23,
    "form": [
     {
@@ -674,7 +674,7 @@
    "slug": "atromitos",
    "div": "top",
    "elo": 1412,
-   "change30": -42,
+   "change30": -37,
    "played": 15,
    "form": [
     {
@@ -763,7 +763,7 @@
    "slug": "levadiakos",
    "div": "top",
    "elo": 1395,
-   "change30": 1,
+   "change30": -3,
    "played": 15,
    "form": [
     {
@@ -852,7 +852,7 @@
    "slug": "asteras-tripolis",
    "div": "top",
    "elo": 1383,
-   "change30": -34,
+   "change30": -28,
    "played": 15,
    "form": [
     {
@@ -941,7 +941,7 @@
    "slug": "iraklis",
    "div": "top",
    "elo": 1371,
-   "change30": 19,
+   "change30": 8,
    "played": 15,
    "form": [
     {
@@ -1030,7 +1030,7 @@
    "slug": "kalamata",
    "div": "top",
    "elo": 1333,
-   "change30": -33,
+   "change30": -24,
    "played": 15,
    "form": [
     {
@@ -1119,7 +1119,7 @@
    "slug": "volos-nfc",
    "div": "top",
    "elo": 1323,
-   "change30": 6,
+   "change30": 3,
    "played": 15,
    "form": [
     {
@@ -1208,7 +1208,7 @@
    "slug": "panetolikos",
    "div": "top",
    "elo": 1292,
-   "change30": -25,
+   "change30": -22,
    "played": 15,
    "form": [
     {

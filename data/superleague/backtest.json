@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "league": "Super League",
  "from": "2000-01",
  "test": {
   "from": "2012-13",
-  "matches": 3560,
+  "matches": 3561,
   "model": {
-   "logloss": 0.9314,
-   "rps": 0.1821,
+   "logloss": 0.9315,
+   "rps": 0.182,
    "brier": 0.5515
   },
   "elo": {
-   "logloss": 0.9335,
+   "logloss": 0.9336,
    "rps": 0.1826,
    "brier": 0.5528
   },
   "market": {
-   "logloss": 0.9139,
+   "logloss": 0.914,
    "rps": 0.1771,
    "brier": 0.5401
   }
  },
  "all": {
-  "matches": 5240,
+  "matches": 5241,
   "model": {
    "logloss": 0.9327,
    "rps": 0.1831,
-   "brier": 0.552
+   "brier": 0.5521
   },
   "elo": {
-   "logloss": 0.9336,
+   "logloss": 0.9337,
    "rps": 0.1833,
-   "brier": 0.5525
+   "brier": 0.5526
   },
   "market": {
-   "logloss": 0.9197,
+   "logloss": 0.9198,
    "rps": 0.1792,
    "brier": 0.5433
   }
@@ -511,22 +511,22 @@
   },
   {
    "season": "2026-27",
-   "matches": 104,
-   "withOdds": 104,
+   "matches": 105,
+   "withOdds": 105,
    "model": {
-    "logloss": 0.8244,
-    "rps": 0.1568,
-    "brier": 0.4711
+    "logloss": 0.8278,
+    "rps": 0.1566,
+    "brier": 0.4736
    },
    "market": {
-    "logloss": 0.813,
-    "rps": 0.1543,
-    "brier": 0.4658
+    "logloss": 0.8182,
+    "rps": 0.1544,
+    "brier": 0.4696
    },
    "baseline": {
-    "logloss": 1.0451,
-    "rps": 0.2301,
-    "brier": 0.6293
+    "logloss": 1.048,
+    "rps": 0.2293,
+    "brier": 0.6313
    }
   }
  ],
@@ -557,7 +557,7 @@
   },
   {
    "bucket": "40-50%",
-   "matches": 1129,
+   "matches": 1130,
    "predicted": 0.449,
    "actual": 0.446
   },

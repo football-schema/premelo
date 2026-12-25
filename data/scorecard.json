@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:00:57.827Z",
+ "updated": "2026-12-25T07:01:00.454Z",
  "frozen": "2011-12",
  "leagues": [
   {
@@ -127,23 +127,23 @@
    "name": "Primeira Liga",
    "extra": false,
    "season": "2026-27",
-   "matches": 132,
-   "called": 68,
+   "matches": 134,
+   "called": 70,
    "model": {
-    "logloss": 0.9215,
-    "rps": 0.184,
-    "brier": 0.5461
+    "logloss": 0.9121,
+    "rps": 0.1818,
+    "brier": 0.5395
    },
    "market": {
-    "logloss": 0.9197,
-    "rps": 0.1836,
-    "brier": 0.5447
+    "logloss": 0.9109,
+    "rps": 0.1816,
+    "brier": 0.5385
    },
-   "withOdds": 132,
+   "withOdds": 134,
    "modelOnOdds": {
-    "logloss": 0.9215,
-    "rps": 0.184,
-    "brier": 0.5461
+    "logloss": 0.9121,
+    "rps": 0.1818,
+    "brier": 0.5395
    }
   },
   {
@@ -247,23 +247,23 @@
    "name": "Super League",
    "extra": false,
    "season": "2026-27",
-   "matches": 104,
+   "matches": 105,
    "called": 69,
    "model": {
-    "logloss": 0.825,
-    "rps": 0.1566,
-    "brier": 0.4711
+    "logloss": 0.8289,
+    "rps": 0.1564,
+    "brier": 0.4739
    },
    "market": {
-    "logloss": 0.813,
-    "rps": 0.1543,
-    "brier": 0.4658
+    "logloss": 0.8182,
+    "rps": 0.1544,
+    "brier": 0.4696
    },
-   "withOdds": 104,
+   "withOdds": 105,
    "modelOnOdds": {
-    "logloss": 0.825,
-    "rps": 0.1566,
-    "brier": 0.4711
+    "logloss": 0.8289,
+    "rps": 0.1564,
+    "brier": 0.4739
    }
   },
   {
@@ -484,6 +484,63 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-23",
+   "league": "superleague",
+   "home": "Olympiakos",
+   "away": "AEK",
+   "homeName": "Olympiacos",
+   "awayName": "AEK Athens",
+   "homeSlug": "olympiakos",
+   "awaySlug": "aek",
+   "hg": 1,
+   "ag": 1,
+   "p": [
+    0.453,
+    0.291,
+    0.256
+   ],
+   "result": "draw",
+   "chance": 0.291
+  },
+  {
+   "date": "2026-12-22",
+   "league": "primeira",
+   "home": "Sp Braga",
+   "away": "Academico Viseu",
+   "homeName": "Braga",
+   "awayName": "Academico Viseu",
+   "homeSlug": "sp-braga",
+   "awaySlug": "academico-viseu",
+   "hg": 3,
+   "ag": 2,
+   "p": [
+    0.682,
+    0.205,
+    0.112
+   ],
+   "result": "home win",
+   "chance": 0.682
+  },
+  {
+   "date": "2026-12-22",
+   "league": "primeira",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "homeName": "Sporting CP",
+   "awayName": "Estoril",
+   "homeSlug": "sp-lisbon",
+   "awaySlug": "estoril",
+   "hg": 3,
+   "ag": 1,
+   "p": [
+    0.817,
+    0.13,
+    0.053
+   ],
+   "result": "home win",
+   "chance": 0.817
+  },
   {
    "date": "2026-12-21",
    "league": "superlig",
